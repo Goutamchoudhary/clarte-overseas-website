@@ -50,7 +50,7 @@ for (const r of h.grades.flatMap((g) => g.rows)) { if (!ROW_LABELS[r.k] || (r.vk
         <span class="eyebrow"><span data-i18n="hero.d_choose">{t("hero.d_choose")}</span></span>
         <div class="hp-grades" role="group" aria-label="Grade">
           {h.grades.map((g, i) => (
-            <button type="button" class="hp-grade" data-grade={g.id} aria-pressed={i === h.defaultGrade ? "true" : "false"}><span data-i18n={`hero.${g.lk}`}>{t(`hero.${g.lk}`)}</span>{g.suffix ? ` ${g.suffix}` : ""}</button>
+            <button type="button" class="hp-grade" data-grade={g.id} data-grade-en={gradeText(g)} aria-pressed={i === h.defaultGrade ? "true" : "false"}><span data-i18n={`hero.${g.lk}`}>{t(`hero.${g.lk}`)}</span>{g.suffix ? ` ${g.suffix}` : ""}</button>
           ))}
         </div>
         {h.grades.map((g, i) => (

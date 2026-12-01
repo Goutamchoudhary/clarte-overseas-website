@@ -98,6 +98,17 @@ that area).
   byte-for-byte as issued (re-compressing breaks the signature); a renewed
   certificate gets a new filename.
 
+## Hero products (Dec 2026)
+
+- `/products` and the six hero product pages (psyllium, white onion, turmeric,
+  cumin, beetroot, guar) are driven by `src/data/heroes.ts`, not by
+  `products.ts` categories. A hero's product page uses `HeroProduct.astro`;
+  every other product keeps `ProductJourney`. Copy lives in `hero.*` keys.
+  Status, merge blockers and next phases:
+  [docs/handoff/hero-products.md](docs/handoff/hero-products.md).
+- Never put prices on the site ("Request today's FOB price"), and leave a
+  spec row out rather than showing a [placeholder] on a live page.
+
 ## Colour
 
 - Brand palette (Nov 2026): **navy** `#1f4693` (the logo colour) for buttons,

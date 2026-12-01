@@ -368,7 +368,7 @@
       chips.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
       root.querySelectorAll("[data-grade-panel]").forEach((el) => { el.hidden = el.getAttribute("data-grade-panel") !== id; });
       root.querySelectorAll("[data-grade-label]").forEach((el) => { el.hidden = el.getAttribute("data-grade-label") !== id; });
-      root.querySelectorAll("[data-hero-product]").forEach((b) => b.setAttribute("data-product", `${b.getAttribute("data-hero-product")} · ${chip.textContent.trim()}`));
+      root.querySelectorAll("[data-hero-product]").forEach((b) => b.setAttribute("data-product", `${b.getAttribute("data-hero-product")} · ${chip.getAttribute("data-grade-en")}`));
     }));
   });
 

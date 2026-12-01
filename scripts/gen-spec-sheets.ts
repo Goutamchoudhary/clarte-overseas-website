@@ -71,7 +71,7 @@ const BOTTOM_LIMIT = PAGE.h - M.bottom;
 // Printed in every footer ("Issued <month> · Rev 1"). Fixed rather than taken
 // from the clock, so re-running the generator doesn't silently re-date sheets
 // whose specs haven't changed. Bump it (and the Rev) when the specs are revised.
-const ISSUE_DATE = new Date("2026-09-01T00:00:00Z");
+const ISSUE_DATE = new Date("2026-12-01T00:00:00Z");
 const ISSUE = ISSUE_DATE.toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
 
 // pdfkit's built-in Helvetica is WinAnsi-encoded — it has no glyph for the
@@ -232,7 +232,7 @@ function footer(doc: Doc, pageNo: number, pageCount: number) {
   doc.fillColor(MUTED).font("Helvetica").fontSize(7)
     .text(`Page ${pageNo} of ${pageCount}`, M.left + CW - 90, y + 15, { width: 90, align: "right", ...o });
   doc.fillColor("#94a3b8").font("Helvetica-Oblique").fontSize(6.5)
-    .text(`Issued ${ISSUE} · Rev 1 · Typical specification, not a Certificate of Analysis.`, M.left, y + 25, { width: CW, align: "left", ...o });
+    .text(`Issued ${ISSUE} · Rev 2 · Typical specification, not a Certificate of Analysis.`, M.left, y + 25, { width: CW, align: "left", ...o });
 }
 
 // ---- one product ------------------------------------------------------------

@@ -364,7 +364,7 @@ export const productSpecs: Record<string, ProductSpec> = {
   "beetroot-powder": {
     appearance: "Fine powder", colour: "Deep red-purple (magenta)",
     odour: "Earthy-sweet beet", taste: "Sweet and earthy",
-    mesh: "80–100 mesh (custom available)",
+    mesh: "60–80 mesh (custom available)",
     params: [{ k: "Natural colour (betalains)", v: "High tinctorial strength" }, { k: "Naturally occurring nitrates", v: "Present" }],
     nutrition: { energy: 330, protein: 9, fat: 1, carb: 75, sugars: 55, fibre: 10, sodium: 250 },
     nutritionNote: "Natural red-purple colourant (betalains) and dietary nitrates.",
@@ -415,7 +415,7 @@ export const productSpecs: Record<string, ProductSpec> = {
     odour: "Odourless to near-neutral", taste: "Bland, neutral",
     mesh: "200 mesh (100 mesh available)",
     params: [
-      { k: "Viscosity (1% soln, 25 °C)", v: "3,500–8,000 cps (grade-dependent)" },
+      { k: "Viscosity (1% soln, 2 h)", v: "3,500–5,500 cps" },
       { k: "Galactomannan (gum) content", v: "≥ 80%" },
       { k: "pH (1% solution)", v: "5.5–7.0" },
       { k: "Protein", v: "≤ 5.0%" },
@@ -524,7 +524,7 @@ export const productSpecs: Record<string, ProductSpec> = {
     odour: "Warm, earthy turmeric", taste: "Earthy, slightly bitter and warm",
     mesh: "60–80 mesh (custom available)",
     params: [
-      { k: "Curcumin", v: "2–5% (by grade)" },
+      { k: "Curcumin", v: "3–5%" },
       { k: "Total ash", v: "≤ 7.0%" },
       { k: "Acid-insoluble ash", v: "≤ 1.5%" },
       { k: "Added colour / lead chromate", v: "Absent" },
