@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- A whole white onion beside a pile of kibbled flakes and a heap of fine powder on a tray · use: White onion hero card and detail page -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<path d="M50 30c4 10 18 16 26 28 12 18 4 46-20 48-24-2-32-30-20-48 8-12 18-18 14-28z" fill="#f7f0da"/>
+<path d="M76 58c12 18 4 46-20 48 16-14 18-36 8-54z" fill="#e0d5b1"/>
+<path d="M50 34c-14 20-16 48-2 70M50 34c14 20 18 48 4 70" stroke="#e7dec3" stroke-width="2" fill="none"/>
+<path d="M50 30c-2-8-6-14-12-18M52 30c0-10 4-16 10-20" stroke="#a4c868" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="18" y="122" width="186" height="30" rx="8" fill="#1f4693"/>
+<rect x="24" y="126" width="174" height="22" rx="6" fill="#2a56a8"/>
+<g fill="#f3ecda" stroke="#d8c48f" stroke-width="1.5"><path d="M36 124l12-6 6 8-12 5z"/><path d="M52 118l14-2 2 9-14 2z"/><path d="M44 112l11-5 5 7-11 5z"/><path d="M64 110l12 3-3 8-12-3z"/><path d="M58 104l10-4 4 7-10 4z"/><path d="M74 120l11-3 2 8-11 3z"/></g>
+<path d="M112 124c6-26 24-38 42-38s36 12 42 38z" fill="#f3ecda"/>
+<path d="M126 110c10-6 22-8 34-6" stroke="#e6d7b0" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="128" y="76" width="58" height="16" rx="4" fill="#c7861c"/><text x="157" y="87.5" text-anchor="middle" font-family="Sora,sans-serif" font-size="8.5" font-weight="800" fill="#14213d">80–100 MESH</text>
+<text x="60" y="140" text-anchor="middle" font-family="Sora,sans-serif" font-size="8.5" font-weight="800" fill="#fff">KIBBLED</text>
+<text x="154" y="140" text-anchor="middle" font-family="Sora,sans-serif" font-size="8.5" font-weight="800" fill="#fff">POWDER</text>
+</svg>

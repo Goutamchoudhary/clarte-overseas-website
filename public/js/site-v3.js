@@ -357,3 +357,33 @@
     });
   });
 })();
+
+// Hero product pages: grade chips swap the spec table, the grade labels and the
+// grade named in the enquiry buttons. /products: specialist-shelf drawers.
+(() => {
+  document.querySelectorAll("[data-hero]").forEach((root) => {
+    const chips = root.querySelectorAll("[data-grade]");
+    chips.forEach((chip) => chip.addEventListener("click", () => {
+      const id = chip.getAttribute("data-grade");
+      chips.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
+      root.querySelectorAll("[data-grade-panel]").forEach((el) => { el.hidden = el.getAttribute("data-grade-panel") !== id; });
+      root.querySelectorAll("[data-grade-label]").forEach((el) => { el.hidden = el.getAttribute("data-grade-label") !== id; });
+      root.querySelectorAll("[data-hero-product]").forEach((b) => b.setAttribute("data-product", `${b.getAttribute("data-hero-product")} · ${chip.textContent.trim()}`));
+    }));
+  });
+
+  let lastTile = null;
+  const close = (d) => { d.hidden = true; document.documentElement.style.overflow = ""; lastTile && lastTile.focus(); };
+  document.querySelectorAll("[data-drawer]").forEach((tile) => tile.addEventListener("click", () => {
+    const d = document.getElementById(`drawer-${tile.getAttribute("data-drawer")}`);
+    if (!d) return;
+    lastTile = tile; d.hidden = false; document.documentElement.style.overflow = "hidden";
+    d.querySelector(".hp-drawer-x")?.focus();
+  }));
+  document.querySelectorAll(".hp-drawer").forEach((d) => {
+    d.querySelectorAll("[data-drawer-close]").forEach((x) => x.addEventListener("click", () => close(d)));
+    // The enquiry dialog opens over the drawer, so close the drawer first.
+    d.querySelectorAll("[data-open-enquire]").forEach((x) => x.addEventListener("click", () => close(d)));
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".hp-drawer:not([hidden])").forEach(close); });
+})();

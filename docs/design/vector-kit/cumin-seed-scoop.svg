@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- A jute sack mouth spilling cumin seed into a brass trade scoop, with a 99% purity tag · use: Cumin seed hero card and detail page -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<path d="M20 158c-4-40 4-80 22-96h56c18 16 26 56 22 96z" fill="#d9b98a"/>
+<path d="M36 62c6-10 54-10 68 0l-6 10H42z" fill="#c4a06a"/>
+<path d="M30 90h80M26 120h88M24 146h92" stroke="#c4a06a" stroke-width="2"/>
+<ellipse cx="70" cy="70" rx="30" ry="8" fill="#7a5a2e"/>
+<path d="M120 128c10-10 60-10 74 0l8 24c-20 10-70 10-90 0z" fill="#c7861c"/>
+<path d="M196 132l18-10" stroke="#8a5a0f" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="157" cy="129" rx="37" ry="8" fill="#8a6a3a"/>
+<g fill="#6b4c24"><ellipse cx="140" cy="126" rx="4" ry="1.6" transform="rotate(-20 140 126)"/><ellipse cx="152" cy="123" rx="4" ry="1.6" transform="rotate(15 152 123)"/><ellipse cx="164" cy="127" rx="4" ry="1.6" transform="rotate(-30 164 127)"/><ellipse cx="176" cy="124" rx="4" ry="1.6" transform="rotate(25 176 124)"/><ellipse cx="148" cy="131" rx="4" ry="1.6" transform="rotate(5 148 131)"/><ellipse cx="170" cy="132" rx="4" ry="1.6" transform="rotate(-10 170 132)"/></g>
+<g fill="#8a6a3a"><ellipse cx="108" cy="96" rx="4" ry="1.6" transform="rotate(40 108 96)"/><ellipse cx="116" cy="106" rx="4" ry="1.6" transform="rotate(-20 116 106)"/><ellipse cx="124" cy="114" rx="4" ry="1.6" transform="rotate(30 124 114)"/></g>
+<rect x="150" y="56" width="44" height="22" rx="5" fill="#1f4693"/><text x="172" y="71" text-anchor="middle" font-family="Sora,sans-serif" font-size="11" font-weight="800" fill="#fff">99%</text>
+<path d="M164 78l-4 26" stroke="#1f4693" stroke-width="2"/>
+</svg>

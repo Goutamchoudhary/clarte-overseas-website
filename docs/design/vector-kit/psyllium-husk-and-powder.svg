@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- Two bowls side by side: flaky psyllium husk and fine husk powder, with a seed spike sprig · use: Psyllium hero card and detail page header -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<path d="M22 122h80c0 22-18 36-40 36s-40-14-40-36z" fill="#1f4693"/>
+<path d="M26 122c4-18 18-28 36-28s32 10 36 28z" fill="#f3ecda"/>
+<path d="M38 112l8-4M52 104l9 2M66 108l7-5M80 112l6 3M46 118l7-2M70 118l8 1M58 112l6-3" stroke="#d8c48f" stroke-width="3" stroke-linecap="round"/>
+<path d="M118 122h80c0 22-18 36-40 36s-40-14-40-36z" fill="#c7861c"/>
+<path d="M122 122c6-16 20-24 36-24s30 8 36 24z" fill="#efe4c4"/>
+<circle cx="146" cy="112" r="1.6" fill="#d8c48f"/><circle cx="160" cy="106" r="1.6" fill="#d8c48f"/><circle cx="172" cy="114" r="1.6" fill="#d8c48f"/><circle cx="154" cy="117" r="1.6" fill="#d8c48f"/>
+<rect x="40" y="134" width="44" height="14" rx="3" fill="#fff"/><text x="62" y="144.5" text-anchor="middle" font-family="Sora,sans-serif" font-size="8.5" font-weight="800" fill="#14213d">HUSK</text>
+<rect x="134" y="134" width="48" height="14" rx="3" fill="#fff"/><text x="158" y="144.5" text-anchor="middle" font-family="Sora,sans-serif" font-size="8.5" font-weight="800" fill="#14213d">POWDER</text>
+<path d="M110 92C108 66 100 46 92 30" stroke="#6f9a5b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M92 30c-4-6-2-16 4-18 4 6 2 14-4 18z" fill="#a9b86d"/>
+<path d="M98 50c-8-2-14-8-14-16 8 0 14 8 14 16zM104 70c-8 0-16-6-18-14 8-1 16 6 18 14z" fill="#8fae5a"/>
+<path d="M110 92c2-18 10-34 22-44" stroke="#6f9a5b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M132 48c2-7 9-11 15-9-2 7-9 11-15 9z" fill="#a9b86d"/>
+</svg>

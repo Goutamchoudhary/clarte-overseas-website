@@ -1,0 +1,149 @@
+---
+// /products body (v3): six hero cards, the private-label card, why-buy strip,
+// the specialist shelf (tiles open a drawer) and the on-request summary.
+// Copy comes from en.json so the markup and the translations share one source.
+import Vector from "./Vector.astro";
+import { heroes, shelf, ALSO_ON_REQUEST } from "../data/heroes";
+import { getProduct } from "../data/products";
+import { productSpecs } from "../data/specs";
+import { CONTACT } from "../consts";
+import en from "../../public/i18n/en.json";
+
+const E = en as Record<string, string>;
+const t = (k: string) => { if (!(k in E)) throw new Error(`Missing i18n key ${k}`); return E[k]; };
+const pk = (slug: string) => slug.replace(/-/g, "_");
+const cards = heroes.map((h) => ({ h, p: getProduct(h.slug)!, href: `/products/${getProduct(h.slug)!.category}/${h.slug}` }));
+const tiles = shelf.map((s) => {
+  const p = s.slug ? getProduct(s.slug) : undefined;
+  return { ...s, p, nameKey: p ? `cat.prod_${pk(p.slug)}_name` : "hero.shelf_cs_name", name: p ? p.name : t("hero.shelf_cs_name"), useKey: `hero.shelf_${s.code.toLowerCase()}_use`, href: p ? `/products/${p.category}/${p.slug}` : "", spec: p ? productSpecs[p.slug] : undefined };
+});
+---
+<section class="hp-hero">
+  <div class="j-wrap">
+    <span class="eyebrow light"><span data-i18n="hero.p_eyebrow">{t("hero.p_eyebrow")}</span></span>
+    <h1 class="hp-h1"><span data-i18n="hero.p_h1a">{t("hero.p_h1a")}</span> <em data-i18n="hero.p_h1b">{t("hero.p_h1b")}</em></h1>
+    <p class="hp-lede" data-i18n="hero.p_sub">{t("hero.p_sub")}</p>
+    <nav class="hp-jump" aria-label="Hero products">
+      {cards.map(({ h, p, href }, i) => <a href={href}><b>{String(i + 1).padStart(2, "0")}</b> <span data-i18n={`cat.prod_${pk(p.slug)}_name`}>{p.name}</span></a>)}
+    </nav>
+  </div>
+</section>
+<div class="hp-dawn" aria-hidden="true"></div>
+
+<section class="hp-grid-sec">
+  <div class="j-wrap hp-grid">
+    {cards.map(({ h, p, href }, i) => (
+      <article class={`hp-card${i === 0 ? " hp-card-lead" : ""}`}>
+        <a href={href} class="hp-card-art" style={`background:${h.tint}`} tabindex="-1" aria-hidden="true">
+          <span class="hp-rank">{String(i + 1).padStart(2, "0")}</span>
+          <Vector name={h.img} />
+        </a>
+        <div class="hp-card-body">
+          {i === 0 && <span class="eyebrow"><span data-i18n="hero.lead_badge">{t("hero.lead_badge")}</span></span>}
+          <h2 class="hp-card-name"><a href={href} data-i18n={`cat.prod_${pk(p.slug)}_name`}>{p.name}</a></h2>
+          {i === 0 && <p class="hp-card-lead-text" data-i18n={`hero.${pk(p.slug)}_lead`}>{t(`hero.${pk(p.slug)}_lead`)}</p>}
+          <ul class="hp-chips" aria-label="Grades">
+            {h.grades.map((g) => <li><span data-i18n={`hero.${g.lk}`}>{t(`hero.${g.lk}`)}</span>{g.suffix ? ` ${g.suffix}` : ""}</li>)}
+          </ul>
+          <p class="hp-ships"><span data-i18n="hero.ships">{t("hero.ships")}</span> {h.ships.map((s) => <b>{s}</b>)}</p>
+          <p class="hp-card-tag" data-i18n={`cat.prod_${pk(p.slug)}_tagline`}>{p.tagline}</p>
+          <div class="hp-card-btns">
+            <a href={href} class="j-btn hp-btn"><span data-i18n="hero.view_specs">{t("hero.view_specs")}</span></a>
+            <button type="button" class="hp-btn-ghost" data-open-enquire data-is-sample="true" data-product={p.name}><span data-i18n="hero.req_sample">{t("hero.req_sample")}</span></button>
+          </div>
+        </div>
+      </article>
+    ))}
+    <article class="hp-card hp-card-svc">
+      <div class="hp-card-body">
+        <span class="eyebrow light"><span data-i18n="hero.svc">{t("hero.svc")}</span></span>
+        <h2 class="hp-card-name"><span data-i18n="hero.svc_ha">{t("hero.svc_ha")}</span> <em data-i18n="hero.svc_hb">{t("hero.svc_hb")}</em></h2>
+        <p class="hp-card-lead-text" data-i18n="hero.svc_sub">{t("hero.svc_sub")}</p>
+        <ul class="hp-chips hp-chips-dark">{["svc_c1", "svc_c2", "svc_c3"].map((k) => <li data-i18n={`hero.${k}`}>{t(`hero.${k}`)}</li>)}</ul>
+        <div class="hp-card-btns"><button type="button" class="j-btn hp-btn" data-open-enquire data-product="Private label & custom blend"><span data-i18n="hero.svc_cta">{t("hero.svc_cta")}</span></button></div>
+      </div>
+      <div class="hp-svc-art" aria-hidden="true"><Vector name="blend-ratio" /></div>
+    </article>
+  </div>
+</section>
+
+<section class="hp-sec">
+  <div class="j-wrap">
+    <ul class="hp-why">
+      {[1, 2, 3].map((n) => (
+        <li><b data-i18n={`hero.why${n}_t`}>{t(`hero.why${n}_t`)}</b><span data-i18n={`hero.why${n}_d`}>{t(`hero.why${n}_d`)}</span></li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<section class="hp-sec" id="specialist-shelf">
+  <div class="j-wrap">
+    <div class="hp-head">
+      <div>
+        <span class="eyebrow"><span data-i18n="hero.shelf_eyebrow">{t("hero.shelf_eyebrow")}</span></span>
+        <h2 class="j-h2"><span data-i18n="hero.shelf_ha">{t("hero.shelf_ha")}</span> <em class="hp-em" data-i18n="hero.shelf_hb">{t("hero.shelf_hb")}</em></h2>
+        <p class="j-sub" data-i18n="hero.shelf_sub">{t("hero.shelf_sub")}</p>
+      </div>
+      <p class="hp-legend" data-i18n="hero.shelf_legend">{t("hero.shelf_legend")}</p>
+    </div>
+    <div class="hp-shelf">
+      {tiles.map((s) => (
+        <button type="button" class="hp-tile" data-drawer={s.code} aria-haspopup="dialog">
+          <span class="hp-tile-top"><b>{s.code}</b><i style={`background:${s.c}`} aria-hidden="true"></i></span>
+          <span class="hp-tile-name" data-i18n={s.nameKey}>{s.name}</span>
+          <span class="hp-tile-use" data-i18n={s.useKey}>{t(s.useKey)}</span>
+          <span class="hp-tile-foot"><em>{s.market}</em>{s.notEu && <em class="hp-warn" data-i18n="hero.not_eu">{t("hero.not_eu")}</em>}</span>
+        </button>
+      ))}
+    </div>
+  </div>
+</section>
+
+{tiles.map((s) => (
+  <div class="hp-drawer" id={`drawer-${s.code}`} hidden>
+    <div class="hp-drawer-scrim" data-drawer-close></div>
+    <aside class="hp-drawer-panel" role="dialog" aria-modal="true" aria-labelledby={`drawer-${s.code}-h`}>
+      <div class="hp-drawer-top"><span class="hp-drawer-code">{s.code}<i style={`background:${s.c}`} aria-hidden="true"></i></span><button type="button" class="hp-drawer-x" data-drawer-close><span aria-hidden="true">×</span><span class="sr-only" data-i18n="hero.dr_close">{t("hero.dr_close")}</span></button></div>
+      <h2 id={`drawer-${s.code}-h`} data-i18n={s.nameKey}>{s.name}</h2>
+      <p class="hp-ships"><span data-i18n="hero.dr_best">{t("hero.dr_best")}</span> <b>{s.market}</b>{s.notEu && <b class="hp-warn" data-i18n="hero.not_eu">{t("hero.not_eu")}</b>}</p>
+      <dl class="hp-kv">
+        {s.p && <div><dt data-i18n="prod.spec_hsn">HSN code</dt><dd>{s.p.hsn}</dd></div>}
+        {s.spec && <div><dt data-i18n="hero.dr_format">{t("hero.dr_format")}</dt><dd>{s.spec.mesh}</dd></div>}
+        <div><dt data-i18n="hero.dr_pack">{t("hero.dr_pack")}</dt><dd data-i18n="prod.spec_packaging_value">25 kg kraft bags with food-grade liner (custom packing available)</dd></div>
+      </dl>
+      <p class="hp-drawer-label" data-i18n="hero.dr_tests">{t("hero.dr_tests")}</p>
+      <p class="hp-drawer-tests">{[1, 2, 3, 4, 5].map((n, i) => <><span data-i18n={`hero.t${n}`}>{t(`hero.t${n}`)}</span>{i < 4 ? " · " : ""}</>)}. <span data-i18n="hero.dr_report">{t("hero.dr_report")}</span></p>
+      <div class="hp-drawer-btns">
+        <button type="button" class="j-btn hp-btn" data-open-enquire data-is-sample="true" data-product={s.name}><span data-i18n="hero.req_sample">{t("hero.req_sample")}</span></button>
+        {s.href && <a href={s.href} class="hp-link"><span data-i18n="hero.dr_full">{t("hero.dr_full")}</span> →</a>}
+      </div>
+    </aside>
+  </div>
+))}
+
+<section class="hp-sec">
+  <div class="j-wrap">
+    <div class="hp-or">
+      <span class="eyebrow"><span data-i18n="hero.or_eyebrow">{t("hero.or_eyebrow")}</span></span>
+      <dl class="hp-or-list">
+        {ALSO_ON_REQUEST.map((o) => <div><dt data-i18n={`hero.${o.k}`}>{t(`hero.${o.k}`)}</dt><dd data-i18n={`hero.${o.k}_i`}>{t(`hero.${o.k}_i`)}</dd></div>)}
+      </dl>
+      <div class="hp-or-foot"><p data-i18n="hero.ask_line">{t("hero.ask_line")}</p><button type="button" class="hp-btn-ghost" data-open-enquire><span data-i18n="hero.ask">{t("hero.ask")}</span></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="hp-cta">
+  <div class="j-wrap hp-cta-in">
+    <div>
+      <span class="eyebrow light"><span data-i18n="hero.cta_eyebrow">{t("hero.cta_eyebrow")}</span></span>
+      <h2 class="hp-cta-h"><span data-i18n="hero.cta_ha">{t("hero.cta_ha")}</span> <em data-i18n="hero.cta_hb">{t("hero.cta_hb")}</em></h2>
+      <p data-i18n="hero.cta_sub">{t("hero.cta_sub")}</p>
+    </div>
+    <div class="hp-card-btns">
+      <button type="button" class="j-btn hp-btn" data-open-enquire><span data-i18n="hero.fob">{t("hero.fob")}</span></button>
+      <a href={CONTACT.whatsapp} class="hp-btn-ghost hp-btn-ghost-light" target="_blank" rel="noopener"><span data-i18n="hero.wa">{t("hero.wa")}</span></a>
+    </div>
+  </div>
+</section>
