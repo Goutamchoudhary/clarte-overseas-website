@@ -1350,3 +1350,9 @@ html.j-route-on .j-stop:nth-of-type(even):not(.on) { transform: translateX(34px)
   [data-version="v3"] .hp-sticky .hp-card-btns { width: 100%; }
   [data-version="v3"] .hp-sticky .hp-btn, [data-version="v3"] .hp-sticky .hp-btn-ghost { flex: 1 1 0; padding: 0 .6rem; font-size: .8rem; }
 }
+/* Hero pages: lift the WhatsApp and back-to-top buttons clear of the sticky enquiry bar. */
+[data-version="v3"] body:has(.hp-sticky) .fab-wa, [data-version="v3"] body:has(.hp-sticky) .fab-top { translate: 0 -76px; }
+/* RTL locales: keep codes and spec values (HSN 1211 90 12, ≥ 40–45 ml/g) in reading order. */
+[data-version="v3"] .hp-tickets b, [data-version="v3"] .hp-table td, [data-version="v3"] .hp-kv dd, [data-version="v3"] .hp-yours-kv dd { direction: ltr; unicode-bidi: isolate; }
+[data-version="v3"][dir="rtl"] .hp-tickets b { text-align: right; }
+[data-version="v3"][dir="rtl"] .hp-table td, [data-version="v3"][dir="rtl"] .hp-kv dd, [data-version="v3"][dir="rtl"] .hp-yours-kv dd { text-align: left; }

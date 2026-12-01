@@ -14,6 +14,7 @@ const { h, p, cat } = Astro.props;
 const E = en as Record<string, string>;
 const t = (k: string) => { if (!(k in E)) throw new Error(`Missing i18n key ${k}`); return E[k]; };
 const pk = p.slug.replace(/-/g, "_");
+const name = t(`hero.${pk}_name`);
 const n = heroes.indexOf(h) + 1;
 const defs = categoryDefaults[cat.slug];
 const others = heroes.filter((x) => x !== h).map((x) => ({ x, q: getProduct(x.slug)! }));
@@ -24,11 +25,11 @@ for (const r of h.grades.flatMap((g) => g.rows)) { if (!ROW_LABELS[r.k] || (r.vk
 <div class="hp-detail" data-hero>
 <section class="hp-hero hp-hero-detail">
   <div class="j-wrap">
-    <nav class="hp-crumb" aria-label="Breadcrumb"><a href="/products" data-i18n="nav.products">Products</a> / <span data-i18n={`cat.prod_${pk}_name`}>{p.name}</span></nav>
+    <nav class="hp-crumb" aria-label="Breadcrumb"><a href="/products" data-i18n="nav.products">Products</a> / <span data-i18n={`hero.${pk}_name`}>{name}</span></nav>
     <div class="hp-dhead">
       <div class="hp-dhead-text">
         <span class="eyebrow light"><span data-i18n="hero.d_eyebrow">{t("hero.d_eyebrow")}</span> {String(n).padStart(2, "0")} / 06</span>
-        <h1 class="hp-h1" data-i18n={`cat.prod_${pk}_name`}>{p.name}</h1>
+        <h1 class="hp-h1" data-i18n={`hero.${pk}_name`}>{name}</h1>
         {p.botanical && <p class="hp-trade">{p.botanical}</p>}
         <p class="hp-lede" data-i18n={`hero.${pk}_lead`}>{t(`hero.${pk}_lead`)}</p>
         <div class="hp-tickets">
@@ -78,8 +79,8 @@ for (const r of h.grades.flatMap((g) => g.rows)) { if (!ROW_LABELS[r.k] || (r.vk
         <div><dt data-i18n="hero.d_incoterms">{t("hero.d_incoterms")}</dt><dd>FOB Mundra · CIF</dd></div>
         <div><dt data-i18n="hero.d_dispatch">{t("hero.d_dispatch")}</dt><dd data-i18n="hero.d_dispatch_v">{t("hero.d_dispatch_v")}</dd></div>
       </dl>
-      <button type="button" class="j-btn hp-btn hp-wide" data-open-enquire data-product={`${p.name} · ${gradeText(g0)}`} data-hero-product={p.name}><span data-i18n="hero.fob">{t("hero.fob")}</span></button>
-      <button type="button" class="hp-btn-ghost hp-btn-ghost-light hp-wide" data-open-enquire data-is-sample="true" data-product={`${p.name} · ${gradeText(g0)}`} data-hero-product={p.name}><span data-i18n="hero.sample500">{t("hero.sample500")}</span></button>
+      <button type="button" class="j-btn hp-btn hp-wide" data-open-enquire data-product={`${name} · ${gradeText(g0)}`} data-hero-product={name}><span data-i18n="hero.fob">{t("hero.fob")}</span></button>
+      <button type="button" class="hp-btn-ghost hp-btn-ghost-light hp-wide" data-open-enquire data-is-sample="true" data-product={`${name} · ${gradeText(g0)}`} data-hero-product={name}><span data-i18n="hero.sample500">{t("hero.sample500")}</span></button>
       <p class="hp-yours-note" data-i18n="hero.d_noprice">{t("hero.d_noprice")}</p>
     </aside>
   </div>
@@ -143,17 +144,17 @@ for (const r of h.grades.flatMap((g) => g.rows)) { if (!ROW_LABELS[r.k] || (r.vk
   <div class="j-wrap">
     <span class="eyebrow"><span data-i18n="hero.d_others">{t("hero.d_others")}</span></span>
     <ul class="hp-others">
-      {others.map(({ x, q }) => <li><a href={`/products/${q.category}/${q.slug}`}><span class="hp-others-art" style={`background:${x.tint}`}><Vector name={x.img} /></span><b data-i18n={`cat.prod_${q.slug.replace(/-/g, "_")}_name`}>{q.name}</b><small data-i18n="hero.view_specs">{t("hero.view_specs")}</small></a></li>)}
+      {others.map(({ x, q }) => <li><a href={`/products/${q.category}/${q.slug}`}><span class="hp-others-art" style={`background:${x.tint}`}><Vector name={x.img} /></span><b data-i18n={`hero.${q.slug.replace(/-/g, "_")}_name`}>{t(`hero.${q.slug.replace(/-/g, "_")}_name`)}</b><small data-i18n="hero.view_specs">{t("hero.view_specs")}</small></a></li>)}
     </ul>
   </div>
 </section>
 
 <div class="hp-sticky">
   <div class="j-wrap hp-sticky-in">
-    <p><span data-i18n={`cat.prod_${pk}_name`}>{p.name}</span> · {h.grades.map((g, i) => <span data-grade-label={g.id} hidden={i !== h.defaultGrade}>{gradeText(g)}</span>)}</p>
+    <p><span data-i18n={`hero.${pk}_name`}>{name}</span> · {h.grades.map((g, i) => <span data-grade-label={g.id} hidden={i !== h.defaultGrade}>{gradeText(g)}</span>)}</p>
     <div class="hp-card-btns">
-      <button type="button" class="j-btn hp-btn" data-open-enquire data-product={`${p.name} · ${gradeText(g0)}`} data-hero-product={p.name}><span data-i18n="hero.fob">{t("hero.fob")}</span></button>
-      <button type="button" class="hp-btn-ghost hp-btn-ghost-light" data-open-enquire data-is-sample="true" data-product={`${p.name} · ${gradeText(g0)}`} data-hero-product={p.name}><span data-i18n="hero.sample500">{t("hero.sample500")}</span></button>
+      <button type="button" class="j-btn hp-btn" data-open-enquire data-product={`${name} · ${gradeText(g0)}`} data-hero-product={name}><span data-i18n="hero.fob">{t("hero.fob")}</span></button>
+      <button type="button" class="hp-btn-ghost hp-btn-ghost-light" data-open-enquire data-is-sample="true" data-product={`${name} · ${gradeText(g0)}`} data-hero-product={name}><span data-i18n="hero.sample500">{t("hero.sample500")}</span></button>
     </div>
   </div>
 </div>

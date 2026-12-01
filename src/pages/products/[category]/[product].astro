@@ -5,6 +5,7 @@ import SpecSheetDialog from "../../../components/SpecSheetDialog.astro";
 import ProductJourney from "../../../components/ProductJourney.astro";
 import HeroProduct from "../../../components/HeroProduct.astro";
 import { heroFor } from "../../../data/heroes";
+import en from "../../../../public/i18n/en.json";
 import { isVersion } from "../../../data/site-options";
 import { products, productsByCategory, getCategory, getProduct } from "../../../data/products";
 import { srcsetFor, smallest, SIZES } from "../../../lib/responsive-img";
@@ -95,7 +96,8 @@ const productLd = {
   name: p.name,
   // Absolute: images are self-hosted paths, and Google wants full URLs here.
   ...(p.image ? { image: [p.image, ...(p.gallery ?? []).map((g) => g.src)].map((src) => new URL(src, SITE.url).href) } : {}),
-  description: p.description,
+  // Hero pages describe spec and use only (no health wording from the older long description).
+  description: hero ? (en as Record<string, string>)[`hero.${p.slug.replace(/-/g, "_")}_lead`] : p.description,
   category: cat.name,
   sku: p.slug,
   url,
@@ -110,7 +112,7 @@ const productLd = {
     { "@type": "PropertyValue", name: "Packaging", value: "25 kg kraft bags with food-grade liner (custom packing available)" },
     { "@type": "PropertyValue", name: "Minimum order quantity", value: "Trial quantities, or mix products in one container" },
     { "@type": "PropertyValue", name: "Shelf life", value: "18–24 months" },
-  ],
+  ].filter((x) => !(v3 && hero && ["Packaging", "Shelf life"].includes(x.name))), // hero pages state their own packing
 };
 const faqLd = {
   "@context": "https://schema.org",
@@ -137,7 +139,7 @@ const breadcrumbLd = {
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(productLd)} />
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
-    <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+    {!(v3 && hero) && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
   </Fragment>
 
   {v3 && hero ? <HeroProduct h={hero} p={p} cat={cat} /> : v3 ? <ProductJourney p={p} cat={cat} specs={specs} faqs={faqs} related={related} stockLabel={stockLabel} stockI18n={stockI18n} isUnavailable={isUnavailable} isComingSoon={isComingSoon} /> : (<Fragment>
@@ -384,7 +386,7 @@ const breadcrumbLd = {
   <SpecSheetDialog />
 
   <!-- Lightbox -->
-  {p.image && (
+  {p.image && !(v3 && hero) && (
     <div class="pd-lightbox" id="pdLightbox" hidden>
       <button type="button" class="pd-lb-close" aria-label="Close">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>

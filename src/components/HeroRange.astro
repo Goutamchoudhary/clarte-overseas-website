@@ -24,7 +24,7 @@ const tiles = shelf.map((s) => {
     <h1 class="hp-h1"><span data-i18n="hero.p_h1a">{t("hero.p_h1a")}</span> <em data-i18n="hero.p_h1b">{t("hero.p_h1b")}</em></h1>
     <p class="hp-lede" data-i18n="hero.p_sub">{t("hero.p_sub")}</p>
     <nav class="hp-jump" aria-label="Hero products">
-      {cards.map(({ h, p, href }, i) => <a href={href}><b>{String(i + 1).padStart(2, "0")}</b> <span data-i18n={`cat.prod_${pk(p.slug)}_name`}>{p.name}</span></a>)}
+      {cards.map(({ h, p, href }, i) => <a href={href}><b>{String(i + 1).padStart(2, "0")}</b> <span data-i18n={`hero.${pk(p.slug)}_name`}>{t(`hero.${pk(p.slug)}_name`)}</span></a>)}
     </nav>
   </div>
 </section>
@@ -40,7 +40,7 @@ const tiles = shelf.map((s) => {
         </a>
         <div class="hp-card-body">
           {i === 0 && <span class="eyebrow"><span data-i18n="hero.lead_badge">{t("hero.lead_badge")}</span></span>}
-          <h2 class="hp-card-name"><a href={href} data-i18n={`cat.prod_${pk(p.slug)}_name`}>{p.name}</a></h2>
+          <h2 class="hp-card-name"><a href={href} data-i18n={`hero.${pk(p.slug)}_name`}>{t(`hero.${pk(p.slug)}_name`)}</a></h2>
           {i === 0 && <p class="hp-card-lead-text" data-i18n={`hero.${pk(p.slug)}_lead`}>{t(`hero.${pk(p.slug)}_lead`)}</p>}
           <ul class="hp-chips" aria-label="Grades">
             {h.grades.map((g) => <li><span data-i18n={`hero.${g.lk}`}>{t(`hero.${g.lk}`)}</span>{g.suffix ? ` ${g.suffix}` : ""}</li>)}
@@ -49,7 +49,7 @@ const tiles = shelf.map((s) => {
           <p class="hp-card-tag" data-i18n={`cat.prod_${pk(p.slug)}_tagline`}>{p.tagline}</p>
           <div class="hp-card-btns">
             <a href={href} class="j-btn hp-btn"><span data-i18n="hero.view_specs">{t("hero.view_specs")}</span></a>
-            <button type="button" class="hp-btn-ghost" data-open-enquire data-is-sample="true" data-product={p.name}><span data-i18n="hero.req_sample">{t("hero.req_sample")}</span></button>
+            <button type="button" class="hp-btn-ghost" data-open-enquire data-is-sample="true" data-product={t(`hero.${pk(p.slug)}_name`)}><span data-i18n="hero.req_sample">{t("hero.req_sample")}</span></button>
           </div>
         </div>
       </article>
