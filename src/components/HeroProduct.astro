@@ -9,6 +9,7 @@ import Vector from "./Vector.astro";
 import { anchors, ordinal, DESTS, NOTED, type Anchor, type Row } from "../data/heroes";
 import { getProduct, type Product, type Category } from "../data/products";
 import { categoryDefaults } from "../data/specs";
+import { srcsetFor, SIZES } from "../lib/responsive-img";
 import en from "../../public/i18n/en.json";
 
 interface Props { h: Anchor; p: Product; cat: Category; faqs: { key: string }[] }
@@ -30,6 +31,13 @@ const MK: Record<string, string> = { "Total Plate Count": "mk_tpc", "Yeast & Mou
 const MV: Record<string, string> = { "Absent in 1 g": "v_absent1", "Absent in 25 g": "v_absent25" };
 const firstDest = h.notEu ? 1 : 0;
 const lockAttrs = { "data-open-specsheet": "", "data-slug": p.slug, "data-product": p.name, "data-category": cat.name };
+// Hero shows the product photo where the live site has one that matches the
+// anchor (tamarind's is powder, not pulp; kasuri methi has none): those two keep
+// their drawing. The drawing then moves down to the applications section.
+const photo = h.slug !== "tamarind-powder" && p.image ? p.image : undefined;
+const inset = photo && p.gallery?.[0];
+const mascot = `/assets/img/products/art/${p.slug}.svg`;
+const appsArt = photo ? h.img : "mortar";
 const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${name} · ${gradeText(g0)}`, "data-hero-product": name, ...(sample ? { "data-is-sample": "true" } : {}) });
 ---
 <div class="hp-detail" data-hero>
@@ -45,13 +53,24 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
         <h1 class="hp-h1" data-i18n={`hero.${pk}_name`}>{name}</h1>
         {p.botanical && <p class="hp-trade">{p.botanical}</p>}
         <p class="hp-lede" data-i18n={`hero.${pk}_lead`}>{t(`hero.${pk}_lead`)}</p>
-        <div class="hp-tickets">
-          <div><small data-i18n="prod.spec_hsn">HSN code</small><b>{p.hsn}</b></div>
-          {h.origin && <div><small data-i18n="hero.d_origin">{t("hero.d_origin")}</small><b>{h.origin}</b></div>}
-          <div><small data-i18n={`hero.${h.bigK}`}>{t(`hero.${h.bigK}`)}</small><b>{h.big}</b></div>
-        </div>
+        <dl class="hp-tickets">
+          <div class="hp-tk-big"><dt data-i18n={`hero.${h.bigK}`}>{t(`hero.${h.bigK}`)}</dt><dd>{h.big}</dd></div>
+          <div><dt data-i18n="prod.spec_hsn">HSN code</dt><dd>{p.hsn}</dd></div>
+          {h.origin && <div><dt data-i18n="hero.d_origin">{t("hero.d_origin")}</dt><dd>{h.origin}</dd></div>}
+          <div><dt data-i18n="hero.k_part">{t("hero.k_part")}</dt><dd class="hp-tk-txt" data-i18n={`hero.v_${h.part}`}>{t(`hero.v_${h.part}`)}</dd></div>
+          <div><dt data-i18n="prod.spec_forms">Available forms</dt><dd class="hp-tk-txt" data-i18n={`hero.v_${h.forms}`}>{t(`hero.v_${h.forms}`)}</dd></div>
+          {h.shelf && <div><dt data-i18n="prod.spec_shelf">Shelf life</dt><dd class="hp-tk-txt" data-i18n={`hero.v_${h.shelf}`}>{t(`hero.v_${h.shelf}`)}</dd></div>}
+        </dl>
       </div>
-      <div class="hp-dhead-art" style={`background:${h.tint}`}><Vector name={h.img} /></div>
+      {photo ? (
+        <figure class="hp-photo" style={`--tint:${h.tint}`}>
+          <img src={photo} srcset={srcsetFor(photo)} sizes="(max-width: 760px) 92vw, 440px" alt={p.name} width="1200" height="1200" fetchpriority="high" decoding="async" data-splash-hero />
+          {inset && <img class="hp-photo-inset" src={inset.src} srcset={srcsetFor(inset.src)} sizes="140px" alt={inset.alt} width="1200" height="1200" loading="lazy" decoding="async" />}
+          <span class="hp-photo-badge" aria-hidden="true"><img src={mascot} alt="" width="64" height="64" decoding="async" /></span>
+        </figure>
+      ) : (
+        <div class="hp-dhead-art" style={`background:${h.tint}`}><Vector name={h.img} /><span class="hp-photo-badge" aria-hidden="true"><img src={mascot} alt="" width="64" height="64" decoding="async" /></span></div>
+      )}
     </div>
   </div>
 </section>
@@ -157,6 +176,7 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
         <span class="eyebrow"><span data-i18n="mkt.eyebrow">Export compliance</span></span>
         <h2 class="j-h2 j-h2-md" data-i18n="mkt.heading">What importers test this product for</h2>
         <p class="hp-note" data-i18n="mkt.intro">The limits buyers in the EU, US and Japan check this product against. Tell us your destination and lots are tested against its limits before shipping, with results on the COA.</p>
+        <span class="hp-tests-art" aria-hidden="true"><Vector name="doc-analysis" /></span>
       </div>
       <div class="hp-tests-body" data-tabs>
         <div class="hp-tabs" role="tablist" aria-label="Destination">
@@ -319,21 +339,31 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
 
 <section class="hp-sec">
   <div class="j-wrap">
-    <span class="eyebrow"><span data-i18n="hero.ship_eb">{t("hero.ship_eb")}</span></span>
-    <h2 class="j-h2 j-h2-md" data-i18n="hero.ship_h">{t("hero.ship_h")}</h2>
+    <div class="hp-sec-head">
+      <div>
+        <span class="eyebrow"><span data-i18n="hero.ship_eb">{t("hero.ship_eb")}</span></span>
+        <h2 class="j-h2 j-h2-md" data-i18n="hero.ship_h">{t("hero.ship_h")}</h2>
+      </div>
+      <span class="hp-sec-art" aria-hidden="true"><Vector name="cargo" /></span>
+    </div>
     <ul class="hp-shipto">
       {h.ships.map(([c, why]) => (
-        <li><b data-i18n={`hero.c_${c}`}>{t(`hero.c_${c}`)}</b><span data-i18n={`hero.sr_${why}`}>{t(`hero.sr_${why}`)}</span>{NOTED.has(c) && <small data-i18n={`hero.cn_${c}`}>{t(`hero.cn_${c}`)}</small>}</li>
+        <li><span class="hp-ship-code" aria-hidden="true">{c.toUpperCase()}</span><b data-i18n={`hero.c_${c}`}>{t(`hero.c_${c}`)}</b><span data-i18n={`hero.sr_${why}`}>{t(`hero.sr_${why}`)}</span>{NOTED.has(c) && <small data-i18n={`hero.cn_${c}`}>{t(`hero.cn_${c}`)}</small>}</li>
       ))}
-      {h.notEu && <li class="no"><b data-i18n="hero.dest_eu">{t("hero.dest_eu")}</b><span data-i18n="hero.not_shipped">{t("hero.not_shipped")}</span></li>}
+      {h.notEu && <li class="no"><span class="hp-ship-code" aria-hidden="true">EU</span><b data-i18n="hero.dest_eu">{t("hero.dest_eu")}</b><span data-i18n="hero.not_shipped">{t("hero.not_shipped")}</span></li>}
     </ul>
   </div>
 </section>
 
 <section class="hp-sec">
   <div class="j-wrap">
-    <span class="eyebrow"><span data-i18n="hero.d_apps">{t("hero.d_apps")}</span></span>
-    <ul class="hp-apps">{Array.from({ length: h.apps }, (_, i) => <li style={`background:${h.tint}`} data-i18n={`hero.${pk}_a${i + 1}`}>{t(`hero.${pk}_a${i + 1}`)}</li>)}</ul>
+    <div class="hp-apps-wrap" style={`--tint:${h.tint}`}>
+      <div class="hp-apps-art" aria-hidden="true"><Vector name={appsArt} /></div>
+      <div>
+        <span class="eyebrow"><span data-i18n="hero.d_apps">{t("hero.d_apps")}</span></span>
+        <ol class="hp-apps">{Array.from({ length: h.apps }, (_, i) => <li><span class="hp-apps-n" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span><span data-i18n={`hero.${pk}_a${i + 1}`}>{t(`hero.${pk}_a${i + 1}`)}</span></li>)}</ol>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -366,6 +396,7 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
       <span class="eyebrow"><span data-i18n="prod.faq_eyebrow">Sourcing</span></span>
       <h2 class="j-h2 j-h2-md"><span data-i18n="prod.faq_heading_a">Buying </span><span data-i18n={`hero.${pk}_name`}>{name}</span><span data-i18n="prod.faq_heading_b"> from India</span></h2>
       <p class="hp-note" data-i18n="hero.faq_sub">{t("hero.faq_sub")}</p>
+      <span class="j-faq-art hp-faq-art"><Vector name="buyer-questions" size={176} /></span>
     </div>
     <div class="hp-faq-list">
       {faqs.map((f) => (
@@ -386,6 +417,24 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
 </section>
 )}
 
+<!-- Enquiry bar: fixed to the viewport bottom while reading; when the dock
+     below scrolls in, the bar hands over and the dock widens from a full-width
+     strip into a rounded card (scroll-linked, --p 0→1); scrolling back up
+     reverses it. site-v3.js drives --p and the bar's is-away class. -->
+<div class="hp-dock" data-dock>
+  <div class="hp-dock-card">
+    <div class="hp-dock-text">
+      <p class="hp-dock-k"><span data-i18n={`hero.${pk}_short`}>{short}</span> · {h.grades.map((g, i) => <span data-grade-label={g.id} hidden={i !== h.defaultGrade}><span data-i18n={`hero.${g.lk}`}>{t(`hero.${g.lk}`)}</span>{g.suffix ? ` ${g.suffix}` : ""}</span>)}</p>
+      <h2 class="hp-dock-h" data-i18n="hero.dock_h">{t("hero.dock_h")}</h2>
+      <p class="hp-dock-sub" data-i18n="hero.dock_sub">{t("hero.dock_sub")}</p>
+      <div class="hp-card-btns">
+        <button type="button" class="j-btn hp-btn" {...enq()}><span data-i18n="hero.fob">{t("hero.fob")}</span></button>
+        <button type="button" class="hp-btn-ghost hp-btn-ghost-light" {...enq(true)}><span data-i18n="hero.sample500">{t("hero.sample500")}</span></button>
+      </div>
+    </div>
+    <span class="hp-dock-art" aria-hidden="true"><img src={mascot} alt="" width="160" height="160" loading="lazy" decoding="async" /></span>
+  </div>
+</div>
 </div>
 
 <div class="hp-sticky">

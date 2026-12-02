@@ -18,6 +18,18 @@ All of this is v3 only. The v1 fallback keeps its old pages and still builds (ch
 
 URLs are unchanged. `[product].astro` uses `HeroProduct.astro` when the slug is in `HERO_SLUGS`. Every other product keeps `ProductJourney`.
 
+### Routing and redirects (round 2)
+
+- **v3 builds only the eight anchor pages.** `[product].astro`'s `getStaticPaths` filters to `HERO_SLUGS`, and `[category]/index.astro` builds no category pages. The v1 fallback still builds everything.
+- **`vercel.json`** sends the 7 category URLs and the 33 non-anchor product URLs to `/products` with a 301. Older chains now jump straight there; the old onion-flakes URL goes to white onion.
+- **The sitemap follows the build**, so it lists only what exists.
+- **Blog posts:** in-body links to non-anchor products now point to `/products#on-request`. The link text is unchanged; some still say "product page".
+
+### Navigation and footer
+
+- **Products menu (v3):** a three-column mega menu, one column per group, each anchor with its mascot. A dark tile links to custom blends, with links to Build your blend, On request and All products. Phones get the same groups in the collapsible list.
+- **Footer Products column:** the three groups (`/products#grp-*`), custom blends, Build your blend, On request.
+
 ### `/products` (`src/components/HeroRange.astro`)
 
 The page runs top to bottom:
@@ -26,6 +38,9 @@ The page runs top to bottom:
 2. The three groups of anchor cards.
 3. The custom blends card, which links to `/products/custom-blends`.
 4. One "on request" panel (`onRequest`, `hero.or*`). It lists ingredient names only and has no pages behind it.
+5. "Everything that comes with an order": the five export documents, each with its own vector (`products.docs_*` keys).
+
+Anchor cards show the product photo (`listImage` or `image`). Tamarind has no photo yet, so it keeps its vector.
 
 ### Anchor product page (`src/components/HeroProduct.astro`)
 
@@ -50,6 +65,11 @@ The page runs top to bottom:
 
   Each section has its own vector (`art`).
 - **Also on the page:** where we ship and why, packing, FAQ, the other anchors, and the sticky enquiry bar.
+- **Hero:** property tickets (headline figure, HSN, origin, part used, forms, shelf life) sit above the fold. The art is the product photo with an optional inset (`gallery[0]`) and a bobbing mascot badge. Tamarind falls back to its vector.
+- **More vectors:** tests panel (`doc-analysis`), ship-to heading (`cargo`), applications (the anchor's art, or `mortar` when that art is already in the hero) and the FAQ (`buyer-questions`, as on the live site).
+- **Lists:** ticked badges for bullet lists, numbered rows for applications, and a country-code stub on each ship-to card.
+- **Dock:** the sticky bar is `position: fixed`. When the `[data-dock]` card above the footer scrolls into view, the bar hides and the card grows from strip to box (CSS `--p`, set by a scroll handler in `site-v3.js`). Scrolling back up reverses it.
+- **Spec form:** `SpecSheetDialog` posts to Web3Forms exactly as live does (unchanged).
 
 ### Custom blends
 
@@ -79,6 +99,16 @@ Giloy, tomato, apple and pineapple redirect (301) to `/products` in `vercel.json
 - **CTA gradient:** `--bloom` and `--aurora` now end in turmeric ink `#8a5a0f` (was `#c7861c`). White text keeps AA contrast across the whole button. This changes every CTA site-wide.
 - **Spec sheets:** Rev 3. Psyllium HSN is `1211 90 32`.
 
+### Home and How We Export
+
+- **Home range pile:** the eight anchors as vector balls with labels (no category photos). The pills read "08 anchor ingredients" and "12+ more on request" (a link to `/products#on-request`).
+- **Our process reel:** seven anchor photos in priority order, mixed with the anchors' vectors in a fixed shuffled order.
+- **How We Export hero:** dark navy (`#0a1428`) with a grid and glows, so it runs into the dark second section instead of clashing with it.
+
+### Backup
+
+The live site before this work is on branch `backup/live-site-2026-12-02` and tag `live-site-2026-12-02` (both pushed). Restore any file with `git checkout live-site-2026-12-02 -- <path>`.
+
 ## Rules kept
 
 - **No prices.** Buttons say "Request today's FOB price".
@@ -88,7 +118,9 @@ Giloy, tomato, apple and pineapple redirect (301) to `/products` in `vercel.json
 
 ## Known gaps
 
-- **Category pages** still list every product. They are due to become short summaries; this is an SEO change, so check it first.
+- **Category pages** are no longer built in v3 (they redirect to `/products`). Watch Search Console for lost category traffic after launch.
+- **Photos missing:** tamarind (vector used instead) and kasuri methi.
+- **`cert.cred7_authority` / `cert.cred7_desc`** are used on the certifications page but missing from the locale files (older than this branch).
 - **v1 home page** (`src/pages/index.astro`, `home.card1_desc`) still names giloy and says the herbs are "dried gently and milled". It isn't live, but fix it before v1 is ever used again.
 - **"Superfood"** in the name of blend 1 is the owner's wording. EU claims rules restrict "superfood" on retail packs, so the buyer's label may need a different name.
 

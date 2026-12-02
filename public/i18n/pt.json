@@ -2444,5 +2444,11 @@
   "blend.brief": "Briefing de mistura personalizada",
   "home.j_range_heading": "Oito ingredientes âncora, mais sob encomenda",
   "home.j_range_sub": "A casca de psyllium e a cebola branca lideram a gama, com ashwagandha, beterraba e amla, depois polpa de tamarindo, amchur e kasuri methi. Cada lote é analisado e cargas mistas são bem-vindas.",
-  "home.j_range_cta": "Ver os oito produtos âncora"
+  "home.j_range_cta": "Ver os oito produtos âncora",
+
+  "nav.all_products": "Todos os produtos",
+  "hero.dock_h": "Pronto para cotar este grau?",
+  "hero.dock_sub": "Diga-nos o grau, a quantidade e o porto de destino. Respondemos em 24 horas com o preço FOB do dia, e uma amostra de 500 g pode seguir.",
+  "home.j_pill_anchors": "ingredientes principais",
+  "home.j_pill_onreq": "mais sob consulta"
 }

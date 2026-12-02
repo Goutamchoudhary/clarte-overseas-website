@@ -2444,5 +2444,11 @@
   "blend.brief": "Brief de mezcla a medida",
   "home.j_range_heading": "Ocho ingredientes ancla, más bajo pedido",
   "home.j_range_sub": "La cáscara de psyllium y la cebolla blanca encabezan la gama, con ashwagandha, remolacha y amla, y después pulpa de tamarindo, amchur y kasuri methi. Cada lote se analiza y las cargas mixtas son bienvenidas.",
-  "home.j_range_cta": "Ver los ocho productos ancla"
+  "home.j_range_cta": "Ver los ocho productos ancla",
+
+  "nav.all_products": "Todos los productos",
+  "hero.dock_h": "¿Listo para cotizar este grado?",
+  "hero.dock_sub": "Indíquenos el grado, la cantidad y su puerto de destino. Respondemos en 24 horas con el precio FOB del día, y puede seguir una muestra de 500 g.",
+  "home.j_pill_anchors": "ingredientes clave",
+  "home.j_pill_onreq": "más bajo pedido"
 }

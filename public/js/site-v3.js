@@ -362,7 +362,7 @@
 // the grade named in the enquiry buttons; destination tabs swap the importer
 // tests; the full spec opens once the spec-sheet form has been sent (event
 // from SpecSheetDialog, or a lead remembered from an earlier visit); the
-// sticky bar steps aside once the footer, with its own quote buttons, shows.
+// sticky bar docks into the enquiry card above the footer (see HeroProduct).
 (() => {
   document.querySelectorAll("[data-hero]").forEach((root) => {
     const chips = root.querySelectorAll("[data-grade]");
@@ -396,10 +396,29 @@
     try { if (JSON.parse(localStorage.getItem("co_spec_lead") || "null")?.email) open(); } catch {}
     document.addEventListener("co:spec-unlocked", open);
 
-    const bar = root.querySelector(".hp-sticky");
-    const fin = document.querySelector(".site-footer");
-    if (bar && fin && "IntersectionObserver" in window) {
-      new IntersectionObserver(([e]) => bar.classList.toggle("is-away", e.isIntersecting)).observe(fin);
+    // The bar hands over to the dock card the moment the dock's top edge
+    // reaches the viewport bottom, where the two sit in the same place; --p
+    // (0→1 over the dock's first ~70% in view) widens the dock from a strip
+    // into a rounded card. Measured from the dock's own box, so its size
+    // change never feeds back into the measurement.
+    const bar = document.querySelector(".hp-sticky");
+    const dock = root.querySelector("[data-dock]");
+    if (bar && dock) {
+      let queued = false;
+      const tick = () => {
+        queued = false;
+        const vh = window.innerHeight;
+        const top = dock.getBoundingClientRect().top;
+        const p = Math.min(1, Math.max(0, (vh - top) / (Math.min(vh, dock.offsetHeight) * 0.7)));
+        dock.style.setProperty("--p", p.toFixed(3));
+        const away = top < vh - 1;
+        bar.classList.toggle("is-away", away);
+        document.body.classList.toggle("hp-bar-away", away);
+      };
+      const ask = () => { if (!queued) { queued = true; requestAnimationFrame(tick); } };
+      addEventListener("scroll", ask, { passive: true });
+      addEventListener("resize", ask);
+      tick();
     }
   });
 })();

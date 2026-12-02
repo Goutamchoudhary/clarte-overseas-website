@@ -2444,5 +2444,11 @@
   "blend.brief": "Brief di miscela personalizzata",
   "home.j_range_heading": "Otto ingredienti di punta, altri su richiesta",
   "home.j_range_sub": "Il tegumento di psyllium e la cipolla bianca guidano la gamma, con ashwagandha, barbabietola e amla, poi polpa di tamarindo, amchur e kasuri methi. Ogni lotto è analizzato e i carichi misti sono benvenuti.",
-  "home.j_range_cta": "Scopri gli otto prodotti di punta"
+  "home.j_range_cta": "Scopri gli otto prodotti di punta",
+
+  "nav.all_products": "Tutti i prodotti",
+  "hero.dock_h": "Pronti a quotare questo grado?",
+  "hero.dock_sub": "Indicateci il grado, la quantità e il porto di destinazione. Rispondiamo entro 24 ore con il prezzo FOB del giorno, e può seguire un campione da 500 g.",
+  "home.j_pill_anchors": "ingredienti principali",
+  "home.j_pill_onreq": "altri su richiesta"
 }

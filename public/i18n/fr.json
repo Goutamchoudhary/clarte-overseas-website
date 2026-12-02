@@ -2444,5 +2444,11 @@
   "blend.brief": "Brief de mélange sur mesure",
   "home.j_range_heading": "Huit ingrédients phares, d'autres sur demande",
   "home.j_range_sub": "Le tégument de psyllium et l'oignon blanc mènent la gamme, avec l'ashwagandha, la betterave et l'amla, puis la pulpe de tamarin, l'amchur et le kasuri methi. Chaque lot est analysé et les chargements mixtes sont bienvenus.",
-  "home.j_range_cta": "Voir les huit produits phares"
+  "home.j_range_cta": "Voir les huit produits phares",
+
+  "nav.all_products": "Tous les produits",
+  "hero.dock_h": "Prêt à chiffrer cette qualité ?",
+  "hero.dock_sub": "Indiquez-nous la qualité, la quantité et votre port de destination. Nous répondons sous 24 heures avec le prix FOB du jour, et un échantillon de 500 g peut suivre.",
+  "home.j_pill_anchors": "ingrédients phares",
+  "home.j_pill_onreq": "autres sur demande"
 }

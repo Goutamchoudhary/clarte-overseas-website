@@ -2444,5 +2444,11 @@
   "blend.brief": "Briefing für individuelle Mischung",
   "home.j_range_heading": "Acht Kernzutaten, mehr auf Anfrage",
   "home.j_range_sub": "Flohsamenschalen und weiße Zwiebel führen das Sortiment an, gefolgt von Ashwagandha, Roter Bete und Amla, dann Tamarindenmark, Amchur und Kasuri Methi. Jede Charge wird geprüft, gemischte Ladungen sind willkommen.",
-  "home.j_range_cta": "Die acht Kernprodukte ansehen"
+  "home.j_range_cta": "Die acht Kernprodukte ansehen",
+
+  "nav.all_products": "Alle Produkte",
+  "hero.dock_h": "Bereit für ein Angebot zu dieser Qualität?",
+  "hero.dock_sub": "Nennen Sie uns Qualität, Menge und Zielhafen. Wir antworten innerhalb von 24 Stunden mit dem aktuellen FOB-Preis, und eine 500-g-Probe kann folgen.",
+  "home.j_pill_anchors": "Kernzutaten",
+  "home.j_pill_onreq": "weitere auf Anfrage"
 }

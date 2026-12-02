@@ -8,12 +8,18 @@ import Vector from "./Vector.astro";
 import { anchors, GROUPS, ordinal, onRequest } from "../data/heroes";
 import { getProduct } from "../data/products";
 import en from "../../public/i18n/en.json";
+import { srcsetFor, SIZES } from "../lib/responsive-img";
+import type { Anchor } from "../data/heroes";
+import type { Product } from "../data/products";
 
 const E = en as Record<string, string>;
 const t = (k: string) => { if (!(k in E)) throw new Error(`Missing i18n key ${k}`); return E[k]; };
 const pk = (slug: string) => slug.replace(/-/g, "_");
 const cards = anchors.map((h) => ({ h, p: getProduct(h.slug)!, href: `/products/${getProduct(h.slug)!.category}/${h.slug}` }));
 const lead = cards[0].h;
+// Photos from the live site where one matches the anchor; tamarind (powder
+// photo, pulp product) and kasuri methi (none) keep their drawings.
+const pic = (h: Anchor, p: Product) => (h.slug === "tamarind-powder" ? undefined : p.listImage || p.image);
 ---
 <section class="hp-hero">
   <div class="j-wrap">
@@ -35,7 +41,7 @@ const lead = cards[0].h;
 <div class="hp-dawn" aria-hidden="true"></div>
 
 {GROUPS.map((g, gi) => (
-  <section class="hp-grid-sec">
+  <section class="hp-grid-sec" id={`grp-${g}`}>
     <div class="j-wrap">
       <div class="hp-grp-head">
         <h2><span class="hp-grp-n">{`0${gi + 1}`}</span> <span data-i18n={`hero.grp_${g}`}>{t(`hero.grp_${g}`)}</span></h2>
@@ -48,9 +54,9 @@ const lead = cards[0].h;
           const shown = big ? ships : ships.slice(0, 4);
           return (
             <article class={`hp-card${big ? " hp-card-lead" : ""}`}>
-              <a href={href} class="hp-card-art" style={`background:${h.tint}`} tabindex="-1" aria-hidden="true">
+              <a href={href} class={`hp-card-art${pic(h, p) ? " hp-card-photo" : ""}`} style={`background:${h.tint}`} tabindex="-1" aria-hidden="true">
                 <span class="hp-rank">{ordinal(h)}</span>
-                <Vector name={h.img} />
+                {pic(h, p) ? <img src={pic(h, p)} srcset={srcsetFor(pic(h, p)!)} sizes={big ? "(max-width: 760px) 92vw, 560px" : SIZES.card} alt="" width="1200" height={p.listImage ? 675 : 1200} loading="lazy" decoding="async" /> : <Vector name={h.img} />}
               </a>
               <div class="hp-card-body">
                 {big && <span class="eyebrow"><span data-i18n="hero.lead_badge">{t("hero.lead_badge")}</span></span>}
@@ -100,7 +106,7 @@ const lead = cards[0].h;
   </div>
 </section>
 
-<section class="hp-sec hp-sec-last" id="on-request">
+<section class="hp-sec" id="on-request">
   <div class="j-wrap">
     <div class="hp-pantry">
       <div class="hp-pantry-head">
@@ -127,6 +133,31 @@ const lead = cards[0].h;
         <p data-i18n="hero.or_foot">{t("hero.or_foot")}</p>
         <button type="button" class="hp-btn-ghost" data-open-enquire data-product="On-request ingredient"><span data-i18n="hero.or_cta">{t("hero.or_cta")}</span></button>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Paperwork that ships with every order: the live site's document set,
+     drawn as a fanned stack of sheets. -->
+<section class="hp-sec hp-sec-last" id="documents">
+  <div class="j-wrap">
+    <div class="hp-docs-sec">
+      <div class="hp-docs-head">
+        <span class="eyebrow"><span data-i18n="products.docs_eyebrow">{t("products.docs_eyebrow")}</span></span>
+        <h2 class="j-h2" data-i18n="products.docs_heading">{t("products.docs_heading")}</h2>
+        <p class="hp-note" data-i18n="products.docs_sub">{t("products.docs_sub")}</p>
+      </div>
+      <ol class="hp-sheets">
+        {["doc-invoice", "doc-packing-list", "doc-origin", "doc-analysis", "doc-spec"].map((v, i) => (
+          <li style={`--i:${i}`}>
+            <span class="hp-sheet-n" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+            <span class="hp-sheet-art" aria-hidden="true"><Vector name={v} /></span>
+            <b data-i18n={`products.doc${i + 1}_title`}>{t(`products.doc${i + 1}_title`)}</b>
+            <span data-i18n={`products.doc${i + 1}_desc`}>{t(`products.doc${i + 1}_desc`)}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="hp-docs-note" data-i18n="products.docs_note">{t("products.docs_note")}</p>
     </div>
   </div>
 </section>

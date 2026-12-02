@@ -2444,5 +2444,11 @@
   "blend.brief": "맞춤 블렌드 개요",
   "home.j_range_heading": "8가지 주력 원료, 그 외는 요청 시",
   "home.j_range_sub": "차전자피와 백양파를 필두로 아슈와간다, 비트, 암라, 그리고 타마린드 펄프, 암추르, 카수리 메티. 모든 로트를 실험실에서 검사하며 혼적도 환영합니다.",
-  "home.j_range_cta": "8가지 주력 제품 보기"
+  "home.j_range_cta": "8가지 주력 제품 보기",
+
+  "nav.all_products": "전체 제품",
+  "hero.dock_h": "이 등급의 가격을 받아보시겠어요?",
+  "hero.dock_sub": "등급, 수량, 도착항을 알려 주세요. 24시간 이내에 오늘의 FOB 가격으로 답변드리며, 500 g 샘플도 보내드릴 수 있습니다.",
+  "home.j_pill_anchors": "핵심 원료",
+  "home.j_pill_onreq": "그 외 요청 시 공급"
 }

@@ -2,7 +2,15 @@
 // Shared site navigation (sticky full-width white bar). Links without a built
 // page yet use data-nolink (no navigation); see /js/script.js.
 import { LANGUAGES } from "../consts";
-import { categories } from "../data/products";
+import { categories, getProduct } from "../data/products";
+import { anchors, GROUPS } from "../data/heroes";
+import { isVersion } from "../data/site-options";
+import en from "../../public/i18n/en.json";
+// v3: the menu lists the eight anchors in their three groups, then custom blends
+// and the on-request range. v1 keeps the category list.
+const v3 = isVersion("v3");
+const E = en as Record<string, string>;
+const groups = GROUPS.map((g) => ({ g, items: anchors.filter((a) => a.group === g).map((a) => { const p = getProduct(a.slug)!; const k = a.slug.replace(/-/g, "_"); return { href: `/products/${p.category}/${p.slug}`, key: `hero.${k}_short`, name: E[`hero.${k}_short`], art: `/assets/img/products/art/${a.slug}.svg`, tint: a.tint }; }) }));
 const path = (Astro.url.pathname.replace(/\/+$/, "") || "/");
 const isHome = path === "/";
 const isAbout = path === "/about";
@@ -33,11 +41,33 @@ const isExport = path === "/how-we-export";
             <svg class="w-3.5 h-3.5 nav-dd-caret" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
           </a>
           <div class="nav-dd-menu">
+            {v3 ? (
+              <div class="nav-dd-card nav-mega">
+                <div class="nav-mega-cols">
+                  {groups.map(({ g, items }) => (
+                    <div class="nav-mega-col">
+                      <p class="nav-mega-h" data-i18n={`hero.grp_${g}`}>{E[`hero.grp_${g}`]}</p>
+                      {items.map((x) => <a href={x.href} class={`nav-mega-item ${path === x.href ? "is-on" : ""}`}><span class="nav-mega-art" style={`background:${x.tint}`}><img src={x.art} alt="" width="34" height="34" loading="lazy" decoding="async" /></span><span data-i18n={x.key}>{x.name}</span></a>)}
+                    </div>
+                  ))}
+                </div>
+                <div class="nav-mega-foot">
+                  <a href="/products/custom-blends" class="nav-mega-blend">
+                    <span class="nav-mega-blend-k" data-i18n="hero.svc">{E["hero.svc"]}</span>
+                    <b><span data-i18n="hero.svc_ha">{E["hero.svc_ha"]}</span> <span data-i18n="hero.svc_hb">{E["hero.svc_hb"]}</span></b>
+                  </a>
+                  <a href="/products/custom-blends/build-your-blend" class="nav-mega-link" data-i18n="hero.svc_build">{E["hero.svc_build"]}</a>
+                  <a href="/products#on-request" class="nav-mega-link" data-i18n="hero.or_eyebrow">{E["hero.or_eyebrow"]}</a>
+                  <a href="/products" class="nav-mega-link nav-mega-all"><span data-i18n="nav.all_products">{E["nav.all_products"]}</span> <span aria-hidden="true">→</span></a>
+                </div>
+              </div>
+            ) : (
             <div class="nav-dd-card">
               {categories.map((c) => (
                 <a href={`/products/${c.slug}`} class="nav-dd-item" data-i18n={`products.cat_${c.slug.replace(/-/g,'_')}_name`}>{c.name}</a>
               ))}
             </div>
+            )}
           </div>
         </div>
         <a href="/how-we-export" class={`nav-link text-[15px] ${isExport ? "active" : ""}`}><span data-i18n="nav.how_we_export">How We Export</span></a>
@@ -130,7 +160,18 @@ const isExport = path === "/how-we-export";
         </div>
         <div class="mobile-cat-list" id="mobileCatList">
           <div class="mobile-cat-list-inner">
-            {categories.map((c) => (
+            {v3 ? (
+              <Fragment>
+                {groups.map(({ g, items }) => (
+                  <Fragment>
+                    <p class="mobile-grp" data-i18n={`hero.grp_${g}`}>{E[`hero.grp_${g}`]}</p>
+                    {items.map((x) => <a href={x.href} class="mobile-sub mobile-sub-art"><span class="nav-mega-art" style={`background:${x.tint}`}><img src={x.art} alt="" width="26" height="26" loading="lazy" decoding="async" /></span><span data-i18n={x.key}>{x.name}</span></a>)}
+                  </Fragment>
+                ))}
+                <a href="/products/custom-blends" class="mobile-sub mobile-sub-blend"><span data-i18n="hero.svc_ha">{E["hero.svc_ha"]}</span> <span data-i18n="hero.svc_hb">{E["hero.svc_hb"]}</span></a>
+                <a href="/products#on-request" class="mobile-sub" data-i18n="hero.or_eyebrow">{E["hero.or_eyebrow"]}</a>
+              </Fragment>
+            ) : categories.map((c) => (
               <a href={`/products/${c.slug}`} class="mobile-sub" data-i18n={`products.cat_${c.slug.replace(/-/g,'_')}_name`}>{c.name}</a>
             ))}
           </div>

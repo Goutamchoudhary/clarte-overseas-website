@@ -2444,5 +2444,11 @@
   "blend.brief": "Özel karışım özeti",
   "home.j_range_heading": "Sekiz ana bileşen, talep üzerine daha fazlası",
   "home.j_range_sub": "Ürün yelpazesine psyllium kabuğu ve beyaz soğan öncülük ediyor; ardından ashwagandha, pancar ve amla, sonra demirhindi posası, amchur ve kasuri methi geliyor. Her parti test edilir, karışık yüklemeler memnuniyetle kabul edilir.",
-  "home.j_range_cta": "Sekiz ana ürünü görün"
+  "home.j_range_cta": "Sekiz ana ürünü görün",
+
+  "nav.all_products": "Tüm ürünler",
+  "hero.dock_h": "Bu kalite için fiyat almaya hazır mısınız?",
+  "hero.dock_sub": "Kaliteyi, miktarı ve varış limanınızı bize bildirin. 24 saat içinde günün FOB fiyatıyla yanıt veriyoruz; ardından 500 g numune gönderebiliriz.",
+  "home.j_pill_anchors": "ana içerik",
+  "home.j_pill_onreq": "diğerleri talep üzerine"
 }

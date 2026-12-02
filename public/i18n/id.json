@@ -2444,5 +2444,11 @@
   "blend.brief": "Ringkasan campuran khusus",
   "home.j_range_heading": "Delapan bahan utama, lainnya sesuai permintaan",
   "home.j_range_sub": "Sekam psyllium dan bawang bombay putih memimpin rangkaian, bersama ashwagandha, bit merah, dan amla, lalu pulp asam jawa, amchur, dan kasuri methi. Setiap lot diuji, dan muatan campuran dipersilakan.",
-  "home.j_range_cta": "Lihat delapan produk utama"
+  "home.j_range_cta": "Lihat delapan produk utama",
+
+  "nav.all_products": "Semua produk",
+  "hero.dock_h": "Siap meminta harga untuk grade ini?",
+  "hero.dock_sub": "Sebutkan grade, jumlah, dan pelabuhan tujuan Anda. Kami membalas dalam 24 jam dengan harga FOB hari ini, dan sampel 500 g dapat menyusul.",
+  "home.j_pill_anchors": "bahan utama",
+  "home.j_pill_onreq": "lainnya atas permintaan"
 }

@@ -2444,5 +2444,11 @@
   "blend.brief": "Brief för egen blandning",
   "home.j_range_heading": "Åtta kärningredienser, fler på förfrågan",
   "home.j_range_sub": "Psylliumskal och vit lök leder sortimentet, med ashwagandha, rödbeta och amla, och därefter tamarindmassa, amchur och kasuri methi. Varje parti testas och blandade laster är välkomna.",
-  "home.j_range_cta": "Se de åtta kärnprodukterna"
+  "home.j_range_cta": "Se de åtta kärnprodukterna",
+
+  "nav.all_products": "Alla produkter",
+  "hero.dock_h": "Redo att få pris på den här kvaliteten?",
+  "hero.dock_sub": "Berätta kvalitet, kvantitet och destinationshamn. Vi svarar inom 24 timmar med dagens FOB-pris, och ett prov på 500 g kan följa.",
+  "home.j_pill_anchors": "huvudingredienser",
+  "home.j_pill_onreq": "fler på begäran"
 }

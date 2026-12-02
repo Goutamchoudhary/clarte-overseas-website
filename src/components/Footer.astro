@@ -3,6 +3,13 @@
 // Layered gradient + trust strip + watermark (not a flat dark block).
 import { SOCIAL, CONTACT } from "../consts";
 import { categories } from "../data/products";
+import { GROUPS } from "../data/heroes";
+import { isVersion } from "../data/site-options";
+import en from "../../public/i18n/en.json";
+// v3 has no category pages: the column links the three anchor groups on
+// /products, custom blends and the on-request range.
+const v3 = isVersion("v3");
+const E = en as Record<string, string>;
 ---
 <footer class="site-footer text-slate-300">
   <div class="footer-topline"></div>
@@ -44,7 +51,14 @@ import { categories } from "../data/products";
       <div class="lg:col-span-3">
         <h3 class="font-head font-semibold text-white mb-4"><span data-i18n="footer.col_products">Products</span></h3>
         <ul class="space-y-2.5 text-sm">
-          {categories.map((c) => (
+          {v3 ? (
+            <Fragment>
+              {GROUPS.map((g) => <li><a href={`/products#grp-${g}`} class="footer-link" data-i18n={`hero.grp_${g}`}>{E[`hero.grp_${g}`]}</a></li>)}
+              <li><a href="/products/custom-blends" class="footer-link"><span data-i18n="hero.svc_ha">{E["hero.svc_ha"]}</span> <span data-i18n="hero.svc_hb">{E["hero.svc_hb"]}</span></a></li>
+              <li><a href="/products/custom-blends/build-your-blend" class="footer-link" data-i18n="hero.svc_build">{E["hero.svc_build"]}</a></li>
+              <li><a href="/products#on-request" class="footer-link" data-i18n="hero.or_eyebrow">{E["hero.or_eyebrow"]}</a></li>
+            </Fragment>
+          ) : categories.map((c) => (
             <li><a href={`/products/${c.slug}`} class="footer-link" data-i18n={`products.cat_${c.slug.replace(/-/g,'_')}_name`}>{c.name}</a></li>
           ))}
         </ul>

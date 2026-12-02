@@ -2446,5 +2446,12 @@
 
   "home.j_range_heading": "Eight anchor ingredients, more on request",
   "home.j_range_sub": "Psyllium husk and white onion lead the range, with ashwagandha, beetroot and amla, then tamarind pulp, amchur and kasuri methi. Every lot is tested, and mixed loads are welcome.",
-  "home.j_range_cta": "See the eight anchors"
+  "home.j_range_cta": "See the eight anchors",
+
+  "nav.all_products": "All products",
+  "hero.dock_h": "Ready to price this grade?",
+  "hero.dock_sub": "Tell us the grade, the quantity and your destination port. We reply within 24 hours with today's FOB price, and a 500 g sample can follow.",
+
+  "home.j_pill_anchors": "anchor ingredients",
+  "home.j_pill_onreq": "more on request"
 }

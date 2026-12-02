@@ -3321,5 +3321,11 @@
   "blend.brief": "定制混合料需求",
   "home.j_range_heading": "八种主打原料，更多按需供应",
   "home.j_range_sub": "以车前子壳和白洋葱为首，还有南非醉茄、甜菜根和余甘子，以及罗望子果肉、青芒果粉和干葫芦巴叶。每批均经实验室检测，欢迎拼箱。",
-  "home.j_range_cta": "查看八种主打产品"
+  "home.j_range_cta": "查看八种主打产品",
+
+  "nav.all_products": "全部产品",
+  "hero.dock_h": "准备好询问此等级的价格了吗？",
+  "hero.dock_sub": "告诉我们等级、数量和目的港。我们会在 24 小时内回复当日 FOB 价格，并可随后寄送 500 g 样品。",
+  "home.j_pill_anchors": "核心原料",
+  "home.j_pill_onreq": "更多可按需供应"
 }
