@@ -102,7 +102,7 @@ export const anchors: Anchor[] = [
     grades: [
       { id: "blocks", lk: "g_blocks", key: [r("format", "@pressed_blocks"), r("acid_tart", "8–12%"), r("colour", "@dark_brown"), r("taste", "@sour_sweet")] },
       { id: "paste", lk: "g_paste", key: [r("format", "@smooth_paste"), r("ph10", "2.5–3.5"), r("colour", "@dark_brown"), r("taste", "@sour_sweet")] },
-      { id: "conc", lk: "g_conc", key: [r("format", "@conc_paste"), r("colour", "@vdark_brown"), r("taste", "@intense_sour")] },
+      { id: "conc", lk: "g_conc", key: [r("format", "@conc_paste"), r("colour", "@vdark_brown"), r("taste", "@intense_sour"), r("steril", "@steril_tam")] },
     ],
     ships: [["uae", "diaspora"], ["om", "diaspora"], ["uk", "diaspora"], ["au", "sourtam"], ["ca", "sourtam"]],
     apps: 3, packing: ["p_tam_blocks", "p_tam_paste"],
@@ -113,7 +113,7 @@ export const anchors: Anchor[] = [
     big: "80–100", bigK: "b_meshpow", defaultGrade: 0,
     grades: [
       { id: "powder", lk: "g_fine", key: [r("mesh", "80–100 mesh"), r("acidity", "@acid_high"), r("colour", "@amchur_col"), r("taste", "@green_mango"), ETO] },
-      { id: "slices", lk: "g_slices", key: [r("format", "@sun_slices"), r("colour", "@pale_cream"), r("taste", "@green_mango")] },
+      { id: "slices", lk: "g_slices", key: [r("format", "@sun_slices"), r("colour", "@pale_cream"), r("taste", "@green_mango"), r("steril", "@steam_req")] },
     ],
     ships: [["uk", "indfs"], ["uae", "indfs"], ["ca", "indfs"], ["au", "indonly"], ["nz", "indonly"], ["us", "indonly"]],
     apps: 3, packing: ["p_bags25"],
@@ -124,8 +124,8 @@ export const anchors: Anchor[] = [
     origin: "Nagaur, Rajasthan", big: "≤ 2%", bigK: "b_stems", defaultGrade: 0,
     grades: [
       { id: "premium", lk: "g_premium", key: [r("colour", "@bright_green"), r("stems", "≤ 2%"), r("ash", "≤ 12%"), r("taste", "@methi_strong")] },
-      { id: "standard", lk: "g_standard", key: [r("colour", "@green"), r("ash", "≤ 12%"), r("taste", "@methi")] },
-      { id: "powder", lk: "g_powder", key: [r("colour", "@olive_green"), r("ash", "≤ 12%"), r("taste", "@methi")] },
+      { id: "standard", lk: "g_standard", key: [r("colour", "@green"), r("ash", "≤ 12%"), r("taste", "@methi"), r("steril", "@steam_req")] },
+      { id: "powder", lk: "g_powder", key: [r("colour", "@olive_green"), r("ash", "≤ 12%"), r("taste", "@methi"), r("steril", "@steam_req")] },
     ],
     ships: [["uk", "indfs"], ["uae", "indfs"], ["ca", "indfs"], ["au", "indonly"], ["nz", "indonly"], ["us", "indonly"]],
     apps: 3, packing: ["p_cartons_liner", "p_retail_req"],
