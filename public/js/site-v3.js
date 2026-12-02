@@ -358,8 +358,11 @@
   });
 })();
 
-// Hero product pages: grade chips swap the spec table, the grade labels and the
-// grade named in the enquiry buttons. /products: specialist-shelf drawers.
+// Anchor product pages: grade chips swap the spec rows, the grade labels and
+// the grade named in the enquiry buttons; destination tabs swap the importer
+// tests; the full spec opens once the spec-sheet form has been sent (event
+// from SpecSheetDialog, or a lead remembered from an earlier visit); the
+// sticky bar steps aside while the closing card shows the same buttons.
 (() => {
   document.querySelectorAll("[data-hero]").forEach((root) => {
     const chips = root.querySelectorAll("[data-grade]");
@@ -370,20 +373,33 @@
       root.querySelectorAll("[data-grade-label]").forEach((el) => { el.hidden = el.getAttribute("data-grade-label") !== id; });
       root.querySelectorAll("[data-hero-product]").forEach((b) => b.setAttribute("data-product", `${b.getAttribute("data-hero-product")} · ${chip.getAttribute("data-grade-en")}`));
     }));
-  });
 
-  let lastTile = null;
-  const close = (d) => { d.hidden = true; document.documentElement.style.overflow = ""; lastTile && lastTile.focus(); };
-  document.querySelectorAll("[data-drawer]").forEach((tile) => tile.addEventListener("click", () => {
-    const d = document.getElementById(`drawer-${tile.getAttribute("data-drawer")}`);
-    if (!d) return;
-    lastTile = tile; d.hidden = false; document.documentElement.style.overflow = "hidden";
-    d.querySelector(".hp-drawer-x")?.focus();
-  }));
-  document.querySelectorAll(".hp-drawer").forEach((d) => {
-    d.querySelectorAll("[data-drawer-close]").forEach((x) => x.addEventListener("click", () => close(d)));
-    // The enquiry dialog opens over the drawer, so close the drawer first.
-    d.querySelectorAll("[data-open-enquire]").forEach((x) => x.addEventListener("click", () => close(d)));
+    root.querySelectorAll("[data-tabs]").forEach((box) => {
+      const tabs = [...box.querySelectorAll('[role="tab"]')];
+      const pick = (tab, focus) => {
+        tabs.forEach((t) => { const on = t === tab; t.setAttribute("aria-selected", String(on)); t.tabIndex = on ? 0 : -1; document.getElementById(t.getAttribute("aria-controls")).hidden = !on; });
+        if (focus) tab.focus();
+      };
+      tabs.forEach((tab, i) => {
+        tab.addEventListener("click", () => pick(tab));
+        tab.addEventListener("keydown", (e) => {
+          const step = { ArrowRight: 1, ArrowLeft: -1, Home: -i, End: tabs.length - 1 - i }[e.key];
+          if (step === undefined) return;
+          e.preventDefault();
+          const dir = document.documentElement.dir === "rtl" && (e.key === "ArrowRight" || e.key === "ArrowLeft") ? -step : step;
+          pick(tabs[(i + dir + tabs.length) % tabs.length], true);
+        });
+      });
+    });
+
+    const open = () => root.setAttribute("data-spec-open", "");
+    try { if (JSON.parse(localStorage.getItem("co_spec_lead") || "null")?.email) open(); } catch {}
+    document.addEventListener("co:spec-unlocked", open);
+
+    const bar = root.querySelector(".hp-sticky");
+    const fin = root.querySelector("[data-final-cta]");
+    if (bar && fin && "IntersectionObserver" in window) {
+      new IntersectionObserver(([e]) => bar.classList.toggle("is-away", e.isIntersecting)).observe(fin);
+    }
   });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".hp-drawer:not([hidden])").forEach(close); });
 })();

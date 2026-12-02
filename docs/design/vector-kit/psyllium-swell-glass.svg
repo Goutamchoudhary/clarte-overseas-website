@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- A spoon of dry psyllium husk beside a glass where the same husk has swollen into a clear gel · use: Psyllium detail page, grade guide (swelling index) -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<path d="M22 132h44l-4 26H26z" fill="#ffffff" stroke="#1f4693" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M27 146h34l-2 10H29z" fill="#eef2fa"/>
+<path d="M30 112c8-10 26-10 32 0z" fill="#e9dcc0"/>
+<g fill="#cdb48a"><ellipse cx="38" cy="108" rx="3" ry="1.6"/><ellipse cx="46" cy="106" rx="3" ry="1.6" transform="rotate(20 46 106)"/><ellipse cx="54" cy="108" rx="3" ry="1.6" transform="rotate(-20 54 108)"/></g>
+<path d="M62 112l22-20" stroke="#8a5a0f" stroke-width="4" stroke-linecap="round"/>
+<path d="M96 96c10-8 22-8 32 0" stroke="#c7861c" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="1 7"/>
+<path d="M122 92l8 4-6 6" stroke="#c7861c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M142 40h56l-6 118h-44z" fill="#ffffff" stroke="#1f4693" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M146 66h48l-4.6 88h-38.8z" fill="#f3ecda"/>
+<path d="M146 66c8 6 16-4 24 2s16-4 24 0" stroke="#e2d2a9" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g fill="#e2d2a9" opacity=".8"><circle cx="158" cy="92" r="3"/><circle cx="178" cy="104" r="4"/><circle cx="164" cy="124" r="3.5"/><circle cx="182" cy="138" r="2.5"/></g>
+<path d="M150 48v100" stroke="#ffffff" stroke-width="3" opacity=".7" stroke-linecap="round"/>
+<g transform="translate(150 16)"><rect width="56" height="20" rx="5" fill="#14213d"/><text x="28" y="14" text-anchor="middle" font-family="Sora,sans-serif" font-size="9" font-weight="800" fill="#ffffff">≥ 40 ml/g</text></g>
+</svg>

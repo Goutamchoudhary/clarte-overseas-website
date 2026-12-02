@@ -1,156 +1,158 @@
 // =============================================================================
-// Hero products, the specialist shelf and the on-request list (Dec 2026 brief:
-// "5 Hero Products"). Products keep their existing records and URLs in
-// products.ts; this file only adds what the new /products page and the hero
-// template need. Rows without a sourced value are left out, not shown as
-// placeholders. Text is English; each label/value has an i18n key (hero.*).
+// The eight anchor products (owner's brief, 2 Dec 2026), the on-request pantry
+// and the destination tabs. Products keep their records and URLs in
+// products.ts; this file only adds what /products and the anchor template need.
 //
-// UNVERIFIED (from the brief, confirm before merge): every MARKETS text (duty
-// rates, in-force dates, the US Section 301 line) and the ashwagandha
-// "Not for EU" note.
+// Every visible string is an i18n key (hero.*); English lives in en.json. Rows
+// without a sourced value are left out, never shown as a [placeholder] — the
+// template throws if a value still contains "[".
+//
+// UNVERIFIED (from the brief; confirm before merge): the market notes (duty
+// lines, NZ FTA date, US Section 301), every "ships to" country and reason,
+// and "Not shipped to EU" for amla and ashwagandha. HS codes for amla,
+// tamarind, amchur and kasuri methi stay as products.ts has them.
 // =============================================================================
 
-export interface HeroRow { k: string; v: string; vk?: string }
-export interface HeroGrade { id: string; label: string; lk: string; suffix?: string; rows: HeroRow[] }
-export interface Hero {
-  slug: string; // product slug in products.ts
-  short: string;
-  img: string; // vector-kit name
+/** A spec row: label key (hero.k_*) plus a literal value or a value key (hero.v_*). */
+export interface Row { k: string; v?: string; vk?: string }
+export interface Grade {
+  id: string;
+  lk: string; // label key, hero.g_*
+  suffix?: string; // literal after the label, e.g. "99%"
+  key: Row[]; // 4–5 rows shown to everyone
+  more?: Row[]; // grade-specific rows shown only after the spec-sheet form
+}
+export type GroupId = "core" | "botanicals" | "kitchen";
+export interface Anchor {
+  slug: string; // products.ts slug (URL unchanged)
+  group: GroupId;
+  img: string; // hero vector (vector kit)
+  art: string; // purpose-made drawing for the unique section
   tint: string;
-  origin?: string; // only where the brief names a cluster
-  big: string; bigK: string; bigLabel: string;
-  ships: string[];
-  markets: (keyof typeof MARKETS)[];
-  route: { k: string; t: string; place?: string }[];
-  grades: HeroGrade[];
+  origin?: string;
+  big: string; bigK: string; // headline figure and its label key
+  notEu?: boolean;
   defaultGrade: number;
-  apps: string[]; // English; keys hero.<pk>_a<n>
-  packing: { k: string; t: string }[];
+  grades: Grade[];
+  ships: [string, string][]; // [country id (hero.c_*), reason id (hero.sr_*)]
+  apps: number; // keys hero.<pk>_a1…aN
+  packing: string[]; // keys hero.p_*
+  part: string; process: string; steril: string; forms: string; // value keys
+  shelf: string; // value key, "" = not stated (row left out)
+  unique: string; // which unique section the template renders
 }
 
-// Spec row labels (keys hero.k_<id>).
-export const ROW_LABELS: Record<string, string> = {
-  purity: "Purity", swelling: "Swelling index", treatment: "Treatment", eto: "ETO / 2-CE", mesh: "Mesh",
-  moisture: "Moisture", micro: "Microbiology", ash: "Total ash", ain: "Acid-insoluble ash", cut: "Cut size",
-  curcumin: "Curcumin", adulter: "Lead chromate / added colour", finish: "Finish", foreign: "Foreign matter",
-  oil: "Volatile oil", colour: "Colour", additives: "Additives", viscosity: "Viscosity (2 h, 1%)",
-  standard: "Specification", galacto: "Galactomannan", ph: "pH (1% solution)",
-};
-// Text values that need translating (keys hero.v_<id>).
-export const ROW_VALUES: Record<string, string> = {
-  steam: "Steam-sterilised", lowmicro: "Low micro", absent: "Absent (tested)", polished: "Polished",
-  deepred: "Natural deep red", noadd: "No added colour or carrier", loq: "Below LOQ",
-};
-const r = (k: string, v: string, vk?: string): HeroRow => ({ k, v, vk });
+export const GROUPS: GroupId[] = ["core", "botanicals", "kitchen"];
 
-// Market rows, word for word from the brief (keys hero.m_<id> / hero.mt_<id>).
-export const MARKETS = {
-  uae: { name: "UAE / Oman", text: "CEPA 0% duty · Arabic + English label for retail · importer handles registration · 4–6 days transit" },
-  uk: { name: "UK", text: "CETA 0% duty (in force 15 Jul 2026) · English label · no product registration" },
-  au: { name: "Australia", text: "ECTA · imported-food inspection (psyllium and guar are low-risk; chilli and sesame are not)" },
-  nz: { name: "New Zealand", text: "FTA in force 20 Oct 2026, 0% duty on all Indian goods · buyer must be an MPI-registered food importer" },
-  us: { name: "USA", text: "Supplier is FDA-registered; FSVP via your importer · currently +10% Section 301 duty on Indian goods" },
-  pl: { name: "Poland / Czechia", text: "0% duty on psyllium and guar · lab report with each lot" },
-};
+const r = (k: string, v: string): Row => (v.startsWith("@") ? { k, vk: v.slice(1) } : { k, v });
+const ETO: Row = { k: "eto", vk: "loq" };
 
-// Tests on every lot (keys hero.t1–t5).
-export const TESTS = ["Salmonella", "ETO / 2-CE", "Aflatoxin", "Pesticide multi-residue", "Lead"];
-
-const ROUTE_GENERIC = [
-  { k: "r_grown", t: "Grown in India" },
-  { k: "r_processed", t: "Processed by vetted partners" },
-  { k: "r_tested", t: "Tested, every lot" },
-  { k: "r_shipped", t: "Shipped FOB Mundra" },
-];
-
-export const heroes: Hero[] = [
+export const anchors: Anchor[] = [
   {
-    slug: "psyllium-husk-powder", short: "Psyllium", img: "psyllium-husk-and-powder", tint: "#f3ecda", origin: "Unjha / Sidhpur, Gujarat",
-    big: "99%", bigK: "b_purity", bigLabel: "top husk purity", ships: ["UK", "AU", "UAE"], markets: ["uk", "au", "uae", "us", "pl", "nz"],
-    route: [{ k: "r_grown", t: "Grown in India", place: "North Gujarat" }, { k: "r_traded", t: "Traded", place: "Unjha mandi" }, { k: "r_processed", t: "Processed by vetted partners", place: "Unjha / Sidhpur" }, { k: "r_tested", t: "Tested, every lot" }, { k: "r_shipped", t: "Shipped FOB Mundra" }],
-    defaultGrade: 2,
-    grades: [95, 98, 99].map((n) => ({ id: `husk${n}`, label: "Husk", lk: "g_husk", suffix: `${n}%`, rows: [r("purity", `${n}%`), r("swelling", "≥ 40–45 ml/g"), r("treatment", "", "steam"), r("eto", "", "loq")] }))
-      .concat([98, 99].map((n) => ({ id: `powder${n}`, label: "Powder", lk: "g_powder", suffix: `${n}%`, rows: [r("purity", `${n}%`), r("mesh", "40–100 mesh"), r("swelling", "≥ 40–45 ml/g"), r("treatment", "", "steam"), r("eto", "", "loq")] }))),
-    apps: ["Fibre supplements", "Gluten-free bakery", "Drink mixes", "Pet food"],
-    packing: [{ k: "p_bags", t: "25 kg paper or HDPE bags" }, { k: "p_bigbags", t: "Big bags on request" }, { k: "p_fcl_psyllium", t: "20' FCL ≈ 16–20 t" }],
+    slug: "psyllium-husk-powder", group: "core", img: "psyllium-husk-and-powder", art: "psyllium-swell-glass", tint: "#f3ecda",
+    origin: "Unjha / Sidhpur, Gujarat", big: "99%", bigK: "b_purity", defaultGrade: 2,
+    grades: [95, 98, 99].map((n) => ({ id: `husk${n}`, lk: "g_husk", suffix: `${n}%`, key: [r("purity", `${n}%`), r("swelling", "≥ 40 ml/g"), r("lem", "≤ 1.0%"), r("treatment", "@steam"), ETO], more: [r("colour", "@psy_husk_col"), r("taste", "@bland")] }))
+      .concat([98, 99].map((n) => ({ id: `powder${n}`, lk: "g_powder", suffix: `${n}%`, key: [r("purity", `${n}%`), r("mesh", "40–100 mesh"), r("swelling", "≥ 40 ml/g"), r("treatment", "@steam"), ETO], more: [r("colour", "@psy_pow_col"), r("taste", "@bland")] }))),
+    ships: [["uk", "fibre"], ["au", "fibre"], ["nz", "fibre"], ["uae", "fibre"], ["pl", "origin"], ["cz", "origin"], ["us", "origin"]],
+    apps: 4, packing: ["p_bags", "p_bigbags", "p_fcl_psyllium"],
+    part: "part_husk", process: "proc_psy", steril: "steam_never_eto", forms: "forms_psy", shelf: "shelf24", unique: "psyllium",
   },
   {
-    slug: "white-onion-powder", short: "White onion", img: "white-onion-forms", tint: "#f7f0da", origin: "Mahuva, Gujarat",
-    big: "80–100", bigK: "b_mesh", bigLabel: "mesh powder", ships: ["UAE", "UK"], markets: ["uae", "uk", "us"],
-    route: [{ k: "r_grown", t: "Grown in India", place: "Mahuva belt, Gujarat" }, { k: "r_processed", t: "Processed by vetted partners", place: "Mahuva" }, { k: "r_tested", t: "Tested, every lot" }, { k: "r_shipped", t: "Shipped FOB Mundra" }],
-    defaultGrade: 0,
+    slug: "white-onion-powder", group: "core", img: "white-onion-forms", art: "onion-cut-ladder", tint: "#f7f0da",
+    origin: "Mahuva, Gujarat", big: "80–100", bigK: "b_meshpow", defaultGrade: 0,
     grades: [
-      { id: "powder", label: "Powder", lk: "g_powder", rows: [r("mesh", "80–100 mesh"), r("moisture", "≤ 6%"), r("micro", "", "lowmicro"), r("ash", "≤ 5.0%"), r("ain", "≤ 0.5%")] },
-      { id: "kibbled", label: "Kibbled", lk: "g_kibbled", rows: [r("cut", "10–15 mm"), r("moisture", "≤ 6%"), r("micro", "", "lowmicro")] },
-      { id: "minced", label: "Minced", lk: "g_minced", rows: [r("cut", "1–3 mm"), r("moisture", "≤ 6%"), r("micro", "", "lowmicro")] },
+      { id: "powder", lk: "g_powder", key: [r("mesh", "80–100 mesh"), r("moisture", "≤ 6%"), r("ash", "≤ 5.0%"), r("ain", "≤ 0.5%"), r("so2", "@none_added")], more: [r("colour", "@creamy"), r("taste", "@onion_taste")] },
+      { id: "minced", lk: "g_minced", key: [r("cut", "1–3 mm"), r("moisture", "≤ 6%"), r("ash", "≤ 5.0%"), r("so2", "@none_added")], more: [r("colour", "@creamy"), r("taste", "@onion_taste")] },
+      { id: "kibbled", lk: "g_kibbled", key: [r("cut", "10–15 mm"), r("moisture", "≤ 6%"), r("ash", "≤ 5.0%"), r("so2", "@none_added")], more: [r("colour", "@creamy"), r("taste", "@onion_taste")] },
     ],
-    apps: ["Seasonings and snack coatings", "Soups and sauces", "Ready meals"],
-    packing: [{ k: "p_bags25", t: "25 kg bags with food-grade liner" }, { k: "p_fcl_onion", t: "20' FCL ≈ 12–16 t" }],
+    ships: [["uae", "season"], ["uk", "season"], ["us", "season"], ["pl", "price"], ["ru", "price"]],
+    apps: 3, packing: ["p_bags25", "p_fcl_onion"],
+    part: "part_bulb", process: "proc_onion", steril: "steam_req", forms: "forms_onion", shelf: "shelf24", unique: "onion",
   },
   {
-    slug: "turmeric-powder", short: "Turmeric", img: "turmeric-fingers-and-powder", tint: "#fbefd2",
-    big: "3–5%", bigK: "b_curcumin", bigLabel: "curcumin", ships: ["UAE", "UK"], markets: ["uae", "uk", "us"],
-    route: ROUTE_GENERIC, defaultGrade: 0,
+    slug: "ashwagandha-powder", group: "botanicals", img: "ashwagandha-root-only", art: "ashwagandha-root-leaf", tint: "#f1e6d3",
+    origin: "Madhya Pradesh", big: "1.5–2.5%", bigK: "b_withan", notEu: true, defaultGrade: 0,
+    grades: ["1.5%", "2.0%", "2.5%"].map((w) => ({ id: `w${w.replace(".", "")}`, lk: "g_withan", suffix: w, key: [r("withan", w), r("leaf", "@root_only"), r("mesh", "80 mesh"), r("treatment", "@steam_req_short"), ETO], more: [r("colour", "@ash_col"), r("taste", "@earthy_bitter")] })),
+    ships: [["us", "supp"], ["uk", "supp"], ["au", "native"], ["ca", "native"]],
+    apps: 3, packing: ["p_bags25"],
+    part: "part_root", process: "proc_ash", steril: "steam_req", forms: "forms_ash", shelf: "shelf24", unique: "ashwagandha",
+  },
+  {
+    slug: "beetroot-powder", group: "botanicals", img: "beetroot-powder-colour", art: "beet-colour-drops", tint: "#f6e3ea",
+    big: "≤ 6%", bigK: "b_moisture", defaultGrade: 0,
+    grades: [{ id: "powder", lk: "g_powder", key: [r("mesh", "60–80 mesh"), r("moisture", "≤ 6%"), r("colour", "@deepred"), r("carrier", "@no_carrier"), ETO], more: [r("taste", "@sweet_earthy")] }],
+    ships: [["uae", "colour"], ["uk", "colour"], ["de", "consistent"], ["at", "consistent"]],
+    apps: 3, packing: ["p_cartons"],
+    part: "part_root", process: "proc_beet", steril: "steam_req", forms: "forms_powder", shelf: "shelf1824", unique: "beetroot",
+  },
+  {
+    slug: "amla-powder", group: "botanicals", img: "amla-gooseberry-powder", art: "amla-drying-trays", tint: "#eef1dc",
+    big: "60–80", bigK: "b_mesh", notEu: true, defaultGrade: 0,
     grades: [
-      { id: "powder", label: "Powder", lk: "g_powder", rows: [r("curcumin", "3–5%"), r("mesh", "60–80 mesh"), r("adulter", "", "absent"), r("ash", "≤ 7.0%"), r("ain", "≤ 1.5%")] },
-      { id: "fingers", label: "Fingers", lk: "g_fingers", rows: [r("curcumin", "3–5%"), r("finish", "", "polished"), r("adulter", "", "absent")] },
+      { id: "shade", lk: "g_shade", key: [r("mesh", "60–80 mesh"), r("drying", "@shade_dried"), r("colour", "@amla_light"), r("taste", "@sour_astr"), ETO] },
+      { id: "hotair", lk: "g_hotair", key: [r("mesh", "60–80 mesh"), r("drying", "@hotair_dried"), r("colour", "@amla_dark"), r("taste", "@sour_astr"), ETO] },
     ],
-    apps: ["Curry and spice blends", "Natural colour in sauces and snacks", "Whole fingers for grinders"],
-    packing: [{ k: "p_bags25", t: "25 kg bags with food-grade liner" }],
+    ships: [["us", "supphair"], ["uae", "supphair"], ["sa", "supphair"], ["my", "onlyorigin"], ["sg", "onlyorigin"]],
+    apps: 3, packing: ["p_bags25"],
+    part: "part_amla", process: "proc_amla", steril: "steam_req", forms: "forms_powder", shelf: "shelf1824", unique: "amla",
   },
   {
-    slug: "cumin-seeds", short: "Cumin", img: "cumin-seed-scoop", tint: "#efe3cf",
-    big: "99%", bigK: "b_europe", bigLabel: "Europe quality", ships: ["UAE", "BD"], markets: ["uae", "us"],
-    route: ROUTE_GENERIC, defaultGrade: 1,
+    slug: "tamarind-powder", group: "kitchen", img: "tamarind-pulp-block", art: "tamarind-format-trio", tint: "#f1e4da",
+    big: "8–12%", bigK: "b_acid_tart", defaultGrade: 0,
     grades: [
-      { id: "singapore", label: "Singapore quality", lk: "g_singapore", rows: [r("purity", "98%"), r("foreign", "≤ 1%"), r("oil", "≥ 2.5% v/w"), r("ash", "≤ 9.5%")] },
-      { id: "europe", label: "Europe quality", lk: "g_europe", rows: [r("purity", "99%"), r("foreign", "≤ 0.5%"), r("oil", "≥ 2.5% v/w"), r("ash", "≤ 9.5%")] },
+      { id: "blocks", lk: "g_blocks", key: [r("format", "@pressed_blocks"), r("acid_tart", "8–12%"), r("colour", "@dark_brown"), r("taste", "@sour_sweet")] },
+      { id: "paste", lk: "g_paste", key: [r("format", "@smooth_paste"), r("ph10", "2.5–3.5"), r("colour", "@dark_brown"), r("taste", "@sour_sweet")] },
+      { id: "conc", lk: "g_conc", key: [r("format", "@conc_paste"), r("colour", "@vdark_brown"), r("taste", "@intense_sour")] },
     ],
-    apps: ["Spice grinders", "Curry and seasoning blends", "Ethnic grocers and food service"],
-    packing: [{ k: "p_bags2550", t: "25–50 kg bags" }, { k: "p_fcl_cumin", t: "20' FCL ≈ 18–25 t" }],
+    ships: [["uae", "diaspora"], ["om", "diaspora"], ["uk", "diaspora"], ["au", "sourtam"], ["ca", "sourtam"]],
+    apps: 3, packing: ["p_tam_blocks", "p_tam_paste"],
+    part: "part_tam", process: "proc_tam", steril: "steril_tam", forms: "forms_tam", shelf: "", unique: "tamarind",
   },
   {
-    slug: "beetroot-powder", short: "Beetroot", img: "beetroot-powder-colour", tint: "#f6e3ea",
-    big: "≤ 6%", bigK: "b_moisture", bigLabel: "moisture", ships: ["UAE", "UK"], markets: ["uae", "uk", "us"],
-    route: ROUTE_GENERIC, defaultGrade: 0,
-    grades: [{ id: "powder", label: "Powder", lk: "g_powder", rows: [r("colour", "", "deepred"), r("mesh", "60–80 mesh"), r("moisture", "≤ 6%"), r("micro", "", "lowmicro"), r("additives", "", "noadd")] }],
-    apps: ["Natural red in bakery and confectionery", "Drink and smoothie mixes", "Coloured snack seasonings"],
-    packing: [{ k: "p_cartons", t: "20–25 kg lined cartons or bags" }],
+    slug: "amchur-powder", group: "kitchen", img: "amchur-dry-mango", art: "amchur-sun-slices", tint: "#f6eed6",
+    big: "80–100", bigK: "b_meshpow", defaultGrade: 0,
+    grades: [
+      { id: "powder", lk: "g_fine", key: [r("mesh", "80–100 mesh"), r("acidity", "@acid_high"), r("colour", "@amchur_col"), r("taste", "@green_mango"), ETO] },
+      { id: "slices", lk: "g_slices", key: [r("format", "@sun_slices"), r("colour", "@pale_cream"), r("taste", "@green_mango")] },
+    ],
+    ships: [["uk", "indfs"], ["uae", "indfs"], ["ca", "indfs"], ["au", "indonly"], ["nz", "indonly"], ["us", "indonly"]],
+    apps: 3, packing: ["p_bags25"],
+    part: "part_mango", process: "proc_amchur", steril: "steam_req", forms: "forms_amchur", shelf: "shelf1824", unique: "amchur",
   },
   {
-    slug: "guar-gum-powder", short: "Guar gum", img: "guar-gum-e412", tint: "#eef3e4",
-    big: "200", bigK: "b_mesh", bigLabel: "mesh", ships: ["USA", "UAE", "OM"], markets: ["us", "uae", "pl"],
-    route: ROUTE_GENERIC, defaultGrade: 0,
-    grades: [{ id: "e412", label: "Food grade E412", lk: "g_e412", rows: [r("mesh", "200 mesh"), r("viscosity", "3,500–5,500 cps"), r("standard", "E412 / FCC"), r("galacto", "≥ 80%"), r("ph", "5.5–7.0")] }],
-    apps: ["Dairy and ice cream", "Bakery and gluten-free", "Sauces and dressings", "Pet food"],
-    packing: [{ k: "p_bags25", t: "25 kg bags with food-grade liner" }],
+    slug: "kasuri-methi", group: "kitchen", img: "kasuri-methi-leaf", art: "methi-leaf-grades", tint: "#eaf0dc",
+    origin: "Nagaur, Rajasthan", big: "≤ 2%", bigK: "b_stems", defaultGrade: 0,
+    grades: [
+      { id: "premium", lk: "g_premium", key: [r("colour", "@bright_green"), r("stems", "≤ 2%"), r("ash", "≤ 12%"), r("taste", "@methi_strong")] },
+      { id: "standard", lk: "g_standard", key: [r("colour", "@green"), r("ash", "≤ 12%"), r("taste", "@methi")] },
+      { id: "powder", lk: "g_powder", key: [r("colour", "@olive_green"), r("ash", "≤ 12%"), r("taste", "@methi")] },
+    ],
+    ships: [["uk", "indfs"], ["uae", "indfs"], ["ca", "indfs"], ["au", "indonly"], ["nz", "indonly"], ["us", "indonly"]],
+    apps: 3, packing: ["p_cartons_liner", "p_retail_req"],
+    part: "part_leaf", process: "proc_methi", steril: "steam_req", forms: "forms_methi", shelf: "", unique: "methi",
   },
 ];
 
-export const HERO_SLUGS = new Set(heroes.map((h) => h.slug));
-export const heroFor = (slug: string) => heroes.find((h) => h.slug === slug);
+export const HERO_SLUGS = new Set(anchors.map((a) => a.slug));
+export const heroFor = (slug: string) => anchors.find((a) => a.slug === slug);
+/** Two-digit position among the eight, e.g. "03". */
+export const ordinal = (a: Anchor) => String(anchors.indexOf(a) + 1).padStart(2, "0");
 
-// Specialist shelf: ten products with a clear buyer. `slug` links the existing
-// product page; chaat seasoning has none yet. Colour dots follow each product.
-export const shelf = [
-  { code: "Aw", slug: "ashwagandha-powder", market: "USA", c: "#c8a97e", use: "Dietary-ingredient brands", notEu: true },
-  { code: "Fo", slug: "fried-onion", market: "UAE · OM · QA", c: "#a0612b", use: "Gulf catering; shelf life 6–9 months" },
-  { code: "Rc", slug: "red-chilli-powder", market: "LK · MY · UAE", c: "#b3261e", use: "Salmonella and aflatoxin tested" },
-  { code: "Mo", slug: "moringa-powder", market: "USA · UK · AU", c: "#6f9a5b", use: "Organic on request" },
-  { code: "Tp", slug: "tamarind-powder", market: "UAE · OM · UK", c: "#6b3e26", use: "Grocers and food service" },
-  { code: "Km", slug: "kasuri-methi", market: "UK · UAE · CA · AU", c: "#7c8f3a", use: "Dried fenugreek leaf" },
-  { code: "Am", slug: "amchur-powder", market: "UK · UAE · CA", c: "#d9b26a", use: "Tangy seasoning base" },
-  { code: "Fe", slug: "fenugreek-seeds", market: "UAE · GCC", c: "#c99a2e", use: "Whole seed spice" },
-  { code: "Cs", slug: "", name: "Tangy chaat seasoning", market: "UK · UAE · CA", c: "#c2410c", use: "Private-label blend" },
-  { code: "Aj", slug: "ajwain-seeds", market: "UAE · UK", c: "#9a8a5a", use: "Whole seed spice" },
-];
+// Destination tabs for "What importers test this product for": framework names
+// only; the numeric limits go on each lot's COA. Keys hero.dest_<id>,
+// rows hero.dt_<id>_1…4 against the four test areas hero.ta1…4.
+export const DESTS = ["eu", "us", "uk", "gcc", "anz", "jp"];
 
-// Taken out of all listings; their pages stay up as "available on request".
+// Short market notes per country chip (keys hero.cn_<id>).
+export const NOTED = new Set(["uk", "uae", "om", "au", "nz", "us", "pl", "cz"]);
+
+// On request: summaries only, no pages. Lid colours follow each ingredient.
+export const onRequest = [
+  { k: "orq_fruit", items: [["mango", "#e9a93b"], ["pomegranate", "#a8303f"], ["banana", "#e8d27a"], ["carrot", "#e0782b"]] },
+  { k: "orq_herbal", items: [["moringa", "#6f9a5b"], ["shatavari", "#d9c59a"], ["triphala", "#8a6a3a"], ["tulsi", "#4f7a46"]] },
+  { k: "orq_spice", items: [["guar", "#e6ecd8"], ["turmeric", "#e0a526"], ["cumin", "#8a6a3a"], ["sesame", "#f1e6c8"]] },
+] as const;
+
+// Taken out of every listing (Dec 2026); their old URLs redirect to /products
+// in vercel.json. Kept here only so the build can assert they are gone.
 export const DROPPED_PRODUCTS = new Set(["giloy-powder", "tomato-powder", "apple-powder", "pineapple-powder"]);
-
-export const ALSO_ON_REQUEST = [
-  { k: "or_herbal", t: "Herbal & superfood", items: "Amla, shatavari, triphala, tulsi" },
-  { k: "or_fruit", t: "Fruit & vegetable powders", items: "Mango, pomegranate, banana, carrot" },
-  { k: "or_spices", t: "More spices", items: "Coriander seed, garlic, ginger, red & pink onion powder" },
-  { k: "or_blends", t: "Private label & custom blends", items: "Your recipe, packed under your brand" },
-];

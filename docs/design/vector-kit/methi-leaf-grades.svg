@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- Three sample cards of kasuri methi: bright premium leaf, standard leaf with a few stems, and milled powder · use: Kasuri methi detail page, leaf grade guide -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<g fill="#ffffff" stroke="#e9eef8" stroke-width="2"><rect x="10" y="30" width="62" height="116" rx="12"/><rect x="79" y="30" width="62" height="116" rx="12"/><rect x="148" y="30" width="62" height="116" rx="12"/></g>
+<g fill="#5f8a2c"><ellipse cx="32" cy="68" rx="9" ry="5" transform="rotate(-30 32 68)"/><ellipse cx="48" cy="62" rx="9" ry="5" transform="rotate(20 48 62)"/><ellipse cx="40" cy="80" rx="9" ry="5" transform="rotate(10 40 80)"/><ellipse cx="54" cy="78" rx="8" ry="4.5" transform="rotate(-40 54 78)"/></g>
+<g fill="#7c9a3c"><ellipse cx="100" cy="68" rx="9" ry="5" transform="rotate(-30 100 68)"/><ellipse cx="118" cy="64" rx="9" ry="5" transform="rotate(20 118 64)"/><ellipse cx="108" cy="82" rx="9" ry="5" transform="rotate(10 108 82)"/></g>
+<path d="M96 88l22-12M112 92l14-4" stroke="#a89a6a" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M160 88c4-18 34-18 38 0z" fill="#8a9a5a"/>
+<g fill="#6f7d43"><circle cx="172" cy="82" r="1.2"/><circle cx="180" cy="78" r="1.2"/><circle cx="188" cy="83" r="1.2"/></g>
+<g><rect x="18" y="108" width="46" height="6" rx="3" fill="#eef2fa"/><rect x="18" y="108" width="10" height="6" rx="3" fill="#c7861c"/><rect x="87" y="108" width="46" height="6" rx="3" fill="#eef2fa"/><rect x="87" y="108" width="22" height="6" rx="3" fill="#c7861c"/></g>
+<g font-family="Sora,sans-serif" font-size="8" font-weight="800" text-anchor="middle" fill="#14213d"><text x="41" y="132">PREMIUM</text><text x="110" y="132">STANDARD</text><text x="179" y="132">POWDER</text></g>
+<circle cx="64" cy="34" r="10" fill="#1f4693"/><path d="M59 34l4 4 6-7" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

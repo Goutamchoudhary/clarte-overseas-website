@@ -139,10 +139,10 @@ const breadcrumbLd = {
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(productLd)} />
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
-    {!(v3 && hero) && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
+    <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
   </Fragment>
 
-  {v3 && hero ? <HeroProduct h={hero} p={p} cat={cat} /> : v3 ? <ProductJourney p={p} cat={cat} specs={specs} faqs={faqs} related={related} stockLabel={stockLabel} stockI18n={stockI18n} isUnavailable={isUnavailable} isComingSoon={isComingSoon} /> : (<Fragment>
+  {v3 && hero ? <HeroProduct h={hero} p={p} cat={cat} faqs={faqs} /> : v3 ? <ProductJourney p={p} cat={cat} specs={specs} faqs={faqs} related={related} stockLabel={stockLabel} stockI18n={stockI18n} isUnavailable={isUnavailable} isComingSoon={isComingSoon} /> : (<Fragment>
   <section class="pd-top" style={`--from:${cat.accentFrom};--to:${cat.accentTo}`}>
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
       <nav class="crumb text-sm reveal" aria-label="Breadcrumb">

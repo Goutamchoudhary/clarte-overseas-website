@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- A raw green mango, sun-dried pale slices on a tray and a beige powder heap · use: Amchur anchor card and detail page -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<path d="M30 96c0-30 22-52 46-50 20 2 28 20 22 40-8 26-30 46-50 44-12-2-18-16-18-34z" fill="#7fa34f"/>
+<path d="M44 92c2-18 14-32 28-32" stroke="#a6c474" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M76 46c2-8 8-12 14-12" stroke="#6b4a2a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M88 34c10-6 20-4 26 2-10 6-20 6-26-2z" fill="#5e8a43"/>
+<rect x="116" y="40" width="92" height="40" rx="8" fill="#f3ecda" stroke="#c9b27a" stroke-width="2"/>
+<g fill="#e6cf8e" stroke="#c4a35c" stroke-width="1.3"><path d="M124 62c6-12 22-14 30-6-8 10-22 14-30 6z"/><path d="M152 54c6-10 20-12 26-4-6 10-20 12-26 4z"/><path d="M176 66c6-10 20-10 26-2-8 8-20 10-26 2z"/></g>
+<path d="M112 136h96c0 14-22 22-48 22s-48-8-48-22z" fill="#1f4693"/>
+<path d="M118 136c8-24 24-36 42-36s34 12 42 36z" fill="#e2c98d"/>
+<path d="M134 120c10-7 22-8 32-4" stroke="#f1e0b4" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>
