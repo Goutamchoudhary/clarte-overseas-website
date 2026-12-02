@@ -362,7 +362,7 @@
 // the grade named in the enquiry buttons; destination tabs swap the importer
 // tests; the full spec opens once the spec-sheet form has been sent (event
 // from SpecSheetDialog, or a lead remembered from an earlier visit); the
-// sticky bar steps aside while the closing card shows the same buttons.
+// sticky bar steps aside once the footer, with its own quote buttons, shows.
 (() => {
   document.querySelectorAll("[data-hero]").forEach((root) => {
     const chips = root.querySelectorAll("[data-grade]");
@@ -397,9 +397,41 @@
     document.addEventListener("co:spec-unlocked", open);
 
     const bar = root.querySelector(".hp-sticky");
-    const fin = root.querySelector("[data-final-cta]");
+    const fin = document.querySelector(".site-footer");
     if (bar && fin && "IntersectionObserver" in window) {
       new IntersectionObserver(([e]) => bar.classList.toggle("is-away", e.isIntersecting)).observe(fin);
     }
+  });
+})();
+
+// Build your blend: ingredient chips toggle, use/pack chips pick one. The
+// summary shows the chips' own (translated) text; "Send my blend brief" writes
+// it into the enquiry form's message before the dialog opens.
+(() => {
+  const root = document.querySelector("[data-blend]");
+  if (!root) return;
+  const chips = (kind) => [...root.querySelectorAll(`[data-pick="${kind}"]`)];
+  const picked = (kind) => chips(kind).filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => b.textContent.trim());
+  const empty = {};
+  root.querySelectorAll("[data-sum]").forEach((dd) => { empty[dd.dataset.sum] = dd.innerHTML; });
+  const render = () => ["ing", "use", "pack"].forEach((k) => {
+    const dd = root.querySelector(`[data-sum="${k}"]`);
+    const v = picked(k);
+    if (v.length) dd.textContent = v.join(", "); else dd.innerHTML = empty[k];
+  });
+  root.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-pick]");
+    if (!b) return;
+    const kind = b.dataset.pick;
+    const on = b.getAttribute("aria-pressed") !== "true";
+    if (kind !== "ing") chips(kind).forEach((x) => x.setAttribute("aria-pressed", "false"));
+    b.setAttribute("aria-pressed", String(kind === "ing" ? on : true));
+    render();
+  });
+  root.querySelector(".bl-send")?.addEventListener("click", () => {
+    const msg = document.querySelector("#enqModal textarea[name='message']");
+    if (!msg) return;
+    const lines = [...root.querySelectorAll(".bl-sum dl > div")].map((d) => `${d.querySelector("dt").textContent.trim()}: ${d.querySelector("dd").textContent.trim()}`);
+    msg.value = `${root.querySelector(".bl-send").dataset.product}\n${lines.join("\n")}`;
   });
 })();

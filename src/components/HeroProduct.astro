@@ -2,14 +2,13 @@
 // Anchor product page (v3, Dec 2026). In order: header, grade chips with a
 // short key spec (4–5 rows), the full spec behind the spec-sheet form, "Your
 // spec", importer tests by destination, the anchor's own section, where it
-// ships, applications, packing & documents, FAQ, the rest of its group, and a
-// closing enquiry card. Every grade/destination panel is rendered on the
+// ships, applications, packing & documents, FAQ and the rest of its group.
+// No closing CTA: the footer's "Get a Quote" column follows straight after. Every grade/destination panel is rendered on the
 // server and toggled with `hidden`, so the translator sees all of it.
 import Vector from "./Vector.astro";
 import { anchors, ordinal, DESTS, NOTED, type Anchor, type Row } from "../data/heroes";
 import { getProduct, type Product, type Category } from "../data/products";
 import { categoryDefaults } from "../data/specs";
-import { CONTACT } from "../consts";
 import en from "../../public/i18n/en.json";
 
 interface Props { h: Anchor; p: Product; cat: Category; faqs: { key: string }[] }
@@ -377,7 +376,7 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
 </section>
 
 {sibs.length > 0 && (
-<section class="hp-sec">
+<section class="hp-sec hp-sec-last">
   <div class="j-wrap">
     <span class="eyebrow"><span data-i18n={`hero.d_more_${h.group}`}>{t(`hero.d_more_${h.group}`)}</span></span>
     <ul class="hp-others">
@@ -387,22 +386,6 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
 </section>
 )}
 
-<section class="hp-sec hp-sec-last">
-  <div class="j-wrap">
-    <div class="hp-final" data-final-cta>
-      <div class="hp-final-text">
-        <span class="eyebrow"><span data-i18n="hero.cta_eyebrow">{t("hero.cta_eyebrow")}</span></span>
-        <h2 class="hp-final-h"><span data-i18n="hero.cta_ha">{t("hero.cta_ha")}</span> <em data-i18n="hero.cta_hb">{t("hero.cta_hb")}</em></h2>
-        <p data-i18n="hero.cta_sub">{t("hero.cta_sub")}</p>
-      </div>
-      <div class="hp-final-act">
-        <button type="button" class="j-btn hp-btn" {...enq()}><span data-i18n="hero.fob">{t("hero.fob")}</span></button>
-        <a href={CONTACT.whatsapp} class="hp-btn-ghost" target="_blank" rel="noopener"><span data-i18n="hero.wa">{t("hero.wa")}</span></a>
-        <a class="hp-final-mail" href="mailto:info@clarteoverseas.com">info@clarteoverseas.com</a>
-      </div>
-    </div>
-  </div>
-</section>
 </div>
 
 <div class="hp-sticky">

@@ -1,0 +1,112 @@
+---
+// Private label & custom blends (v3, Dec 2026). Owner's approved design and
+// copy, minus the facts row (MOQ, pack sizes and lead time were still
+// [placeholders]). Static route, so it wins over /products/[category].
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import EnquiryDialog from "../../../components/EnquiryDialog.astro";
+import Vector from "../../../components/Vector.astro";
+import { SHOW_BLENDS } from "../../../data/blends";
+import { isVersion } from "../../../data/site-options";
+import en from "../../../../public/i18n/en.json";
+
+if (!isVersion("v3")) return Astro.redirect("/products");
+const E = en as Record<string, string>;
+const t = (k: string) => { if (!(k in E)) throw new Error(`Missing i18n key ${k}`); return E[k]; };
+const steps = [1, 2, 3, 4];
+---
+<BaseLayout title="Custom Spice & Powder Blends, Private Label from India" description="Custom food powder blends and private label from India: your recipe or our showcase blends, a lab sample first, COA with every lot, bulk or retail-ready packs.">
+<section class="hp-hero">
+  <div class="j-wrap">
+    <nav class="hp-crumb" aria-label="Breadcrumb"><a href="/products" data-i18n="nav.products">Products</a> / <span data-i18n="blend.crumb">{t("blend.crumb")}</span></nav>
+    <div class="bl-hero">
+      <div>
+        <span class="eyebrow light"><span data-i18n="blend.eyebrow">{t("blend.eyebrow")}</span></span>
+        <h1 class="hp-h1"><span data-i18n="blend.h1a">{t("blend.h1a")}</span> <em data-i18n="blend.h1b">{t("blend.h1b")}</em></h1>
+        <p class="hp-lede" data-i18n="blend.sub">{t("blend.sub")}</p>
+        <div class="hp-card-btns">
+          <button type="button" class="j-btn hp-btn" data-open-enquire data-product={t("blend.brief")}><span data-i18n="blend.cta_recipe">{t("blend.cta_recipe")}</span></button>
+          <a href="/products/custom-blends/build-your-blend" class="hp-btn-ghost hp-btn-ghost-light"><span data-i18n="blend.cta_build">{t("blend.cta_build")}</span></a>
+        </div>
+      </div>
+      <div class="bl-hero-art"><Vector name="recipe-to-pack" /></div>
+    </div>
+    <ol class="bl-route">
+      {steps.map((n) => (
+        <li>
+          <span class="bl-dot" aria-hidden="true"></span>
+          <b data-i18n={`blend.s${n}_t`}>{t(`blend.s${n}_t`)}</b>
+          <span data-i18n={`blend.s${n}_d`}>{t(`blend.s${n}_d`)}</span>
+          {n === 1 && <i data-i18n="blend.note_start">{t("blend.note_start")}</i>}
+          {n === 4 && <i data-i18n="blend.note_port">{t("blend.note_port")}</i>}
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<div class="hp-mesh">
+<div class="hp-dawn" aria-hidden="true"></div>
+
+<section class="hp-sec">
+  <div class="j-wrap">
+    <div class="bl-center">
+      <span class="eyebrow"><span data-i18n="blend.show_eyebrow">{t("blend.show_eyebrow")}</span></span>
+      <h2 class="j-h2"><span data-i18n="blend.show_ha">{t("blend.show_ha")}</span> <em class="hp-em" data-i18n="blend.show_hb">{t("blend.show_hb")}</em></h2>
+    </div>
+    <div class="bl-cards">
+      {SHOW_BLENDS.map((b) => (
+        <article class="bl-card">
+          <div class="bl-card-art" style={`background:${b.tint}`}><Vector name={b.img} /></div>
+          <div class="bl-card-body">
+            <h3 data-i18n={`blend.b${b.n}_name`}>{t(`blend.b${b.n}_name`)}</h3>
+            <p class="bl-parts">{b.parts.map((x) => <span><i style={`background:${x.c}`} aria-hidden="true"></i><span data-i18n={`blend.i_${x.i}`}>{t(`blend.i_${x.i}`)}</span>{x.label && <b>{x.label}</b>}</span>)}</p>
+            <p class="bl-note" data-i18n={`blend.b${b.n}_note`}>{t(`blend.b${b.n}_note`)}</p>
+            <p data-i18n={`blend.b${b.n}_taste`}>{t(`blend.b${b.n}_taste`)}</p>
+            <p class="bl-kv"><b data-i18n="blend.k_for">{t("blend.k_for")}</b> <span data-i18n={`blend.b${b.n}_uses`}>{t(`blend.b${b.n}_uses`)}</span></p>
+            <p class="bl-kv"><b data-i18n="blend.k_formats">{t("blend.k_formats")}</b> <span data-i18n={`blend.b${b.n}_formats`}>{t(`blend.b${b.n}_formats`)}</span></p>
+            <button type="button" class="hp-btn-ghost" data-open-enquire data-product={t(`blend.b${b.n}_name`)}><span data-i18n="blend.ask">{t("blend.ask")}</span></button>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="hp-sec">
+  <div class="j-wrap">
+    <div class="bl-ways">
+      <span class="eyebrow"><span data-i18n="blend.ways_eyebrow">{t("blend.ways_eyebrow")}</span></span>
+      <h2 class="j-h2"><span data-i18n="blend.ways_ha">{t("blend.ways_ha")}</span> <em class="hp-em" data-i18n="blend.ways_hb">{t("blend.ways_hb")}</em></h2>
+      <div class="bl-ways-grid">
+        {[1, 2, 3].map((n) => (
+          <div class={n === 3 ? "on" : undefined}>
+            <i data-i18n={`blend.w${n}_n`}>{t(`blend.w${n}_n`)}</i>
+            <b data-i18n={`blend.w${n}_t`}>{t(`blend.w${n}_t`)}</b>
+            <p data-i18n={`blend.w${n}_d`}>{t(`blend.w${n}_d`)}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hp-sec hp-sec-last">
+  <div class="j-wrap">
+    <div class="bl-quality">
+      <div class="bl-quality-art"><Vector name="label-proof" /></div>
+      <div>
+        <span class="eyebrow"><span data-i18n="blend.q_eyebrow">{t("blend.q_eyebrow")}</span></span>
+        <h2 class="j-h2" data-i18n="blend.q_h">{t("blend.q_h")}</h2>
+        <p class="hp-note" data-i18n="blend.q_body">{t("blend.q_body")}</p>
+        <p class="bl-regs"><b data-i18n="blend.q_regs_k">{t("blend.q_regs_k")}</b> <span data-i18n="blend.q_regs">{t("blend.q_regs")}</span> <span data-i18n="blend.q_fac">{t("blend.q_fac")}</span></p>
+        <p class="bl-claims" data-i18n="blend.claims">{t("blend.claims")}</p>
+        <div class="hp-card-btns">
+          <a href="/products/custom-blends/build-your-blend" class="j-btn hp-btn"><span data-i18n="blend.cta_build">{t("blend.cta_build")}</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+<EnquiryDialog />
+</BaseLayout>

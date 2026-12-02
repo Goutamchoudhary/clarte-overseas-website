@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- Shaker of green drink with moringa leaves, a lemon half and mint sprig · use: Moringa Greens Blend card -->
+<ellipse cx="110" cy="163" rx="100" ry="5" fill="#14213d" opacity=".1"/>
+<rect x="82" y="14" width="56" height="18" rx="6" fill="#1f4693"/>
+<path d="M78 32H142L134 152C134 156 130 158 126 158H94C90 158 86 156 86 152Z" fill="#eef0f8"/>
+<path d="M81 64H139L134 152C134 156 130 158 126 158H94C90 158 86 156 86 152Z" fill="#6f9a5b"/>
+<path d="M81 64C94 72 106 58 118 66C128 72 134 66 139 64" fill="none" stroke="#8eab62" stroke-width="5"/>
+<path d="M92 92h4M110 110h4M98 130h4M122 88h4" stroke="#a9c27a" stroke-width="4" stroke-linecap="round"/>
+<g fill="#7c9a6a"><ellipse cx="30" cy="120" rx="9" ry="5" transform="rotate(-30 30 120)"/><ellipse cx="44" cy="108" rx="9" ry="5" transform="rotate(-50 44 108)"/><ellipse cx="22" cy="104" rx="9" ry="5" transform="rotate(20 22 104)"/><ellipse cx="38" cy="92" rx="9" ry="5" transform="rotate(-10 38 92)"/><ellipse cx="54" cy="124" rx="9" ry="5" transform="rotate(-70 54 124)"/></g>
+<path d="M18 150C30 132 44 112 56 82" fill="none" stroke="#5c7d4c" stroke-width="3" stroke-linecap="round"/>
+<path d="M156 158C156 134 172 120 190 120C208 120 214 136 214 158Z" fill="#f0d04a"/>
+<path d="M162 158C162 140 174 128 190 128C204 128 208 140 208 158Z" fill="#f7e48a"/>
+<path d="M185 158V132M185 146L172 136M185 146L200 136" stroke="#f0d04a" stroke-width="2.5"/>
+<path d="M178 104C176 90 182 80 190 76" fill="none" stroke="#5c7d4c" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="184" cy="90" rx="7" ry="4" transform="rotate(-40 184 90)" fill="#8eab62"/><ellipse cx="194" cy="84" rx="7" ry="4" transform="rotate(30 194 84)" fill="#8eab62"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- A rubber stamp pressing a dashed "your logo" mark onto a kraft carton · use: Private-label bulk level, "your brand here" device -->
+<ellipse cx="110" cy="162" rx="92" ry="6" fill="#14213d" opacity=".1"/>
+<rect x="30" y="92" width="160" height="66" rx="4" fill="#d9a35a"/>
+<rect x="30" y="92" width="160" height="12" fill="#c4883f"/>
+<path d="M110 92v12" stroke="#f0c97e" stroke-width="18"/>
+<circle cx="110" cy="132" r="18" fill="none" stroke="#1f4693" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="110" y="135" text-anchor="middle" font-family="Sora,sans-serif" font-size="7" font-weight="800" fill="#1f4693">YOUR LOGO</text>
+<rect x="150" y="122" width="30" height="5" rx="2" fill="#8a5a0f"/><rect x="150" y="132" width="22" height="5" rx="2" fill="#8a5a0f"/>
+<rect x="88" y="52" width="44" height="12" rx="3" fill="#1f4693"/>
+<rect x="104" y="14" width="12" height="40" rx="5" fill="#14213d"/>
+<ellipse cx="110" cy="14" rx="14" ry="8" fill="#c7861c"/>
+<path d="M92 72h36" stroke="#1f4693" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 5"/>
+</svg>

@@ -1,12 +1,12 @@
 ---
 // /products body (v3, Dec 2026): the eight anchors in three groups (psyllium
 // first and two columns wide), the custom-blends card, the why-buy strip, the
-// on-request pantry (no pages behind it) and a closing enquiry card. Copy
+// on-request pantry (no pages behind it). No closing CTA: the footer's
+// "Get a Quote" column follows straight after. Copy
 // comes from en.json so the markup and the translations share one source.
 import Vector from "./Vector.astro";
 import { anchors, GROUPS, ordinal, onRequest } from "../data/heroes";
 import { getProduct } from "../data/products";
-import { CONTACT } from "../consts";
 import en from "../../public/i18n/en.json";
 
 const E = en as Record<string, string>;
@@ -100,7 +100,7 @@ const lead = cards[0].h;
   </div>
 </section>
 
-<section class="hp-sec" id="on-request">
+<section class="hp-sec hp-sec-last" id="on-request">
   <div class="j-wrap">
     <div class="hp-pantry">
       <div class="hp-pantry-head">
@@ -131,20 +131,4 @@ const lead = cards[0].h;
   </div>
 </section>
 
-<section class="hp-sec hp-sec-last">
-  <div class="j-wrap">
-    <div class="hp-final">
-      <div class="hp-final-text">
-        <span class="eyebrow"><span data-i18n="hero.cta_eyebrow">{t("hero.cta_eyebrow")}</span></span>
-        <h2 class="hp-final-h"><span data-i18n="hero.cta_ha">{t("hero.cta_ha")}</span> <em data-i18n="hero.cta_hb">{t("hero.cta_hb")}</em></h2>
-        <p data-i18n="hero.cta_sub">{t("hero.cta_sub")}</p>
-      </div>
-      <div class="hp-final-act">
-        <button type="button" class="j-btn hp-btn" data-open-enquire><span data-i18n="hero.fob">{t("hero.fob")}</span></button>
-        <a href={CONTACT.whatsapp} class="hp-btn-ghost" target="_blank" rel="noopener"><span data-i18n="hero.wa">{t("hero.wa")}</span></a>
-        <a class="hp-final-mail" href="mailto:info@clarteoverseas.com">info@clarteoverseas.com</a>
-      </div>
-    </div>
-  </div>
-</section>
 </div>

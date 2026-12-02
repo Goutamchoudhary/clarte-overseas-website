@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- Bowl of chips under a falling sprinkle of tangy seasoning from a shaker, raw mango beside · use: Tangy Chaat Seasoning Blend card, snack-maker section -->
+<ellipse cx="110" cy="163" rx="100" ry="5" fill="#14213d" opacity=".1"/>
+<g transform="rotate(28 150 40)"><rect x="132" y="8" width="38" height="62" rx="10" fill="#c7861c"/><rect x="132" y="8" width="38" height="14" rx="6" fill="#8a5a0f"/><circle cx="142" cy="15" r="2" fill="#f7eedb"/><circle cx="151" cy="15" r="2" fill="#f7eedb"/><circle cx="160" cy="15" r="2" fill="#f7eedb"/></g>
+<g fill="#b4532a"><circle cx="118" cy="58" r="2.5"/><circle cx="110" cy="68" r="2"/><circle cx="124" cy="72" r="2.5"/><circle cx="104" cy="80" r="2"/><circle cx="116" cy="86" r="2.5"/><circle cx="96" cy="92" r="2"/><circle cx="126" cy="94" r="2"/></g>
+<path d="M40 112H170C170 138 142 156 105 156C68 156 40 138 40 112Z" fill="#1f4693"/>
+<path d="M40 112H170" stroke="#16346f" stroke-width="6" stroke-linecap="round"/>
+<g fill="#f0c97e" stroke="#e0a526" stroke-width="2"><path d="M58 110C60 94 76 88 88 96C84 104 72 112 58 110Z"/><path d="M84 108C88 90 106 86 116 98C110 106 96 112 84 108Z"/><path d="M110 110C116 94 134 92 142 104C134 110 122 112 110 110Z"/><path d="M134 110C140 98 154 98 158 108C152 112 142 112 134 110Z"/></g>
+<g fill="#b4532a"><circle cx="76" cy="100" r="1.8"/><circle cx="100" cy="98" r="1.8"/><circle cx="124" cy="102" r="1.8"/><circle cx="146" cy="105" r="1.8"/></g>
+<path d="M184 158C176 150 176 130 190 124C204 118 214 132 210 146C208 154 194 162 184 158Z" fill="#a9c27a"/>
+<path d="M190 124C192 116 198 112 204 112" fill="none" stroke="#6f9a5b" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="22" cy="154" rx="14" ry="5" fill="#e0a526"/><path d="M12 152C14 144 20 140 22 140C26 140 30 144 32 152Z" fill="#c7861c"/>
+</svg>
