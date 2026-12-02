@@ -1361,7 +1361,7 @@ html.j-route-on .j-stop:nth-of-type(even):not(.on) { transform: translateX(34px)
 [data-version="v3"] .hp-uniq-sub { max-width: 42rem; font-size: .95rem; }
 [data-version="v3"] .hp-uniq-art { flex: 1 1 200px; max-width: 260px; border-radius: 22px; padding: .8rem; display: flex; justify-content: center; }
 [data-version="v3"] .hp-uniq-art .vec { max-width: 220px; }
-[data-version="v3"] .hp-scroll { overflow-x: auto; border-radius: 24px; border: 1px solid var(--line); background: #fff; }
+[data-version="v3"] .hp-scroll { position: relative; overflow-x: auto; border-radius: 24px; border: 1px solid var(--line); background: #fff; }
 [data-version="v3"] .hp-guide { width: 100%; min-width: 680px; border-collapse: collapse; font-size: .9rem; }
 [data-version="v3"] .hp-guide thead th { padding: .8rem .9rem; background: var(--lav); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--sub); text-align: center; }
 [data-version="v3"] .hp-guide thead th:first-child, [data-version="v3"] .hp-guide thead .hp-guide-bar { text-align: start; }
