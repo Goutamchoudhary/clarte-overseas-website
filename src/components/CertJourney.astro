@@ -5,7 +5,7 @@
 import Vector from "./Vector.astro";
 
 interface Props {
-  companyCerts: { name: string; authority: string; desc: string; file: string; kind: string; logo: string }[];
+  companyCerts: { name: string; key: number; authority: string; desc: string; file: string; kind: string; logo: string }[];
   partnerStandards: { name: string; line: string; desc: string }[];
   certFaqs: { q: string; a: string }[];
 }
@@ -61,8 +61,8 @@ const markets = [
             </span>
           </div>
           <h3 class="cred-name">{c.name}</h3>
-          <p class="cred-auth" data-i18n={`cert.cred${i + 1}_authority`}>{c.authority}</p>
-          <p class="cred-desc" data-i18n={`cert.cred${i + 1}_desc`}>{c.desc}</p>
+          <p class="cred-auth" data-i18n={`cert.cred${c.key}_authority`}>{c.authority}</p>
+          <p class="cred-desc" data-i18n={`cert.cred${c.key}_desc`}>{c.desc}</p>
           <div class="cred-actions">
             <a href={c.file} target="_blank" rel="noopener" class="cred-dl" download>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg>

@@ -370,6 +370,8 @@
   "cert.cred5_desc": "物品・サービス税(GST)登録は、Clarté Overseasがインドで法令を順守し税登録された事業体であることを確認します——すべての正規輸出業者が保有すべき基盤です。",
   "cert.cred6_authority": "零細・中小企業省",
   "cert.cred6_desc": "Udyam登録は、Clarté OverseasをインドのMSME制度の下で認定し、成長する輸出業者向けの貿易円滑化・金融制度への優先的アクセスを支援します。",
+  "cert.cred7_authority": "インド香辛料局（商工省）",
+  "cert.cred7_desc": "インド香辛料局（Spices Board of India）の登録兼会員証明書により、当社は香辛料の登録輸出業者として認められています。より広範な APEDA 登録に加え、香辛料取引で特に求められる資格です。",
 
   "cert.view": "表示",
   "cert.verified": "検証済み",
