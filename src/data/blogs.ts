@@ -218,7 +218,7 @@ export const posts: Post[] = [
 <p>Demand-wise, guava has real momentum. It is increasingly chosen as a distinctive alternative to the more common tropical flavours, particularly in functional beverages, better-for-you snacks and infant nutrition. Securing a consistent powdered supply now, with the profile locked to your specification, puts you ahead of that curve rather than chasing it — and because we source across several Indian belts and process to a fixed spec, that consistency holds even as your volumes grow.</p>
 <h2>Ordering and export</h2>
 <p>We supply guava powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. You can start with a trial quantity to check the grade against your spec and scale to full containers once it is working. Every shipment ships with a full COA and specification sheet, and we commonly work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating with guava and want to see what a clean, aromatic powder can do for it, <a href="/products/fruit-powders/guava-powder">view the guava powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating with guava and want to see what a clean, aromatic powder can do for it, <a href="/products#on-request">view the guava powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -254,7 +254,7 @@ export const posts: Post[] = [
 <p>One practical note on storage: like most fruit powders, pineapple powder is mildly hygroscopic, so it keeps best in its sealed liner away from humidity, and is best resealed promptly once opened on the line. Handled that way it holds its free-flowing texture and full aroma right through its shelf life, with no caking or loss of character.</p>
 <h2>Ordering and export</h2>
 <p>We pack pineapple powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private label available. Begin with a trial quantity to validate the grade, then scale to containers once it suits your line. Each shipment includes a full COA and spec sheet, and we typically trade on FOB or CIF terms with documentation prepared for your market.</p>
-<p>To put pineapple's tropical lift into your next product, <a href="/products/fruit-powders/pineapple-powder">see the pineapple powder product page</a> or <a href="/contact">send us your requirement</a> for specs, samples and a quote in your currency.</p>
+<p>To put pineapple's tropical lift into your next product, <a href="/products#on-request">see the pineapple powder product page</a> or <a href="/contact">send us your requirement</a> for specs, samples and a quote in your currency.</p>
 `,
   },
   {
@@ -290,7 +290,7 @@ export const posts: Post[] = [
 <p>For dosing, a little goes a long way on flavour but more is needed when you are using the powder structurally for body or starch. If you are reformulating from banana purée, we can help you convert to an equivalent powder dose accounting for the water you are removing, so the texture and taste of the finished product stay where you want them.</p>
 <h2>Ordering and export</h2>
 <p>We supply banana powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private label on request. Start with a trial quantity to confirm the grade suits your line, then scale to full containers. Every shipment carries a full COA and specification sheet, and we commonly work on FOB or CIF terms with documentation matched to your destination market.</p>
-<p>If banana is part of your formulation, <a href="/products/fruit-powders/banana-powder">view the banana powder product page</a> or <a href="/contact">tell us what you need</a> and we will come back with specs, a sample where useful and a quote in your currency.</p>
+<p>If banana is part of your formulation, <a href="/products#on-request">view the banana powder product page</a> or <a href="/contact">tell us what you need</a> and we will come back with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -327,7 +327,7 @@ export const posts: Post[] = [
 <p>It is also an easy ingredient to trial. Because apple powder behaves predictably in dry blends, you can drop it into an existing formulation and judge the fruit contribution quickly, without re-engineering your process or your equipment. Start with a small quantity, confirm the flavour, colour and blending suit your line, then scale with the specification locked so every later batch matches the one you approved. That low-risk path — sample, validate, scale — is exactly how most of our buyers move from a first apple-powder trial to a standing order.</p>
 <h2>Ordering and export</h2>
 <p>We pack apple powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private label available. Begin with a trial quantity to check the grade against your spec, then scale to containers once it fits your production. Each shipment includes a full COA and spec sheet, and we typically trade on FOB or CIF terms with documentation prepared for your market.</p>
-<p>To bring orchard-fresh apple flavour into your next product, <a href="/products/fruit-powders/apple-powder">see the apple powder product page</a> or <a href="/contact">send us your requirement</a> for specs, samples and a quote in your currency.</p>
+<p>To bring orchard-fresh apple flavour into your next product, <a href="/products#on-request">see the apple powder product page</a> or <a href="/contact">send us your requirement</a> for specs, samples and a quote in your currency.</p>
 `,
   },
   {
@@ -363,7 +363,7 @@ export const posts: Post[] = [
 <p>On dosing, spray-dried grades carrying a small amount of maltodextrin disperse and flow more easily but dilute flavour slightly, whereas pure freeze-dried powder is more intense and more delicate; the right choice depends on whether solubility or maximum flavour matters more for your line. If you are reformulating from mango pulp or concentrate, we will help you convert to an equivalent powder dose so the finished product tastes the way your customers expect.</p>
 <h2>Ordering and export</h2>
 <p>We supply mango powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private label on request. Start with a trial quantity to confirm the variety and grade suit your product, then scale to full containers. Every shipment carries a full COA and specification sheet, and we commonly work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If mango is central to your range, <a href="/products/fruit-powders/mango-powder">view the mango powder product page</a> or <a href="/contact">tell us your requirement</a> — including the variety profile you want — and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If mango is central to your range, <a href="/products#on-request">view the mango powder product page</a> or <a href="/contact">tell us your requirement</a> — including the variety profile you want — and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -435,7 +435,7 @@ export const posts: Post[] = [
 <p>Colour and ripeness are worth specifying as well: ripe papaya gives a warm orange tone and the most sweetness, and prompt processing keeps that colour bright. As with our other fruit powders, the more detail you give us about the end product — flavour-led or function-led, food or cosmetic, target colour and dose — the closer the first sample will be to what you actually need.</p>
 <h2>Ordering and export</h2>
 <p>We supply papaya powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private label on request. Start with a trial quantity to confirm the grade suits your application — especially where enzyme character matters — then scale to full containers. Every shipment carries a full COA and specification sheet, and we commonly work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If papaya fits your formulation, <a href="/products/fruit-powders/papaya-powder">view the papaya powder product page</a> or <a href="/contact">tell us what you need</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If papaya fits your formulation, <a href="/products#on-request">view the papaya powder product page</a> or <a href="/contact">tell us what you need</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -477,7 +477,7 @@ export const posts: Post[] = [
 
 <h2>What this means for non-oilfield buyers</h2>
 <p>If you are buying guar for food, pharma or personal care, two practical takeaways follow from understanding the oilfield side of the market. First, when you sign an annual contract, your supplier is also reading oilfield demand signals. A multi-year fixed price feels safer in volatile periods than chasing the spot market. Second, derivatised oilfield grades and food grades are produced by different processors with different certifications. A good supplier should be able to tell you exactly which chain of custody your product comes from, which facility milled it and what the food-safety and microbial spec is. Anyone vague on that is worth more questions.</p>
-<p>At Clarté Overseas we work with both ends of the market — food, pharma and personal-care buyers who need clean native grades, and industrial buyers looking at derivatised products and partner-facility tonnage. If guar gum is on your sourcing list, <a href="/products/hydrocolloids-food-additives/guar-gum-powder">view the guar gum product page</a> or <a href="/contact">get in touch</a> and we will come back with the grade, spec and pricing that fits your application.</p>
+<p>At Clarté Overseas we work with both ends of the market — food, pharma and personal-care buyers who need clean native grades, and industrial buyers looking at derivatised products and partner-facility tonnage. If guar gum is on your sourcing list, <a href="/products#on-request">view the guar gum product page</a> or <a href="/contact">get in touch</a> and we will come back with the grade, spec and pricing that fits your application.</p>
 `,
   },
   {
@@ -521,7 +521,7 @@ export const posts: Post[] = [
 <li>Clean documentation for allergen and label declarations — plant-based buyers are reading labels more carefully than anyone.</li>
 <li>Halal and kosher certification if you ship into markets where vegan products often cross-list against religious standards.</li>
 </ul>
-<p>At Clarté Overseas we supply food-grade guar gum into plant-based dairy, vegan ice cream and meat-analogue formulators worldwide, with documentation built around the specs these categories actually need. If you are designing a plant-based product, <a href="/products/hydrocolloids-food-additives/guar-gum-powder">see the guar gum product page</a> or <a href="/contact">tell us what you are building</a> and we will reply with a sample and the spec sheet to test against your blend.</p>
+<p>At Clarté Overseas we supply food-grade guar gum into plant-based dairy, vegan ice cream and meat-analogue formulators worldwide, with documentation built around the specs these categories actually need. If you are designing a plant-based product, <a href="/products#on-request">see the guar gum product page</a> or <a href="/contact">tell us what you are building</a> and we will reply with a sample and the spec sheet to test against your blend.</p>
 `,
   },
   {
@@ -576,7 +576,7 @@ export const posts: Post[] = [
 <p>Two trends are pulling pharma and nutraceutical guar gum forward at the same time. The first is colon-targeted drug delivery, where guar-based matrices continue to show up in new product filings for inflammatory bowel disease and other lower-gut indications. The second, and the bigger one commercially, is the broader move of soluble fibre from niche supplement into mainstream functional food. PHGG is increasingly formulated into protein drinks, fibre-fortified bakery, meal-replacement powders and even early-life nutrition, where its low viscosity, neutral taste and tolerance at therapeutic doses give it a real edge over older fibres like inulin and psyllium that come with more digestive trade-offs.</p>
 <p>The result is that pharma and nutraceutical buyers are increasingly competing for the same upstream crop as the rest of the industry, but they pay considerably more per kilo for the documentation and processing chain their dossiers require. Knowing where on that spectrum your product sits — and ordering the right grade for it — matters more every year as the category grows.</p>
 
-<p>At Clarté Overseas we supply native pharma-grade guar gum and source PHGG through partner facilities for nutraceutical and clinical-nutrition buyers. If you are formulating a controlled-release product, a fibre supplement or a functional food with a soluble-fibre claim, <a href="/products/hydrocolloids-food-additives/guar-gum-powder">view the guar gum product page</a> or <a href="/contact">contact us</a> and we will come back with specs, documentation samples and the right grade for your dossier.</p>
+<p>At Clarté Overseas we supply native pharma-grade guar gum and source PHGG through partner facilities for nutraceutical and clinical-nutrition buyers. If you are formulating a controlled-release product, a fibre supplement or a functional food with a soluble-fibre claim, <a href="/products#on-request">view the guar gum product page</a> or <a href="/contact">contact us</a> and we will come back with specs, documentation samples and the right grade for your dossier.</p>
 `,
   },
   {
@@ -635,7 +635,7 @@ export const posts: Post[] = [
 <h2>What to specify when sourcing</h2>
 <p>For gluten-free baking at commercial scale, your guar specification should call out viscosity range (commonly measured at 1 percent solution after a defined hydration time), particle size, moisture content and microbial counts. Allergen documentation is critical — gluten-free product buyers are reading labels carefully, and a clean allergen statement on your guar is part of the trust you sell.</p>
 
-<p>At Clarté Overseas we supply food-grade guar gum into gluten-free bakeries, vegan formulators and clean-label brands worldwide. If you are designing a gluten-free product and want a sample and a spec sheet to test against your existing blend, <a href="/products/hydrocolloids-food-additives/guar-gum-powder">view the guar gum product page</a> or <a href="/contact">tell us what you are building</a> and we will get back with mesh, viscosity and documentation tuned to your formulation.</p>
+<p>At Clarté Overseas we supply food-grade guar gum into gluten-free bakeries, vegan formulators and clean-label brands worldwide. If you are designing a gluten-free product and want a sample and a spec sheet to test against your existing blend, <a href="/products#on-request">view the guar gum product page</a> or <a href="/contact">tell us what you are building</a> and we will get back with mesh, viscosity and documentation tuned to your formulation.</p>
 `,
   },
   {
@@ -687,7 +687,7 @@ export const posts: Post[] = [
 <li><strong>Specify clearly.</strong> A tight, written specification is your best protection in a tight market — it stops a supplier from substituting a marginally different grade when prices are running.</li>
 </ul>
 
-<p>At Clarté Overseas we work with food, pharma, personal-care and industrial buyers across the world, with sourcing built around exactly the dynamics described above. If you are setting up or reviewing your guar gum programme, <a href="/products/hydrocolloids-food-additives/guar-gum-powder">view the guar gum product page</a> or <a href="/contact">get in touch</a> and we will share current pricing, a sample and a recommendation tuned to your application and contract horizon.</p>
+<p>At Clarté Overseas we work with food, pharma, personal-care and industrial buyers across the world, with sourcing built around exactly the dynamics described above. If you are setting up or reviewing your guar gum programme, <a href="/products#on-request">view the guar gum product page</a> or <a href="/contact">get in touch</a> and we will share current pricing, a sample and a recommendation tuned to your application and contract horizon.</p>
 `,
   },
   {
@@ -751,7 +751,7 @@ export const posts: Post[] = [
 </ul>
 <p>The cost difference between a commodity moringa and a premium-spec moringa is meaningful but rarely the largest line item in a finished product. Paying for the better grade is usually the right call if your brand positioning depends on the moringa actually performing.</p>
 
-<p>At Clarté Overseas we supply premium moringa leaf powder into nutraceutical, functional-nutrition and clean-label brands worldwide, with documentation built around the specifications above. If moringa is on your sourcing list, <a href="/products/ayurvedic-herbal-powders/moringa-powder">view the moringa powder product page</a> or <a href="/contact">tell us what you are building</a> and we will reply with a sample, a current spec sheet and a price tuned to your application.</p>
+<p>At Clarté Overseas we supply premium moringa leaf powder into nutraceutical, functional-nutrition and clean-label brands worldwide, with documentation built around the specifications above. If moringa is on your sourcing list, <a href="/products#on-request">view the moringa powder product page</a> or <a href="/contact">tell us what you are building</a> and we will reply with a sample, a current spec sheet and a price tuned to your application.</p>
 `,
   },
   {
@@ -807,7 +807,7 @@ export const posts: Post[] = [
 <li>Clean allergen status — moringa itself is allergen-free, but cross-contamination at the processing site matters.</li>
 </ul>
 
-<p>At Clarté Overseas we supply premium moringa leaf powder into plant-protein, sports-nutrition and functional-beverage formulators worldwide. If moringa is on your formulation roadmap, <a href="/products/ayurvedic-herbal-powders/moringa-powder">view the moringa powder product page</a> or <a href="/contact">share your brief</a> and we will reply with a sample and a spec sheet to test against your blend.</p>
+<p>At Clarté Overseas we supply premium moringa leaf powder into plant-protein, sports-nutrition and functional-beverage formulators worldwide. If moringa is on your formulation roadmap, <a href="/products#on-request">view the moringa powder product page</a> or <a href="/contact">share your brief</a> and we will reply with a sample and a spec sheet to test against your blend.</p>
 `,
   },
   {
@@ -863,7 +863,7 @@ export const posts: Post[] = [
 <li>A representative sample of the actual grade being quoted — not a marketing sample.</li>
 </ul>
 
-<p>At Clarté Overseas we supply leaf-only, low-temperature dried, pasteurised moringa powder built to the procurement spec described above. If moringa is on your shortlist, <a href="/products/ayurvedic-herbal-powders/moringa-powder">view the moringa product page</a> or <a href="/contact">tell us your spec</a> and we will send a sample and a recent certificate of analysis to compare against your current supplier.</p>
+<p>At Clarté Overseas we supply leaf-only, low-temperature dried, pasteurised moringa powder built to the procurement spec described above. If moringa is on your shortlist, <a href="/products#on-request">view the moringa product page</a> or <a href="/contact">tell us your spec</a> and we will send a sample and a recent certificate of analysis to compare against your current supplier.</p>
 `,
   },
   {
@@ -910,7 +910,7 @@ export const posts: Post[] = [
 <h2>What this means in practice</h2>
 <p>If you are planning a multi-market launch, three practical rules of thumb help. First, anchor your formulation around leaf or leaf-powder rather than seed, root or concentrated extract — the leaf form passes more regulatory regimes more easily. Second, keep label claims descriptive rather than therapeutic for international SKUs, and build a separate stronger-claim version for markets where the regulatory path supports it. Third, invest in tight lot-level documentation and contaminant testing — heavy metals and pesticide residues are the most common reason for border holds.</p>
 
-<p>At Clarté Overseas we supply moringa leaf powder to brands launching into the UK, US, Gulf, Australia and South East Asian markets, with documentation built around the regimes described above. If you are evaluating a moringa programme for a multi-market launch, <a href="/products/ayurvedic-herbal-powders/moringa-powder">view the moringa product page</a> or <a href="/contact">talk to us about the markets you are targeting</a> and we will put together specs, samples and a documentation pack to match.</p>
+<p>At Clarté Overseas we supply moringa leaf powder to brands launching into the UK, US, Gulf, Australia and South East Asian markets, with documentation built around the regimes described above. If you are evaluating a moringa programme for a multi-market launch, <a href="/products#on-request">view the moringa product page</a> or <a href="/contact">talk to us about the markets you are targeting</a> and we will put together specs, samples and a documentation pack to match.</p>
 `,
   },
   {
@@ -958,7 +958,7 @@ export const posts: Post[] = [
 <li><strong>Right-size the dose.</strong> The temptation to over-include for marketing reasons usually backfires on taste. The sweet spot for most food applications sits between 0.5 percent (beverages) and 4 percent (bars, snacks).</li>
 </ul>
 
-<p>At Clarté Overseas we supply premium moringa leaf powder into functional-beverage, bakery, plant-based meat and dairy formulators worldwide, with documentation and specifications built around food-application requirements rather than supplement use. If you are designing a food product around moringa, <a href="/products/ayurvedic-herbal-powders/moringa-powder">view the moringa powder product page</a> or <a href="/contact">tell us what you are building</a> and we will reply with a sample, a spec sheet and a recommendation tuned to your format.</p>
+<p>At Clarté Overseas we supply premium moringa leaf powder into functional-beverage, bakery, plant-based meat and dairy formulators worldwide, with documentation and specifications built around food-application requirements rather than supplement use. If you are designing a food product around moringa, <a href="/products#on-request">view the moringa powder product page</a> or <a href="/contact">tell us what you are building</a> and we will reply with a sample, a spec sheet and a recommendation tuned to your format.</p>
 `,
   },
   {
@@ -998,7 +998,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to container</h2>
 <p>Once a sample checks out, the sensible next step is a trial order — enough to run a real production batch, not just a bench test — before committing to a full container. This surfaces any gap between the sample and bulk-lot consistency early, when it is cheap to fix, rather than after a large shipment has landed. A supplier confident in their process will welcome this approach rather than pushing you straight to volume.</p>
-<p>We supply guava powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private label available, and every shipment ships with a full COA and specification sheet matched to the batch you actually receive. If you want to compare drying methods or mesh sizes side by side before you decide, <a href="/products/fruit-powders/guava-powder">view the guava powder product page</a> or <a href="/contact">send us your specification</a> and we will put together samples that let you judge on your own terms.</p>
+<p>We supply guava powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private label available, and every shipment ships with a full COA and specification sheet matched to the batch you actually receive. If you want to compare drying methods or mesh sizes side by side before you decide, <a href="/products#on-request">view the guava powder product page</a> or <a href="/contact">send us your specification</a> and we will put together samples that let you judge on your own terms.</p>
 `,
   },
   {
@@ -1033,7 +1033,7 @@ export const posts: Post[] = [
 <p>Which variety, or blend of varieties, is this lot sourced from? What drying method is used, and is an alternative available for comparison? What is the moisture and microbial result on this specific batch, not the generic spec? Can particle size be adjusted to your target without a large minimum order? And critically: has this supplier handled acidity-sensitive applications like dairy before, or only beverage and dry-mix work? The answers tell you not just about the product, but about how much hand-holding you will get if your application turns out to need a non-standard grade.</p>
 <h2>Planning beyond the first order</h2>
 <p>Pineapple demand runs year-round across most modern applications, unlike the fresh fruit's tighter seasonal window, so it is worth agreeing supply cadence and pricing stability with your supplier before you scale rather than after. Ask how raw material is planned across growing regions and whether that planning is built to hold flavour and colour consistent from one shipment to the next — that consistency is, in the end, the entire reason to buy a powder over fresh or frozen pineapple in the first place.</p>
-<p>We supply pineapple powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private label available, and every shipment carries a full COA and specification sheet. To compare varieties or drying methods before you decide, <a href="/products/fruit-powders/pineapple-powder">view the pineapple powder product page</a> or <a href="/contact">tell us your application</a> and we will put together a sample set built around it.</p>
+<p>We supply pineapple powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private label available, and every shipment carries a full COA and specification sheet. To compare varieties or drying methods before you decide, <a href="/products#on-request">view the pineapple powder product page</a> or <a href="/contact">tell us your application</a> and we will put together a sample set built around it.</p>
 `,
   },
   {
@@ -1069,7 +1069,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to production run</h2>
 <p>Because banana powder is often used at higher inclusion rates than other fruit powders, a bench-scale sample test is not always enough to catch problems that only appear at production volume. Where possible, run a genuine pilot batch through your actual line before committing to a full container, particularly for infant-nutrition applications where formulation tolerances are tightest.</p>
-<p>We supply banana powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. If you are formulating for infant nutrition, sports blends or bakery and want a sample built around your specific microbial and texture requirements, <a href="/products/fruit-powders/banana-powder">view the banana powder product page</a> or <a href="/contact">tell us your application</a> and we will respond with a spec matched to it.</p>
+<p>We supply banana powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. If you are formulating for infant nutrition, sports blends or bakery and want a sample built around your specific microbial and texture requirements, <a href="/products#on-request">view the banana powder product page</a> or <a href="/contact">tell us your application</a> and we will respond with a spec matched to it.</p>
 `,
   },
   {
@@ -1103,7 +1103,7 @@ export const posts: Post[] = [
 </ul>
 <h2>Sampling and scaling up</h2>
 <p>Because flavour direction and pectin behaviour vary more between suppliers than the spec sheet suggests, it is worth running an apple powder sample through your actual process — a bake, a sauce reduction, a beverage mix — before committing to volume, rather than judging it from the bag alone. A supplier confident in their product will encourage exactly this rather than pushing straight to a large first order.</p>
-<p>We supply apple powder in 25 kg kraft bags with a food-grade liner as standard, with private label and custom packing available, and a full COA and specification sheet on every shipment. To compare flavour profiles or drying methods before you decide, <a href="/products/fruit-powders/apple-powder">view the apple powder product page</a> or <a href="/contact">send us your application details</a> and we will put together samples suited to it.</p>
+<p>We supply apple powder in 25 kg kraft bags with a food-grade liner as standard, with private label and custom packing available, and a full COA and specification sheet on every shipment. To compare flavour profiles or drying methods before you decide, <a href="/products#on-request">view the apple powder product page</a> or <a href="/contact">send us your application details</a> and we will put together samples suited to it.</p>
 `,
   },
   {
@@ -1137,7 +1137,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to full order</h2>
 <p>Given how much varietal character shapes the final product, a mango powder sourcing decision is worth testing properly before scaling — reconstitute the sample in your actual base, check colour against a physical reference, and confirm the varietal profile matches what your product needs, rather than relying on a generic spec sheet description. A supplier who can speak specifically about Alphonso versus Totapuri character, rather than just "mango powder," is a good early signal of how carefully the rest of the process is run.</p>
-<p>We supply mango powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. To compare Alphonso and Totapuri character before you decide, <a href="/products/fruit-powders/mango-powder">view the mango powder product page</a> or <a href="/contact">tell us your application</a> and we will put together samples that let you judge for yourself.</p>
+<p>We supply mango powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. To compare Alphonso and Totapuri character before you decide, <a href="/products#on-request">view the mango powder product page</a> or <a href="/contact">tell us your application</a> and we will put together samples that let you judge for yourself.</p>
 `,
   },
   {
@@ -1207,7 +1207,7 @@ export const posts: Post[] = [
 </ul>
 <h2>Sampling with your actual use case in mind</h2>
 <p>Because enzyme activity and flavour intensity respond differently to processing choices, it is worth telling your supplier upfront which one matters most for your formulation, rather than requesting a generic sample and hoping it fits. A supplier who asks you this question before sending a sample is usually a good sign — it means they are matching the product to your use case rather than shipping a one-size-fits-all powder.</p>
-<p>We supply papaya powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. Whether you are formulating for enzyme content, flavour or both, <a href="/products/fruit-powders/papaya-powder">view the papaya powder product page</a> or <a href="/contact">tell us your application</a> and we will build a sample around what actually matters to your product.</p>
+<p>We supply papaya powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. Whether you are formulating for enzyme content, flavour or both, <a href="/products#on-request">view the papaya powder product page</a> or <a href="/contact">tell us your application</a> and we will build a sample around what actually matters to your product.</p>
 `,
   },
   {
@@ -1237,7 +1237,7 @@ export const posts: Post[] = [
 <p>Unlike many fruit powders positioned as commodity flavour or colour inputs, pomegranate is explicitly a premium antioxidant ingredient, and its sourcing, processing and pricing reflect that. Buyers evaluating pomegranate powder should expect — and should look for — more rigorous processing controls than a standard fruit powder, given how directly the product's value depends on preserving a specific, measurable compound profile rather than just flavour and colour. That is also why gentler drying methods, while more expensive, are frequently the right call for this particular fruit.</p>
 <h2>Ordering and export</h2>
 <p>We supply pomegranate powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market. You can begin with a trial quantity to validate the grade against your specification and scale to full containers once it is proven.</p>
-<p>If you are formulating a supplement, functional beverage or wellness product around pomegranate's antioxidant profile, <a href="/products/fruit-powders/pomegranate-powder">view the pomegranate powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a supplement, functional beverage or wellness product around pomegranate's antioxidant profile, <a href="/products#on-request">view the pomegranate powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -1273,7 +1273,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From formulation to supply</h2>
 <p>Because pomegranate powder's value depends so directly on a preserved compound profile, it is worth discussing your specific application and processing conditions with your supplier before ordering at volume — the right drying method and moisture spec for a capsule-fill application can differ from what a heat-processed beverage needs, and a supplier who asks about your process before quoting is generally the better long-term partner.</p>
-<p>We supply pomegranate powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. If you are formulating capsules, a functional beverage or a wellness blend around pomegranate, <a href="/products/fruit-powders/pomegranate-powder">view the pomegranate powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
+<p>We supply pomegranate powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. If you are formulating capsules, a functional beverage or a wellness blend around pomegranate, <a href="/products#on-request">view the pomegranate powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
 `,
   },
   {
@@ -1304,7 +1304,7 @@ export const posts: Post[] = [
 <p>Tulsi also blends well with other adaptogenic and functional botanicals — ashwagandha, brahmi and ginger are common formulation partners in wellness-stack products — and its peppery-herbal note is distinctive enough to read clearly even in a multi-ingredient blend, which is part of why it remains a preferred "anchor" ingredient in Ayurvedic formulations.</p>
 <h2>Ordering and export</h2>
 <p>We supply tulsi powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market. You can begin with a trial quantity to validate aroma and grade before scaling to full containers.</p>
-<p>If you are formulating a tea, supplement or wellness product around tulsi, <a href="/products/ayurvedic-herbal-powders/tulsi-powder">view the tulsi powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a tea, supplement or wellness product around tulsi, <a href="/products#on-request">view the tulsi powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -1340,7 +1340,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to repeat order</h2>
 <p>Because aroma is both the main selling point and the most perishable quality attribute, it is worth treating tulsi sourcing as an ongoing relationship rather than a one-time spec match — checking aroma consistency across repeat shipments, not just the first sample, and flagging any fade so your supplier can adjust processing or freshness cadence accordingly.</p>
-<p>We supply tulsi powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. To compare varieties or drying methods before you decide, <a href="/products/ayurvedic-herbal-powders/tulsi-powder">view the tulsi powder product page</a> or <a href="/contact">tell us your application</a> and we will put together samples built around it.</p>
+<p>We supply tulsi powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. To compare varieties or drying methods before you decide, <a href="/products#on-request">view the tulsi powder product page</a> or <a href="/contact">tell us your application</a> and we will put together samples built around it.</p>
 `,
   },
   {
@@ -1436,7 +1436,7 @@ export const posts: Post[] = [
 <p>Shatavari pairs naturally with other women's-wellness and adaptogenic botanicals in formulation — ashwagandha, brahmi and various berry and herb extracts are common stack partners — and its mild sweetness tends to round out sharper or more bitter co-ingredients in a blend.</p>
 <h2>Ordering and export</h2>
 <p>We supply shatavari powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a women's-wellness supplement or functional product around shatavari, <a href="/products/ayurvedic-herbal-powders/shatavari-powder">view the shatavari powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a women's-wellness supplement or functional product around shatavari, <a href="/products#on-request">view the shatavari powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -1470,7 +1470,7 @@ export const posts: Post[] = [
 </ul>
 <h2>Planning for consistent supply</h2>
 <p>Given the wild-collection factor, it is worth building a slightly longer lead-time buffer into your shatavari procurement planning than you might for a fully cultivated ingredient, and discussing seasonal availability patterns with your supplier upfront rather than discovering a supply gap mid-production-cycle.</p>
-<p>We supply shatavari powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. To discuss sourcing consistency and supply planning for your formulation, <a href="/products/ayurvedic-herbal-powders/shatavari-powder">view the shatavari powder product page</a> or <a href="/contact">tell us your requirement</a> and we will respond with a sample and a supply plan suited to your volume.</p>
+<p>We supply shatavari powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. To discuss sourcing consistency and supply planning for your formulation, <a href="/products#on-request">view the shatavari powder product page</a> or <a href="/contact">tell us your requirement</a> and we will respond with a sample and a supply plan suited to your volume.</p>
 `,
   },
   {
@@ -1501,7 +1501,7 @@ export const posts: Post[] = [
 <p>Brahmi is frequently formulated alongside other nootropic and adaptogenic botanicals — ashwagandha and tulsi are common stack partners in cognitive-support and general-wellness blends — and its bitter, grassy profile tends to need a stronger flavour partner than milder herbs like shatavari.</p>
 <h2>Ordering and export</h2>
 <p>We supply brahmi powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a cognitive-support supplement or functional product around brahmi, <a href="/products/ayurvedic-herbal-powders/brahmi-powder">view the brahmi powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a cognitive-support supplement or functional product around brahmi, <a href="/products#on-request">view the brahmi powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -1537,7 +1537,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From formulation to supply</h2>
 <p>Because brahmi's colour and bitterness both depend heavily on how the raw powder itself was dried and handled before it ever reaches your production line, it is worth discussing your intended format with your supplier before ordering — a beverage application benefits from a fresher, more gently dried lot than a capsule application, where those extra processing steps add cost without adding formulation value.</p>
-<p>We supply brahmi powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. If you are formulating a cognitive-support capsule, beverage or blend around brahmi, <a href="/products/ayurvedic-herbal-powders/brahmi-powder">view the brahmi powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
+<p>We supply brahmi powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. If you are formulating a cognitive-support capsule, beverage or blend around brahmi, <a href="/products#on-request">view the brahmi powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
 `,
   },
   {
@@ -1568,7 +1568,7 @@ export const posts: Post[] = [
 <p>Because triphala is a blend, batch-to-batch consistency depends entirely on your supplier's process discipline, not just raw-material quality — this is worth asking about directly (see the companion sourcing guide for exactly what to check) rather than assuming any triphala powder labelled 1:1:1 was actually produced that way.</p>
 <h2>Ordering and export</h2>
 <p>We supply triphala powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a digestive-wellness supplement or functional product around triphala, <a href="/products/ayurvedic-herbal-powders/triphala-powder">view the triphala powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a digestive-wellness supplement or functional product around triphala, <a href="/products#on-request">view the triphala powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -1604,7 +1604,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to repeat order</h2>
 <p>Because ratio consistency is triphala's core quality risk, it is worth comparing flavour balance across two or three repeat shipments before committing to a long-term supply agreement, the same discipline worth applying to any blended, rather than single-ingredient, botanical product.</p>
-<p>We supply triphala powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. To verify blend consistency before you commit, <a href="/products/ayurvedic-herbal-powders/triphala-powder">view the triphala powder product page</a> or <a href="/contact">tell us your requirement</a> and we will respond with a sample and details on our blending process.</p>
+<p>We supply triphala powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. To verify blend consistency before you commit, <a href="/products#on-request">view the triphala powder product page</a> or <a href="/contact">tell us your requirement</a> and we will respond with a sample and details on our blending process.</p>
 `,
   },
   {
@@ -1635,7 +1635,7 @@ export const posts: Post[] = [
 <p>Giloy is commonly formulated alongside other immunity-focused botanicals — tulsi and amla are frequent pairing choices — and its earthy bitterness tends to work reasonably well alongside tulsi's aromatic, peppery-herbal character in combined immunity blends.</p>
 <h2>Ordering and export</h2>
 <p>We supply giloy powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating an immunity-support supplement or functional product around giloy, <a href="/products/ayurvedic-herbal-powders/giloy-powder">view the giloy powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating an immunity-support supplement or functional product around giloy, <a href="/products#on-request">view the giloy powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -1669,7 +1669,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From formulation to supply</h2>
 <p>Because stem-only sourcing is both a formulation and a claims-substantiation issue, it is worth discussing this explicitly with your supplier before ordering at volume, and requesting documentation that supports the stem-only claim rather than relying on a verbal assurance.</p>
-<p>We supply giloy powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment, verified stem-only sourcing and private-label options available. If you are formulating an immunity-support capsule, beverage or blend around giloy, <a href="/products/ayurvedic-herbal-powders/giloy-powder">view the giloy powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
+<p>We supply giloy powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment, verified stem-only sourcing and private-label options available. If you are formulating an immunity-support capsule, beverage or blend around giloy, <a href="/products#on-request">view the giloy powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
 `,
   },
   {
@@ -1700,7 +1700,7 @@ export const posts: Post[] = [
 <p>Colour retention matters in both application categories — a vivid green signals freshness and quality in both a capsule-fill visual check and a topical formulation's finished appearance, so protecting it through your own downstream processing is worth the same attention paid to brahmi's colour sensitivity elsewhere in this series.</p>
 <h2>Ordering and export</h2>
 <p>We supply neem powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a skin-care, wellness or supplement product around neem, <a href="/products/ayurvedic-herbal-powders/neem-powder">view the neem powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a skin-care, wellness or supplement product around neem, <a href="/products#on-request">view the neem powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -1736,7 +1736,7 @@ export const posts: Post[] = [
 </ul>
 <h2>Matching grade to application</h2>
 <p>Given how differently neem is used across food, cosmetic and agricultural markets, it is worth being explicit and specific with your supplier about your end application from the first conversation, rather than requesting a generic sample and discovering a mismatch after the fact.</p>
-<p>We supply neem powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. Whether you are formulating for supplements, skin care or another application, <a href="/products/ayurvedic-herbal-powders/neem-powder">view the neem powder product page</a> or <a href="/contact">tell us your application</a> and we will build a sample around what actually matters to your product.</p>
+<p>We supply neem powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. Whether you are formulating for supplements, skin care or another application, <a href="/products#on-request">view the neem powder product page</a> or <a href="/contact">tell us your application</a> and we will build a sample around what actually matters to your product.</p>
 `,
   },
   {
@@ -1767,7 +1767,7 @@ export const posts: Post[] = [
 <p>Because trikatu is a blend, the same ratio-consistency logic that applies to triphala applies here — a supplier who mills each spice separately before combining is a stronger bet than one blending from pre-mixed bulk material of unverified composition (see the companion sourcing piece for what specifically to check).</p>
 <h2>Ordering and export</h2>
 <p>We supply trikatu powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a digestive-wellness supplement or functional product around trikatu, <a href="/products/ayurvedic-herbal-powders/trikatu-powder">view the trikatu powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a digestive-wellness supplement or functional product around trikatu, <a href="/products#on-request">view the trikatu powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -1801,7 +1801,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to repeat order</h2>
 <p>Because long pepper's relative cost creates a specific and predictable incentive for an off-ratio blend, it is worth being more explicit with a trikatu supplier about this particular risk than you might need to be with triphala, and comparing flavour balance across repeat shipments to confirm the ratio holds consistently over time, not just in the first sample.</p>
-<p>We supply trikatu powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. To verify blend consistency before you commit, <a href="/products/ayurvedic-herbal-powders/trikatu-powder">view the trikatu powder product page</a> or <a href="/contact">tell us your requirement</a> and we will respond with a sample and details on our blending process.</p>
+<p>We supply trikatu powder in 25 kg kraft bags with a food-grade liner as standard, with full COA and specification sheet on every shipment and private-label options available. To verify blend consistency before you commit, <a href="/products#on-request">view the trikatu powder product page</a> or <a href="/contact">tell us your requirement</a> and we will respond with a sample and details on our blending process.</p>
 `,
   },
   {
@@ -1831,7 +1831,7 @@ export const posts: Post[] = [
 <p>Cut size is worth specifying deliberately rather than defaulting to whichever grade a supplier quotes first. A fine powder disperses cleanly into a liquid sauce or dry seasoning blend with no visible particulate; a coarse flake or kibble reads visually as "real onion" on a snack coating or a rub, which matters for products marketed on visible, recognisable ingredients. If your formulation depends on a specific colour depth — matching a previous supplier's shade, for instance — say so explicitly and ask for a colour reference on the actual batch rather than assuming red onion powder is a single fixed shade across all suppliers.</p>
 <h2>Ordering and export</h2>
 <p>We supply red onion powder in custom packing with private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market. You can start with a trial quantity to validate colour, pungency and cut size before scaling to full containers.</p>
-<p>If you are sourcing red onion powder for a seasoning line, sauce or snack product, <a href="/products/culinary-spice-powders/red-onion-powder">view the red onion powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are sourcing red onion powder for a seasoning line, sauce or snack product, <a href="/products#on-request">view the red onion powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -1867,7 +1867,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From trial to repeat container orders</h2>
 <p>Given how much colour, pungency and cut-size consistency actually varies between suppliers despite near-identical spec sheets, it is worth running a genuine production-line trial — not just a bench sample — before committing to a long-term supply agreement, and comparing that trial against a second sample from a different production run to confirm the consistency holds.</p>
-<p>We supply red onion powder with full COA and specification sheet on every shipment, five cut sizes available and private-label options on request. To validate consistency before you scale, <a href="/products/culinary-spice-powders/red-onion-powder">view the red onion powder product page</a> or <a href="/contact">tell us your production requirement</a> and we will build a sample set around it.</p>
+<p>We supply red onion powder with full COA and specification sheet on every shipment, five cut sizes available and private-label options on request. To validate consistency before you scale, <a href="/products#on-request">view the red onion powder product page</a> or <a href="/contact">tell us your production requirement</a> and we will build a sample set around it.</p>
 `,
   },
   {
@@ -1897,7 +1897,7 @@ export const posts: Post[] = [
 <p>Because pink onion's appeal rests specifically on its pale colour and mild sweetness, it is worth requesting a colour reference from your supplier if your product's own appearance is sensitive — a batch that has drifted slightly duller or stronger in flavour than expected can still meet a generic "pink onion powder" spec sheet while under-delivering on the two qualities that actually justify choosing it over red or white. As with the other onion colours, cut size should be matched deliberately to your application: fine powder for dressings and liquid formats, coarser cuts where a visible texture is part of the product.</p>
 <h2>Ordering and export</h2>
 <p>We supply pink onion powder in custom packing with private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a dressing, light sauce or seasoning blend that needs onion character without a darker colour or sharper bite, <a href="/products/culinary-spice-powders/pink-onion-powder">view the pink onion powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a dressing, light sauce or seasoning blend that needs onion character without a darker colour or sharper bite, <a href="/products#on-request">view the pink onion powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -1931,7 +1931,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From formulation to supply</h2>
 <p>Because dose and pairing decisions depend on pink onion's actual flavour intensity in your specific finished format, it is worth requesting a sample sized for a real production-line or kitchen trial rather than a small bench taste test, so the dose you land on in testing translates reliably to full-scale production.</p>
-<p>We supply pink onion powder with full COA and specification sheet on every shipment, five cut sizes available and private-label options on request. If you are formulating a seasoning blend or snack coating around pink onion, <a href="/products/culinary-spice-powders/pink-onion-powder">view the pink onion powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade and dose starting point suited to it.</p>
+<p>We supply pink onion powder with full COA and specification sheet on every shipment, five cut sizes available and private-label options on request. If you are formulating a seasoning blend or snack coating around pink onion, <a href="/products#on-request">view the pink onion powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade and dose starting point suited to it.</p>
 `,
   },
   {
@@ -2025,7 +2025,7 @@ export const posts: Post[] = [
 <p>Matching format to application pays off directly here. A garnish or topping application usually wants flakes or minced pieces that read visually as real garlic; a sauce, marinade or seasoning blend wants fine powder for clean, gritless dispersion; and a buyer who rehydrates or further processes in-house may prefer whole dried cloves for maximum flexibility. Requesting the wrong format is a common and easily avoidable mistake — ask your supplier which of the five formats best suits your specific process before defaulting to standard fine powder.</p>
 <h2>Ordering and export</h2>
 <p>We supply garlic in custom packing across all five available formats, with private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are sourcing garlic for a seasoning line, sauce or ready-meal product, <a href="/products/culinary-spice-powders/garlic-powder">view the garlic powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are sourcing garlic for a seasoning line, sauce or ready-meal product, <a href="/products#on-request">view the garlic powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -2061,7 +2061,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to production-scale order</h2>
 <p>Given how much production-line performance depends on consistency that a small bench sample cannot reveal, it is worth running a genuine trial batch through your actual process — automated dosing included, if that is part of your line — before committing to a full-container order.</p>
-<p>We supply garlic with full COA and specification sheet on every shipment, all five formats available, and private-label options on request. To validate consistency before you scale, <a href="/products/culinary-spice-powders/garlic-powder">view the garlic powder product page</a> or <a href="/contact">tell us your production requirement</a> and we will build a sample set around it.</p>
+<p>We supply garlic with full COA and specification sheet on every shipment, all five formats available, and private-label options on request. To validate consistency before you scale, <a href="/products#on-request">view the garlic powder product page</a> or <a href="/contact">tell us your production requirement</a> and we will build a sample set around it.</p>
 `,
   },
   {
@@ -2091,7 +2091,7 @@ export const posts: Post[] = [
 <p>Because volatile-oil content and therefore aroma intensity can vary between suppliers even at an identical moisture and mesh specification, it is worth requesting a fresh sample close to your order date rather than assuming any "ginger powder, food grade" listing performs identically — ginger's aroma, like tulsi's, fades gradually in storage even under good conditions. For beverage applications specifically, ask about drying method, since a gentler, lower-temperature process generally protects more of the top-note aroma that makes ginger recognisable in a finished drink.</p>
 <h2>Ordering and export</h2>
 <p>We supply ginger powder in custom packing with private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a beverage, bakery product, spice blend or wellness formula around ginger, <a href="/products/culinary-spice-powders/ginger-powder">view the ginger powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a beverage, bakery product, spice blend or wellness formula around ginger, <a href="/products#on-request">view the ginger powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -2125,7 +2125,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From formulation to supply</h2>
 <p>Because the right ginger grade genuinely differs across beverage, bakery and wellness applications, it is worth telling your supplier your specific finished-product format upfront, so the sample you receive is actually representative of what a full production run will deliver.</p>
-<p>We supply ginger powder with full COA and specification sheet on every shipment and private-label options on request. If you are formulating a beverage, baked good or wellness product around ginger, <a href="/products/culinary-spice-powders/ginger-powder">view the ginger powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
+<p>We supply ginger powder with full COA and specification sheet on every shipment and private-label options on request. If you are formulating a beverage, baked good or wellness product around ginger, <a href="/products#on-request">view the ginger powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
 `,
   },
   {
@@ -2155,7 +2155,7 @@ export const posts: Post[] = [
 <p>Heat consistency is worth verifying explicitly with any new supplier, since green chilli's Scoville range can vary meaningfully depending on the specific varietal and harvest timing used. If your formulation depends on a precise, repeatable heat level, ask whether your supplier tests and can report an approximate Scoville range for each batch, and request comparison samples from two separate lots if consistency is a first-order concern. Colour, similarly, is worth checking with a physical reference rather than trusting a generic product photo, particularly for applications where the bright green appearance is part of the product's visual appeal.</p>
 <h2>Ordering and export</h2>
 <p>We supply green chilli powder in custom packing with private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are sourcing green chilli powder for a seasoning, sauce or snack product, <a href="/products/culinary-spice-powders/green-chilli-powder">view the green chilli powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are sourcing green chilli powder for a seasoning, sauce or snack product, <a href="/products#on-request">view the green chilli powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -2189,7 +2189,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to repeat order</h2>
 <p>Because heat consistency is the single biggest risk category for green chilli powder specifically, it is worth treating the first few orders as a consistency test — comparing SHU range and colour across two or three shipments — before locking in a long-term supply agreement, rather than assuming a single good sample guarantees the same result every time.</p>
-<p>We supply green chilli powder with full COA and specification sheet on every shipment and private-label options available. To verify heat and colour consistency before you commit, <a href="/products/culinary-spice-powders/green-chilli-powder">view the green chilli powder product page</a> or <a href="/contact">tell us your requirement</a> and we will send a sample sized for a real comparison.</p>
+<p>We supply green chilli powder with full COA and specification sheet on every shipment and private-label options available. To verify heat and colour consistency before you commit, <a href="/products#on-request">view the green chilli powder product page</a> or <a href="/contact">tell us your requirement</a> and we will send a sample sized for a real comparison.</p>
 `,
   },
   {
@@ -2219,7 +2219,7 @@ export const posts: Post[] = [
 <p>Because frying quality is a sensory judgment, it is worth tasting and visually inspecting a sample directly rather than relying entirely on a spec sheet — look for a consistent deep golden colour without dark or blackened pieces, and taste for genuine caramelised sweetness rather than any bitter or acrid note. For garnish applications specifically, flake integrity matters: a supplier whose fried onion arrives excessively broken or powdery has likely handled or packed it less carefully than one that preserves distinct, crisp flakes.</p>
 <h2>Ordering and export</h2>
 <p>We supply fried onion in custom packing with private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are sourcing fried onion for a garnish, seasoning blend or ready-meal product, <a href="/products/culinary-spice-powders/fried-onion">view the fried onion product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are sourcing fried onion for a garnish, seasoning blend or ready-meal product, <a href="/products#on-request">view the fried onion product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -2253,7 +2253,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to volume order</h2>
 <p>Because flake integrity and colour consistency are both sensory qualities that a written spec sheet cannot fully capture, it is worth requesting a physical sample sized for your actual application — enough to garnish a real dish or blend into a real seasoning batch — before committing to a food-service or RTE production volume.</p>
-<p>We supply fried onion in both flake and powder formats with full COA and specification sheet on every shipment, and private-label options on request. To validate the right format for your application, <a href="/products/culinary-spice-powders/fried-onion">view the fried onion product page</a> or <a href="/contact">tell us your requirement</a> and we will send a sample matched to it.</p>
+<p>We supply fried onion in both flake and powder formats with full COA and specification sheet on every shipment, and private-label options on request. To validate the right format for your application, <a href="/products#on-request">view the fried onion product page</a> or <a href="/contact">tell us your requirement</a> and we will send a sample matched to it.</p>
 `,
   },
   {
@@ -2283,7 +2283,7 @@ export const posts: Post[] = [
 <p>Because curry leaf's aroma is its entire value proposition, it is worth requesting a fresh sample rather than assuming shelf stock will perform identically — like tulsi and other aromatic leaf powders, curry leaf's volatile aroma compounds fade gradually even under good storage conditions. For culinary applications where authenticity is part of the product's positioning, pairing curry leaf with other traditional South Indian ingredients — mustard seed, coconut, tamarind — tends to read as more genuinely regional than using it in isolation.</p>
 <h2>Ordering and export</h2>
 <p>We supply curry leaf powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a seasoning, regional-cuisine product or wellness formula around curry leaf, <a href="/products/culinary-spice-powders/curry-leaf-powder">view the curry leaf powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a seasoning, regional-cuisine product or wellness formula around curry leaf, <a href="/products#on-request">view the curry leaf powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -2317,7 +2317,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From formulation to supply</h2>
 <p>Whether your application sits in food, nutraceuticals or cosmetics, it is worth telling us specifically which category you are formulating for, since the right grade and freshness profile genuinely differs across the three.</p>
-<p>We supply curry leaf powder with full COA and specification sheet on every shipment and private-label options available. If you are formulating a nutraceutical, flavour-house or cosmetic product around curry leaf, <a href="/products/culinary-spice-powders/curry-leaf-powder">view the curry leaf powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
+<p>We supply curry leaf powder with full COA and specification sheet on every shipment and private-label options available. If you are formulating a nutraceutical, flavour-house or cosmetic product around curry leaf, <a href="/products#on-request">view the curry leaf powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
 `,
   },
   {
@@ -2347,7 +2347,7 @@ export const posts: Post[] = [
 <p>Because coriander leaf's flavour and colour are both genuinely fragile in processing, it is worth requesting a fresh sample rather than assuming any "coriander leaf powder, food grade" listing performs identically — freshness at the point of order matters more here than for many of the more stable spice powders in our range. Coriander leaf pairs naturally with lime, chilli and cumin in seasoning applications, echoing the fresh-herb combinations most familiar from Mexican, South Asian and Southeast Asian cuisines, which is often a useful starting point when building a new blend around it.</p>
 <h2>Ordering and export</h2>
 <p>We supply coriander leaf powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a seasoning, sauce or nutrition product around coriander leaf, <a href="/products/culinary-spice-powders/coriander-leaf-powder">view the coriander leaf powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a seasoning, sauce or nutrition product around coriander leaf, <a href="/products#on-request">view the coriander leaf powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -2381,7 +2381,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to repeat container orders</h2>
 <p>Given coriander leaf powder's sensitivity to freshness and processing quality, it is worth building a slightly tighter order cadence into your procurement planning than you might for a more shelf-stable spice — ordering closer to when you need it, rather than holding large reserve stock for extended periods, protects the flavour and colour quality that justified choosing coriander leaf powder in the first place.</p>
-<p>We supply coriander leaf powder with full COA and specification sheet on every shipment and private-label options available. To verify freshness and colour before you commit to volume, <a href="/products/culinary-spice-powders/coriander-leaf-powder">view the coriander leaf powder product page</a> or <a href="/contact">tell us your requirement</a> and we will send a sample from our current production.</p>
+<p>We supply coriander leaf powder with full COA and specification sheet on every shipment and private-label options available. To verify freshness and colour before you commit to volume, <a href="/products#on-request">view the coriander leaf powder product page</a> or <a href="/contact">tell us your requirement</a> and we will send a sample from our current production.</p>
 `,
   },
   {
@@ -2411,7 +2411,7 @@ export const posts: Post[] = [
 <p>Because menthol content is so directly tied to processing care, it is worth requesting a fresh sample rather than assuming any "mint powder, food grade" listing delivers equivalent cooling intensity — like ginger and curry leaf, mint's aroma fades gradually even in good storage, so freshness at the point of order genuinely matters. For beverage and confectionery applications where the cooling sensation is central to the product experience, ask specifically about drying method and request a side-by-side comparison sample if you have a benchmark from a previous supplier.</p>
 <h2>Ordering and export</h2>
 <p>We supply mint powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a chutney, beverage, confectionery or wellness product around mint, <a href="/products/culinary-spice-powders/mint-powder">view the mint powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a chutney, beverage, confectionery or wellness product around mint, <a href="/products#on-request">view the mint powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -2445,7 +2445,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From formulation to supply</h2>
 <p>Because the right mint grade and freshness window genuinely differs across beverage, confectionery and oral-care applications, it is worth telling your supplier your specific format and processing conditions upfront, so the sample you test against is representative of what a full production run will deliver.</p>
-<p>We supply mint powder with full COA and specification sheet on every shipment and private-label options available. If you are formulating a beverage, confection or oral-care product around mint, <a href="/products/culinary-spice-powders/mint-powder">view the mint powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
+<p>We supply mint powder with full COA and specification sheet on every shipment and private-label options available. If you are formulating a beverage, confection or oral-care product around mint, <a href="/products#on-request">view the mint powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
 `,
   },
   {
@@ -2607,7 +2607,7 @@ export const posts: Post[] = [
 <p>Lemon powder disperses readily into both dry blends and, with adequate mixing, liquid formulations, though it is worth testing dissolution in your specific base if the application is a cold beverage, since particle size affects how quickly and completely it reconstitutes. Because genuine lemon aroma is somewhat more fragile than its acidity, it is worth requesting a fresh sample if your application is aroma-forward — an instant lemon tea, for instance — rather than assuming any "lemon powder, food grade" listing delivers identical aromatic intensity.</p>
 <h2>Ordering and export</h2>
 <p>We supply lemon powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a seasoning, beverage or bakery product around lemon, <a href="/products/functional-nutritional-powders/lemon-powder">view the lemon powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a seasoning, beverage or bakery product around lemon, <a href="/products#on-request">view the lemon powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -2641,7 +2641,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From formulation to supply</h2>
 <p>Because the right lemon powder grade genuinely differs between a dissolution-critical beverage application and a balance-critical seasoning blend, it is worth telling your supplier your specific format upfront, so the sample you test against is representative of a full production run.</p>
-<p>We supply lemon powder with full COA and specification sheet on every shipment and private-label options available. If you are formulating a beverage or seasoning product around lemon, <a href="/products/functional-nutritional-powders/lemon-powder">view the lemon powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
+<p>We supply lemon powder with full COA and specification sheet on every shipment and private-label options available. If you are formulating a beverage or seasoning product around lemon, <a href="/products#on-request">view the lemon powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
 `,
   },
   {
@@ -2735,7 +2735,7 @@ export const posts: Post[] = [
 <p>Because carrier content (or its absence) affects both label declarations and reconstitution behaviour, confirm explicitly with your supplier whether a given batch is carrier-free or contains maltodextrin, particularly if your product needs a clean-label ingredient statement. Lycopene, tomato's characteristic antioxidant carotenoid, is naturally present and contributes to the powder's red colour; buyers with a specific lycopene-content requirement for a functional positioning should ask whether it is tested and can be reported on the certificate of analysis, since this is not always a standard spec-sheet line item.</p>
 <h2>Ordering and export</h2>
 <p>We supply tomato powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a soup, sauce or seasoning product around tomato, <a href="/products/dehydrated-vegetable-powders/tomato-powder">view the tomato powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a soup, sauce or seasoning product around tomato, <a href="/products#on-request">view the tomato powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -2771,7 +2771,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to volume order</h2>
 <p>Because reconstitution behaviour and colour consistency are both properties best judged in your own actual process rather than from a spec sheet, it is worth requesting a sample sized for a real production trial — a genuine batch of your sauce or seasoning blend — before committing to a full-container order.</p>
-<p>We supply tomato powder with full COA and specification sheet on every shipment and private-label options available. To validate reconstitution or colour consistency before you commit, <a href="/products/dehydrated-vegetable-powders/tomato-powder">view the tomato powder product page</a> or <a href="/contact">tell us your application</a> and we will send a sample matched to it.</p>
+<p>We supply tomato powder with full COA and specification sheet on every shipment and private-label options available. To validate reconstitution or colour consistency before you commit, <a href="/products#on-request">view the tomato powder product page</a> or <a href="/contact">tell us your application</a> and we will send a sample matched to it.</p>
 `,
   },
   {
@@ -2801,7 +2801,7 @@ export const posts: Post[] = [
 <p>For infant-nutrition applications, confirm your supplier's processing facility and testing regime meet the tighter microbial and quality expectations that regulated infant-food markets typically require — this is worth verifying explicitly rather than assuming standard food-grade spec automatically clears that bar. For colour-focused applications, request a colour reference if visual consistency matters to your finished product, since tinctorial strength can vary somewhat between suppliers even at an identical moisture and mesh specification.</p>
 <h2>Ordering and export</h2>
 <p>We supply carrot powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a baby food, soup or natural-colour product around carrot, <a href="/products/dehydrated-vegetable-powders/carrot-powder">view the carrot powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a baby food, soup or natural-colour product around carrot, <a href="/products#on-request">view the carrot powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -2835,7 +2835,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From formulation to supply</h2>
 <p>Because the regulatory and technical bar shifts so much between infant nutrition and other carrot powder applications, it is worth being explicit with your supplier about your specific end market and any regulatory requirements from the first conversation, rather than discovering a documentation gap after a batch has already shipped.</p>
-<p>We supply carrot powder with full COA and specification sheet on every shipment and private-label options available. If you are formulating a baby food, bakery or vegetable-blend product around carrot, <a href="/products/dehydrated-vegetable-powders/carrot-powder">view the carrot powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
+<p>We supply carrot powder with full COA and specification sheet on every shipment and private-label options available. If you are formulating a baby food, bakery or vegetable-blend product around carrot, <a href="/products#on-request">view the carrot powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
 `,
   },
   {
@@ -2865,7 +2865,7 @@ export const posts: Post[] = [
 <p>Because jackfruit powder's sweetness and tropical aroma are central to its appeal in beverage and nutrition applications, it is worth requesting a fresh sample if flavour intensity matters to your formulation, since — as with several fruit powders in our range — aroma can fade gradually even under good storage conditions. For gluten-free flour applications specifically, ask your supplier about the powder's functional behaviour in your particular baking system, since resistant starch and fibre content affect dough hydration and texture differently than conventional wheat flour, and a small test batch is worth running before committing to a full reformulation.</p>
 <h2>Ordering and export</h2>
 <p>We supply jackfruit powder in 25 kg kraft bags with a food-grade liner as standard, with custom packing and private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are formulating a nutrition, bakery or beverage product around jackfruit, <a href="/products/dehydrated-vegetable-powders/jackfruit-powder">view the jackfruit powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are formulating a nutrition, bakery or beverage product around jackfruit, <a href="/products#on-request">view the jackfruit powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -2899,7 +2899,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From formulation to supply</h2>
 <p>Because jackfruit powder's functional behaviour in gluten-free baking specifically depends on genuine trial-and-error in your own recipe, it is worth requesting a sample sized for real test batches rather than a small bench taste test, so you can properly evaluate hydration and texture before committing to a reformulation.</p>
-<p>We supply jackfruit powder with full COA and specification sheet on every shipment and private-label options available. If you are formulating a gluten-free bakery, nutrition or beverage product around jackfruit, <a href="/products/dehydrated-vegetable-powders/jackfruit-powder">view the jackfruit powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
+<p>We supply jackfruit powder with full COA and specification sheet on every shipment and private-label options available. If you are formulating a gluten-free bakery, nutrition or beverage product around jackfruit, <a href="/products#on-request">view the jackfruit powder product page</a> or <a href="/contact">tell us what you are building</a> and we will recommend a grade suited to it.</p>
 `,
   },
   {
@@ -2993,7 +2993,7 @@ export const posts: Post[] = [
 <p>Because TKP's viscosity develops most fully with heat, it is worth planning your process around that behaviour rather than assuming cold-water performance matches a fully hydrated hot-process result. Plain versus de-oiled grades matter for specific applications — de-oiled grades can offer more consistent performance in some formulations by removing residual seed oil that might otherwise affect texture or stability. If your application benefits from gum synergy, ask your supplier about TKP's compatibility with guar gum or other hydrocolloids in your specific target system, since combination blends are a well-established use case worth exploring for cost optimisation.</p>
 <h2>Ordering and export</h2>
 <p>We supply tamarind kernel powder in custom packing across plain and de-oiled grades, with private-label options on request. Every shipment ships with a full COA and specification sheet, and we work on FOB or CIF terms with documentation matched to your market.</p>
-<p>If you are sourcing a cost-effective thickening or sizing agent around tamarind kernel powder, <a href="/products/hydrocolloids-food-additives/tamarind-kernel-powder">view the tamarind kernel powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
+<p>If you are sourcing a cost-effective thickening or sizing agent around tamarind kernel powder, <a href="/products#on-request">view the tamarind kernel powder product page</a> or <a href="/contact">tell us your requirement</a> and we will reply with specs, a sample where useful and a quote in your currency.</p>
 `,
   },
   {
@@ -3029,7 +3029,7 @@ export const posts: Post[] = [
 </ul>
 <h2>From sample to volume order</h2>
 <p>Because viscosity behaviour and gum synergy both benefit from real process testing, it is worth requesting a sample sized for a genuine trial in your specific formulation — including your actual heat and mixing process — before committing to a full order, particularly if you are exploring a blended-gum approach for cost optimisation.</p>
-<p>We supply tamarind kernel powder with full COA and specification sheet on every shipment, plain and de-oiled grades available, and private-label options on request. To verify grade and viscosity consistency before you commit, <a href="/products/hydrocolloids-food-additives/tamarind-kernel-powder">view the tamarind kernel powder product page</a> or <a href="/contact">tell us your requirement</a> and we will send a sample sized for a real comparison.</p>
+<p>We supply tamarind kernel powder with full COA and specification sheet on every shipment, plain and de-oiled grades available, and private-label options on request. To verify grade and viscosity consistency before you commit, <a href="/products#on-request">view the tamarind kernel powder product page</a> or <a href="/contact">tell us your requirement</a> and we will send a sample sized for a real comparison.</p>
 `,
   },
   {

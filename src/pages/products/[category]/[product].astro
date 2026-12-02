@@ -4,15 +4,16 @@ import EnquiryDialog from "../../../components/EnquiryDialog.astro";
 import SpecSheetDialog from "../../../components/SpecSheetDialog.astro";
 import ProductJourney from "../../../components/ProductJourney.astro";
 import HeroProduct from "../../../components/HeroProduct.astro";
-import { heroFor } from "../../../data/heroes";
+import { heroFor, HERO_SLUGS } from "../../../data/heroes";
 import en from "../../../../public/i18n/en.json";
 import { isVersion } from "../../../data/site-options";
 import { products, productsByCategory, getCategory, getProduct } from "../../../data/products";
 import { srcsetFor, smallest, SIZES } from "../../../lib/responsive-img";
 import { SITE, UNAVAILABLE_PRODUCTS, COMING_SOON_PRODUCTS } from "../../../consts";
 
+// v3 builds only the eight anchor pages; every other product 301s to /products (vercel.json).
 export function getStaticPaths() {
-  return products.map((p) => ({ params: { category: p.category, product: p.slug } }));
+  return products.filter((p) => !isVersion("v3") || HERO_SLUGS.has(p.slug)).map((p) => ({ params: { category: p.category, product: p.slug } }));
 }
 
 const v3 = isVersion("v3");
