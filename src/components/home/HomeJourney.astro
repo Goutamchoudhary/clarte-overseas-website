@@ -3,10 +3,12 @@
 // docs/handoff/site-versions.md). Styles: /css/site-v3.css, motion: /js/site-v3.js.
 // Copy reuses existing i18n keys wherever one exists.
 import Vector from "../Vector.astro";
-import { CONTACT, COMING_SOON_PRODUCTS, UNAVAILABLE_PRODUCTS } from "../../consts";
-import { collageCats, totalProducts } from "../../lib/collage";
-import { products } from "../../data/products";
+import { CONTACT } from "../../consts";
+import { getProduct } from "../../data/products";
 import { smallest } from "../../lib/responsive-img";
+import { anchors } from "../../data/heroes";
+import en from "../../../public/i18n/en.json";
+const E = en as Record<string, string>;
 
 const directCerts = [
   { file: "iso-9001.jpg", alt: "ISO 9001:2015 certified" },
@@ -27,11 +29,13 @@ const partnerCerts = [
   { file: "kosher.avif", alt: "Kosher certified — partner facility" },
 ];
 
-// Falling category circles: [category index, size %, left %, top %, final rotation]
+// Falling circles: the eight anchors, drawn (no category photos).
+// [anchor index, size %, left %, top %, final rotation]
 const balls = [
-  [3, 27, 3, 56, -8], [1, 25, 31, 60, 6], [4, 23, 57, 63, -4], [5, 24, 79, 61, 10],
-  [0, 22, 16, 26, 4], [2, 21, 42, 31, -10], [6, 20, 65, 34, 8],
+  [0, 27, 2, 55, -8], [1, 24, 28, 60, 6], [2, 23, 53, 62, -4], [3, 22, 77, 59, 10],
+  [4, 20, 9, 22, 4], [5, 20, 31, 27, -10], [6, 19, 54, 29, 8], [7, 19, 76, 25, -6],
 ] as const;
+const anchorBall = (i: number) => { const a = anchors[i]; const p = getProduct(a.slug)!; const k = a.slug.replace(/-/g, "_"); return { a, href: `/products/${p.category}/${p.slug}`, key: `hero.${k}_short`, name: E[`hero.${k}_short`] }; };
 
 const why = [
   ["shelf-hourglass", "home.why_d_shelf_title", "Long shelf life", "home.why_d_shelf_body", "12 to 24 months with no cold chain."],
@@ -40,14 +44,21 @@ const why = [
   ["batch-match", "home.why_d_colour_title", "Stable quality", "home.why_d_colour_body", "Same flavour and colour each batch."],
 ];
 
-// Film reels: the same product records and photo field the /products page
-// uses, so a replaced product photo shows up here on the next build. Products
-// with the new photography come first.
-const hidden = (slug: string) => COMING_SOON_PRODUCTS.has(slug) || UNAVAILABLE_PRODUCTS.has(slug);
-const withPhotos = products.filter((p) => p.image && !hidden(p.slug));
-const reelItems = [...withPhotos.filter((p) => p.listImage), ...withPhotos.filter((p) => !p.listImage)]
-  .slice(0, 16)
-  .map((p) => ({ name: p.name, key: `cat.prod_${p.slug.replace(/-/g, "_")}_name`, src: smallest(p.image!) }));
+// Film reels: the anchors' photos in their /products order (tamarind's photo
+// is powder, not pulp, so it is left out), with each anchor's drawing mixed in
+// between. A replaced photo shows up here on the next build.
+type Frame = { key: string; name: string; src?: string; art?: string; tint?: string };
+const short = (slug: string) => { const k = slug.replace(/-/g, "_"); return { key: `hero.${k}_short`, name: E[`hero.${k}_short`] }; };
+const photos: Frame[] = anchors.filter((a) => a.slug !== "tamarind-powder").flatMap((a) => {
+  const p = getProduct(a.slug)!;
+  return [p.image, p.gallery?.[0]?.src].filter(Boolean).map((src) => ({ ...short(a.slug), src: smallest(src!) }));
+});
+const drawings: Frame[] = anchors.map((a) => ({ ...short(a.slug), art: a.art, tint: a.tint }));
+// Fixed shuffle (same on every build): drawing slots between the photos.
+const order = [1, 4, 7, 0, 5, 2, 6, 3];
+const reelItems: Frame[] = [];
+photos.forEach((ph, i) => { reelItems.push(ph); if (i % 2 === 0 || i === photos.length - 1) { const d = drawings[order.shift() ?? -1]; if (d) reelItems.push(d); } });
+order.forEach((n) => reelItems.push(drawings[n]));
 const reelA = reelItems.filter((_, i) => i % 2 === 0);
 const reelB = reelItems.filter((_, i) => i % 2 === 1);
 
@@ -120,19 +131,19 @@ const arrow = `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-wid
   <div class="j-wrap j-range-grid">
     <div class="j-range-copy reveal">
       <span class="eyebrow"><span data-i18n="home.products_eyebrow">Product Range</span></span>
-      <h2 class="j-h2"><span data-i18n="home.products_heading">Powders and ingredients for every formulation</span></h2>
-      <p data-i18n="home.products_sub">Indian-grown produce, dried and milled into clean powders and food-grade ingredients. Each grade is made for long shelf life, true flavour and reliable performance in your recipes.</p>
-      <a href="/products" class="j-btn"><span data-i18n="home.products_cta">Explore Categories</span> <Fragment set:html={arrow} /></a>
+      <h2 class="j-h2"><span data-i18n="home.j_range_heading">Eight anchor ingredients, more on request</span></h2>
+      <p data-i18n="home.j_range_sub">Psyllium husk and white onion lead the range, with ashwagandha, beetroot and amla, then tamarind pulp, amchur and kasuri methi. Every lot is tested, and mixed loads are welcome.</p>
+      <a href="/products" class="j-btn"><span data-i18n="home.j_range_cta">See the eight anchors</span> <Fragment set:html={arrow} /></a>
     </div>
     <div class="j-pile" data-j-play>
-      {balls.map(([c, size, left, top, r], i) => (
-        <a href={collageCats[c].href} class="j-ball j-fall" aria-label={collageCats[c].name} style={`--s:${size}%;--l:${left}%;--t:${top}%;--r:${r}deg;--d:${i * 0.13}s`}>
-          <img src={collageCats[c].src} alt="" loading="lazy" decoding="async" width="200" height="200" />
-          <span data-i18n={collageCats[c].i18n}>{collageCats[c].name}</span>
+      {balls.map(([c, size, left, top, r], i) => { const b = anchorBall(c); return (
+        <a href={b.href} class="j-ball j-ball-art j-fall" aria-label={b.name} style={`--s:${size}%;--l:${left}%;--t:${top}%;--r:${r}deg;--d:${i * 0.13}s;background:${b.a.tint}`}>
+          <Vector name={b.a.img} />
+          <span data-i18n={b.key}>{b.name}</span>
         </a>
-      ))}
-      <span class="j-pill j-fall" style="--l:22%;--t:6%;--r:-10deg;--d:1.05s">{totalProducts} <span data-i18n="nav.products">Products</span></span>
-      <span class="j-pill j-fall" style="--l:60%;--t:9%;--r:8deg;--d:1.18s">{collageCats.length} <span data-i18n="home.products_count_categories">Categories</span></span>
+      ); })}
+      <span class="j-pill j-fall" style="--l:20%;--t:3%;--r:-8deg;--d:1.05s">08 <span data-i18n="home.j_pill_anchors">{E["home.j_pill_anchors"]}</span></span>
+      <a href="/products#on-request" class="j-pill j-pill-gold j-fall" style="--l:58%;--t:5%;--r:7deg;--d:1.18s">12+ <span data-i18n="home.j_pill_onreq">{E["home.j_pill_onreq"]}</span></a>
       <span class="j-sack j-fall" style="--l:-5%;--t:40%;--r:-9deg;--d:.9s"><Vector name="sack" /></span>
       <span class="j-sprig vk-sprig-wrap" style="right:-1%;top:30%"><Vector name="sprig" size={72} /></span>
     </div>
@@ -184,7 +195,7 @@ const arrow = `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-wid
       <div class="j-strip">
         <div class={`j-reel ${r ? "j-reel-down" : "j-reel-up"}`}>
           {[0, 1].map(() => reel.map((p) => (
-            <div class="j-frame"><img src={p.src} alt="" loading="lazy" decoding="async" width="240" height="240" /><span data-i18n={p.key}>{p.name}</span></div>
+            <div class={`j-frame${p.art ? " j-frame-art" : ""}`} style={p.tint ? `background:${p.tint}` : undefined}>{p.src ? <img src={p.src} alt="" loading="lazy" decoding="async" width="240" height="240" /> : <Vector name={p.art!} />}<span data-i18n={p.key}>{p.name}</span></div>
           )))}
         </div>
       </div>

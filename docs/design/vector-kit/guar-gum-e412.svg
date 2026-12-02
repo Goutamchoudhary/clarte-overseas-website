@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- Guar bean pods beside an off-white powder heap and a beaker of thickened gel tagged E412 · use: Guar gum hero card and detail page -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<path d="M26 40c10 18 14 44 8 70" stroke="#6f9a5b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g fill="#8fae5a"><path d="M30 52c-14 2-22 12-20 22 12-2 20-12 20-22z"/><path d="M34 80c12-2 22 4 24 14-12 2-22-4-24-14z"/></g>
+<g fill="#a9c46e" stroke="#7d9a4a" stroke-width="1.5"><path d="M38 60c6 0 8 30 2 44-4-2-6-34-2-44z"/><path d="M46 66c6 2 6 32-2 42-4-4-2-34 2-42z"/><path d="M30 92c6 0 6 22 0 32-4-2-4-26 0-32z"/></g>
+<path d="M66 134h70c0 14-16 22-35 22s-35-8-35-22z" fill="#c7861c"/>
+<path d="M72 134c6-22 18-32 29-32s23 10 29 32z" fill="#f6f1e2"/>
+<path d="M86 122c8-6 18-6 26-2" stroke="#e6dcc0" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M150 66h44v80c0 6-4 10-10 10h-24c-6 0-10-4-10-10z" fill="#eef0f8" stroke="#b7c6e6" stroke-width="3"/>
+<path d="M153 100h38v46c0 4-3 7-7 7h-24c-4 0-7-3-7-7z" fill="#e9e3cf"/>
+<path d="M156 100c8 6 22 6 32 0" stroke="#d6ccb0" stroke-width="3" fill="none"/>
+<rect x="148" y="58" width="48" height="10" rx="3" fill="#1f4693"/>
+<rect x="152" y="118" width="40" height="16" rx="4" fill="#fff"/><text x="172" y="129.5" text-anchor="middle" font-family="Sora,sans-serif" font-size="9" font-weight="800" fill="#14213d">E412</text>
+</svg>

@@ -357,3 +357,100 @@
     });
   });
 })();
+
+// Anchor product pages: grade chips swap the spec rows, the grade labels and
+// the grade named in the enquiry buttons; destination tabs swap the importer
+// tests; the full spec opens once the spec-sheet form has been sent (event
+// from SpecSheetDialog, or a lead remembered from an earlier visit); the
+// sticky bar docks into the enquiry card above the footer (see HeroProduct).
+(() => {
+  document.querySelectorAll("[data-hero]").forEach((root) => {
+    const chips = root.querySelectorAll("[data-grade]");
+    chips.forEach((chip) => chip.addEventListener("click", () => {
+      const id = chip.getAttribute("data-grade");
+      chips.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
+      root.querySelectorAll("[data-grade-panel]").forEach((el) => { el.hidden = el.getAttribute("data-grade-panel") !== id; });
+      root.querySelectorAll("[data-grade-label]").forEach((el) => { el.hidden = el.getAttribute("data-grade-label") !== id; });
+      root.querySelectorAll("[data-hero-product]").forEach((b) => b.setAttribute("data-product", `${b.getAttribute("data-hero-product")} · ${chip.getAttribute("data-grade-en")}`));
+    }));
+
+    root.querySelectorAll("[data-tabs]").forEach((box) => {
+      const tabs = [...box.querySelectorAll('[role="tab"]')];
+      const pick = (tab, focus) => {
+        tabs.forEach((t) => { const on = t === tab; t.setAttribute("aria-selected", String(on)); t.tabIndex = on ? 0 : -1; document.getElementById(t.getAttribute("aria-controls")).hidden = !on; });
+        if (focus) tab.focus();
+      };
+      tabs.forEach((tab, i) => {
+        tab.addEventListener("click", () => pick(tab));
+        tab.addEventListener("keydown", (e) => {
+          const step = { ArrowRight: 1, ArrowLeft: -1, Home: -i, End: tabs.length - 1 - i }[e.key];
+          if (step === undefined) return;
+          e.preventDefault();
+          const dir = document.documentElement.dir === "rtl" && (e.key === "ArrowRight" || e.key === "ArrowLeft") ? -step : step;
+          pick(tabs[(i + dir + tabs.length) % tabs.length], true);
+        });
+      });
+    });
+
+    const open = () => root.setAttribute("data-spec-open", "");
+    try { if (JSON.parse(localStorage.getItem("co_spec_lead") || "null")?.email) open(); } catch {}
+    document.addEventListener("co:spec-unlocked", open);
+
+    // The bar hands over to the dock card the moment the dock's top edge
+    // reaches the viewport bottom, where the two sit in the same place; --p
+    // (0→1 over the dock's first ~70% in view) widens the dock from a strip
+    // into a rounded card. Measured from the dock's own box, so its size
+    // change never feeds back into the measurement.
+    const bar = document.querySelector(".hp-sticky");
+    const dock = root.querySelector("[data-dock]");
+    if (bar && dock) {
+      let queued = false;
+      const tick = () => {
+        queued = false;
+        const vh = window.innerHeight;
+        const top = dock.getBoundingClientRect().top;
+        const p = Math.min(1, Math.max(0, (vh - top) / (Math.min(vh, dock.offsetHeight) * 0.7)));
+        dock.style.setProperty("--p", p.toFixed(3));
+        const away = top < vh - 1;
+        bar.classList.toggle("is-away", away);
+        document.body.classList.toggle("hp-bar-away", away);
+      };
+      const ask = () => { if (!queued) { queued = true; requestAnimationFrame(tick); } };
+      addEventListener("scroll", ask, { passive: true });
+      addEventListener("resize", ask);
+      tick();
+    }
+  });
+})();
+
+// Build your blend: ingredient chips toggle, use/pack chips pick one. The
+// summary shows the chips' own (translated) text; "Send my blend brief" writes
+// it into the enquiry form's message before the dialog opens.
+(() => {
+  const root = document.querySelector("[data-blend]");
+  if (!root) return;
+  const chips = (kind) => [...root.querySelectorAll(`[data-pick="${kind}"]`)];
+  const picked = (kind) => chips(kind).filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => b.textContent.trim());
+  const empty = {};
+  root.querySelectorAll("[data-sum]").forEach((dd) => { empty[dd.dataset.sum] = dd.innerHTML; });
+  const render = () => ["ing", "use", "pack"].forEach((k) => {
+    const dd = root.querySelector(`[data-sum="${k}"]`);
+    const v = picked(k);
+    if (v.length) dd.textContent = v.join(", "); else dd.innerHTML = empty[k];
+  });
+  root.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-pick]");
+    if (!b) return;
+    const kind = b.dataset.pick;
+    const on = b.getAttribute("aria-pressed") !== "true";
+    if (kind !== "ing") chips(kind).forEach((x) => x.setAttribute("aria-pressed", "false"));
+    b.setAttribute("aria-pressed", String(kind === "ing" ? on : true));
+    render();
+  });
+  root.querySelector(".bl-send")?.addEventListener("click", () => {
+    const msg = document.querySelector("#enqModal textarea[name='message']");
+    if (!msg) return;
+    const lines = [...root.querySelectorAll(".bl-sum dl > div")].map((d) => `${d.querySelector("dt").textContent.trim()}: ${d.querySelector("dd").textContent.trim()}`);
+    msg.value = `${root.querySelector(".bl-send").dataset.product}\n${lines.join("\n")}`;
+  });
+})();

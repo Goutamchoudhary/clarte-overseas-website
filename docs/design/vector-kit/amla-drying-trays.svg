@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- Two drying trays of amla pieces: pale pieces under a shade cloth, darker pieces over warm air · use: Amla detail page, drying method -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<path d="M14 54l46-24 46 24z" fill="#1f4693"/>
+<path d="M22 54v84M98 54v84" stroke="#14213d" stroke-width="3" stroke-linecap="round"/>
+<rect x="16" y="104" width="88" height="10" rx="3" fill="#a86b32"/>
+<g fill="#cdb98e"><ellipse cx="32" cy="100" rx="8" ry="5"/><ellipse cx="50" cy="99" rx="8" ry="5"/><ellipse cx="68" cy="100" rx="8" ry="5"/><ellipse cx="86" cy="99" rx="8" ry="5"/></g>
+<g stroke="#b7c6e6" stroke-width="2" opacity=".9"><path d="M28 62l6 8M44 62l6 8M60 62l6 8M76 62l6 8"/></g>
+<rect x="118" y="104" width="88" height="10" rx="3" fill="#a86b32"/>
+<g fill="#9b7a4a"><ellipse cx="134" cy="100" rx="8" ry="5"/><ellipse cx="152" cy="99" rx="8" ry="5"/><ellipse cx="170" cy="100" rx="8" ry="5"/><ellipse cx="188" cy="99" rx="8" ry="5"/></g>
+<rect x="124" y="122" width="76" height="22" rx="6" fill="#14213d"/>
+<g stroke="#c7861c" stroke-width="3" fill="none" stroke-linecap="round"><path d="M140 88c-4-6 4-10 0-16s4-10 0-16"/><path d="M162 88c-4-6 4-10 0-16s4-10 0-16"/><path d="M184 88c-4-6 4-10 0-16s4-10 0-16"/></g>
+<g fill="#f7eedb"><circle cx="140" cy="133" r="3"/><circle cx="152" cy="133" r="3"/><circle cx="164" cy="133" r="3"/></g>
+</svg>

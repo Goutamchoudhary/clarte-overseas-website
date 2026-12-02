@@ -19,6 +19,7 @@ const description =
 const companyCerts = [
   {
     name: "APEDA Registration",
+    key: 3, // i18n cert.cred<key>_* (keys predate this order)
     authority: "Agricultural & Processed Food Products Export Dev. Authority",
     tag: "Agri-export",
     desc: "Registration with APEDA, and the Registration-cum-Membership Certificate it carries, marks us as a recognised exporter of agricultural and processed food products across all of our ingredient categories.",
@@ -28,6 +29,7 @@ const companyCerts = [
   },
   {
     name: "Spices Board RCMC",
+    key: 7,
     authority: "Spices Board of India, Ministry of Commerce & Industry",
     tag: "Spice trade",
     desc: "The Registration-cum-Membership Certificate from the Spices Board of India recognises us as a registered exporter of spices — the credential the spice trade specifically expects, alongside our broader APEDA registration.",
@@ -37,6 +39,7 @@ const companyCerts = [
   },
   {
     name: "ISO 9001:2015",
+    key: 4,
     authority: "Quality Management System",
     tag: "Quality",
     desc: "ISO 9001:2015 certification shows our quality-management system is documented, audited and built for consistency — the same disciplined process that sits behind every single order.",
@@ -46,6 +49,7 @@ const companyCerts = [
   },
   {
     name: "FSSAI Central Licence",
+    key: 1,
     authority: "Food Safety & Standards Authority of India",
     tag: "Food safety",
     desc: "Our Central FSSAI licence certifies that Clarté Overseas operates within India's food-safety law as a trader and exporter of food products — your assurance that everything we handle is managed to regulation.",
@@ -55,6 +59,7 @@ const companyCerts = [
   },
   {
     name: "IEC — Import Export Code",
+    key: 2,
     authority: "DGFT, Ministry of Commerce & Industry",
     tag: "Export licence",
     desc: "The Importer-Exporter Code is the licence that authorises us to move goods across India's borders. No consignment leaves the country without it — and ours is active and in our own name.",
@@ -64,6 +69,7 @@ const companyCerts = [
   },
   {
     name: "GST Registration",
+    key: 5,
     authority: "Government of India",
     tag: "Tax registered",
     desc: "Our Goods & Services Tax registration confirms Clarté Overseas as a compliant, tax-registered business entity in India — the baseline every legitimate exporter is expected to hold.",
@@ -73,6 +79,7 @@ const companyCerts = [
   },
   {
     name: "Udyam (MSME)",
+    key: 6,
     authority: "Ministry of Micro, Small & Medium Enterprises",
     tag: "Registered enterprise",
     desc: "Our Udyam registration recognises Clarté Overseas under India's MSME framework, supporting priority access to trade-facilitation and finance schemes for growing exporters.",
@@ -326,8 +333,8 @@ const faqLd = {
               </span>
             </div>
             <h3 class="cred-name">{c.name}</h3>
-            <p class="cred-auth" data-i18n={`cert.cred${i + 1}_authority`}>{c.authority}</p>
-            <p class="cred-desc" data-i18n={`cert.cred${i + 1}_desc`}>{c.desc}</p>
+            <p class="cred-auth" data-i18n={`cert.cred${c.key}_authority`}>{c.authority}</p>
+            <p class="cred-desc" data-i18n={`cert.cred${c.key}_desc`}>{c.desc}</p>
             <div class="cred-actions">
               <a href={c.file} target="_blank" rel="noopener" class="cred-dl" download>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg>

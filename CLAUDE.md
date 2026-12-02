@@ -98,6 +98,29 @@ that area).
   byte-for-byte as issued (re-compressing breaks the signature); a renewed
   certificate gets a new filename.
 
+## Anchor products (Dec 2026)
+
+- `/products` and the eight anchor product pages (core: psyllium, white
+  onion; botanicals: ashwagandha, beetroot, amla; kitchen: tamarind pulp,
+  amchur, kasuri methi) are driven by `anchors` in `src/data/heroes.ts`, not
+  by `products.ts` categories. An anchor's page uses `HeroProduct.astro`;
+  every other product keeps `ProductJourney`. Copy lives in `hero.*` keys.
+- In v3 only the eight anchor pages are built; category pages and the other
+  product pages 301 to `/products` (`vercel.json`). A product that becomes an
+  anchor needs its redirect removed. The live site before this change is
+  tag `live-site-2026-12-02` (branch `backup/live-site-2026-12-02`); never
+  delete either.
+- Anchor pages show five key spec rows; the full spec stays hidden until the
+  spec-sheet form succeeds (`co:spec-unlocked` event, or a saved
+  `co_spec_lead`). Don't print the full spec openly on these pages.
+- `/products/custom-blends` and `/build-your-blend` (`src/data/blends.ts`,
+  `blend.*` keys) offer **food ingredients only**, no herbs or Ayurvedic
+  botanicals. Giloy, tomato, apple and pineapple 301 to `/products`
+  (`vercel.json`). Status and merge blockers:
+  [docs/handoff/hero-products.md](docs/handoff/hero-products.md).
+- Never put prices on the site ("Request today's FOB price"), and leave a
+  spec row out rather than showing a [placeholder] on a live page.
+
 ## Colour
 
 - Brand palette (Nov 2026): **navy** `#1f4693` (the logo colour) for buttons,
@@ -106,7 +129,8 @@ that area).
   top of `public/css/site-v3.css` (`--violet` and `--pink` keep their old names
   but now hold navy and turmeric). **No purple or lavender anywhere** — the owner
   replaced it so the site doesn't read as AI-generated. CTA buttons (`--bloom`, `--aurora`)
-  are navy easing into turmeric at the far end — never violet or pink. Purple-red food
+  are navy easing into turmeric ink `#8a5a0f` at the far end (not `#c7861c`, which
+  fails white-text contrast) — never violet or pink. Purple-red food
   colours in drawings (beetroot, pomegranate, red onion, tulsi) are fine.
 
 ## i18n

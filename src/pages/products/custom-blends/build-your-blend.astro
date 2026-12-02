@@ -1,0 +1,78 @@
+---
+// Build your blend (v3, Dec 2026): food ingredients only, one target use, one
+// pack format. "Send my blend brief" opens the shared enquiry form with the
+// picks written into its message (site-v3.js, [data-blend]); the form itself
+// collects company and email, so this page asks for neither.
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import EnquiryDialog from "../../../components/EnquiryDialog.astro";
+import { BLEND_ING, BLEND_USES, BLEND_PACKS } from "../../../data/blends";
+import { isVersion } from "../../../data/site-options";
+import en from "../../../../public/i18n/en.json";
+
+if (!isVersion("v3")) return Astro.redirect("/products");
+const E = en as Record<string, string>;
+const t = (k: string) => { if (!(k in E)) throw new Error(`Missing i18n key ${k}`); return E[k]; };
+const steps = [
+  { n: 1, kind: "ing" },
+  { n: 2, kind: "use", list: BLEND_USES },
+  { n: 3, kind: "pack", list: BLEND_PACKS },
+];
+---
+<BaseLayout title="Build Your Custom Food Powder Blend | Clarté Overseas" description="Pick food ingredients, your target product and a pack format, and get a sample plan and quote for a custom or private-label powder blend from India.">
+<section class="hp-hero">
+  <div class="j-wrap">
+    <nav class="hp-crumb" aria-label="Breadcrumb"><a href="/products" data-i18n="nav.products">Products</a> / <a href="/products/custom-blends" data-i18n="blend.crumb">{t("blend.crumb")}</a> / <span data-i18n="blend.cta_build">{t("blend.cta_build")}</span></nav>
+    <span class="eyebrow light"><span data-i18n="blend.eyebrow">{t("blend.eyebrow")}</span></span>
+    <h1 class="hp-h1"><span data-i18n="blend.build_h1a">{t("blend.build_h1a")}</span> <em data-i18n="blend.build_h1b">{t("blend.build_h1b")}</em></h1>
+    <p class="hp-lede" data-i18n="blend.build_sub">{t("blend.build_sub")}</p>
+  </div>
+</section>
+
+<div class="hp-mesh">
+<div class="hp-dawn" aria-hidden="true"></div>
+<section class="hp-sec hp-sec-last">
+  <div class="j-wrap bl-build" data-blend>
+    <div class="bl-steps">
+      {steps.map((s) => (
+        <section class="hp-panel bl-step">
+          <p class="hp-step-n"><span data-i18n="blend.step">{t("blend.step")}</span> {s.n}</p>
+          <h2 data-i18n={`blend.st${s.n}_t`}>{t(`blend.st${s.n}_t`)}</h2>
+          <p class="hp-note" data-i18n={`blend.st${s.n}_d`}>{t(`blend.st${s.n}_d`)}</p>
+          {s.kind === "ing" ? (
+            <Fragment>
+              {BLEND_ING.map((grp) => (
+                <div class="bl-grp" role="group" aria-labelledby={`bl-g-${grp.g}`}>
+                  <p id={`bl-g-${grp.g}`} data-i18n={`blend.g_${grp.g}`}>{t(`blend.g_${grp.g}`)}</p>
+                  <div class="bl-chips">{grp.items.map((i) => <button type="button" aria-pressed="false" data-pick="ing"><span data-i18n={`blend.i_${i}`}>{t(`blend.i_${i}`)}</span></button>)}</div>
+                </div>
+              ))}
+              <p class="bl-food" data-i18n="blend.food_note">{t("blend.food_note")}</p>
+            </Fragment>
+          ) : (
+            <div class="bl-chips" role="group" aria-labelledby={`bl-st${s.n}`}>
+              <span id={`bl-st${s.n}`} class="sr-only" data-i18n={`blend.st${s.n}_t`}>{t(`blend.st${s.n}_t`)}</span>
+              {s.list!.map((k) => <button type="button" aria-pressed="false" data-pick={s.kind}><span data-i18n={`blend.${k}`}>{t(`blend.${k}`)}</span></button>)}
+            </div>
+          )}
+        </section>
+      ))}
+    </div>
+    <aside class="bl-sum" aria-label="Your blend summary">
+      <div class="bl-sum-head">
+        <span class="bl-logo" aria-hidden="true"></span>
+        <div><small data-i18n="blend.sum_eyebrow">{t("blend.sum_eyebrow")}</small><b data-i18n="blend.sum_brand">{t("blend.sum_brand")}</b></div>
+      </div>
+      <dl aria-live="polite">
+        <div><dt data-i18n="blend.sum_ing">{t("blend.sum_ing")}</dt><dd data-sum="ing"><span data-i18n="blend.sum_none">{t("blend.sum_none")}</span></dd></div>
+        <div><dt data-i18n="blend.sum_use">{t("blend.sum_use")}</dt><dd data-sum="use"><span data-i18n="blend.sum_unset">{t("blend.sum_unset")}</span></dd></div>
+        <div><dt data-i18n="blend.sum_pack">{t("blend.sum_pack")}</dt><dd data-sum="pack"><span data-i18n="blend.sum_unset">{t("blend.sum_unset")}</span></dd></div>
+      </dl>
+      <button type="button" class="j-btn hp-btn bl-send" data-open-enquire data-product={t("blend.brief")}><span data-i18n="blend.send">{t("blend.send")}</span></button>
+      <p class="bl-sum-note" data-i18n="blend.send_note">{t("blend.send_note")}</p>
+      <p class="bl-sum-note" data-i18n="blend.claims">{t("blend.claims")}</p>
+    </aside>
+  </div>
+</section>
+</div>
+<EnquiryDialog />
+</BaseLayout>

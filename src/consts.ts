@@ -55,9 +55,7 @@ export const SOCIAL = {
 //   UNAVAILABLE  → red "Currently Unavailable" (temporarily out of stock)
 //   COMING_SOON  → orange "Coming Soon" (not launched yet)
 // A slug should appear in at most one set.
-export const UNAVAILABLE_PRODUCTS = new Set([
-  "apple-powder",
-]);
+export const UNAVAILABLE_PRODUCTS = new Set<string>([]);
 export const COMING_SOON_PRODUCTS = new Set([
   "curry-leaf-powder",
   "tulsi-powder",

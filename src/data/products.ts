@@ -107,7 +107,7 @@ export const categories: Category[] = [
       "Tomato, carrot, jackfruit and more — dehydrated vegetable powders that concentrate natural colour, flavour and nutrition into a shelf-stable form for soups, sauces, seasonings and ready meals.",
     accentFrom: "#0d9488",
     accentTo: "#0f766e",
-    thumbSlugs: ["tomato-powder", "carrot-powder"],
+    thumbSlugs: ["carrot-powder"],
     bgImage: "/assets/img/categories/dehydrated-veg-powder-hero.webp",
   },
   {
@@ -175,17 +175,6 @@ export const products: Product[] = [
     drying: DRY.fruit,
   },
   {
-    slug: "pineapple-powder", name: "Pineapple Powder", category: "fruit-powders",
-    image: "/assets/img/products/pineapple-powder.webp", emoji: "🍍", hsn: "1106 30 10", botanical: "Ananas comosus",
-    tagline: "Sun-sweet tang and golden colour in a stable powder.",
-    description:
-      "Our pineapple powder captures the bright, tangy-sweet profile of tropical pineapple in a shelf-stable form. It is ideal wherever liquid pineapple is impractical, delivering authentic flavour and a warm golden tone to your product.",
-    features: ["True pineapple tang and aroma", "Natural golden colour", "Dissolves quickly in water", "No artificial additives", F_DRY, F_CUSTOM],
-    uses: ["Beverage and cocktail premixes", "Bakery, desserts and toppings", "Yoghurt and dairy flavouring", "Seasonings and marinades"],
-    grades: ["Food grade", "80–100 mesh (custom available)", "Moisture ≤ 5%", "Private label / bulk"],
-    drying: DRY.fruit,
-  },
-  {
     slug: "banana-powder", name: "Banana Powder", category: "fruit-powders",
     image: "/assets/img/products/banana-powder.webp", emoji: "🍌", hsn: "1106 30 10", botanical: "Musa paradisiaca",
     tagline: "Smooth, mellow sweetness with natural body.",
@@ -193,17 +182,6 @@ export const products: Product[] = [
       "Milled from ripe bananas, this powder brings mellow sweetness and a creamy mouthfeel to recipes, plus natural thickening. It is a favourite in infant nutrition and sports formulations for its gentle flavour and easy digestibility.",
     features: ["Naturally sweet, no added sugar", "Adds body and smooth texture", "Easy to reconstitute", "Versatile across sweet and savoury", F_DRY, F_CUSTOM],
     uses: ["Infant and toddler nutrition", "Smoothies and protein blends", "Bakery and pancake mixes", "Cereal and snack coatings"],
-    grades: ["Food grade", "80–100 mesh (custom available)", "Moisture ≤ 5%", "Private label / bulk"],
-    drying: DRY.fruit,
-  },
-  {
-    slug: "apple-powder", name: "Apple Powder", category: "fruit-powders",
-    image: "/assets/img/products/apple-powder.webp", emoji: "🍎", hsn: "1106 30 10", botanical: "Malus domestica",
-    tagline: "Crisp, orchard-fresh sweetness that keeps.",
-    description:
-      "Our apple powder delivers the familiar sweet-tart taste of fresh apples in a convenient dry format. It folds easily into dry blends and bakes, adding fruit content, natural flavour and a touch of pectin-rich body.",
-    features: ["Sweet-tart apple character", "Clean label, single ingredient", "Blends evenly in dry mixes", "Long shelf life", F_DRY, F_CUSTOM],
-    uses: ["Cereals, mueslis and bars", "Bakery and crumble mixes", "Teas and instant beverages", "Sauces and baby food"],
     grades: ["Food grade", "80–100 mesh (custom available)", "Moisture ≤ 5%", "Private label / bulk"],
     drying: DRY.fruit,
   },
@@ -257,7 +235,7 @@ export const products: Product[] = [
     drying: DRY.herbal,
   },
   {
-    slug: "tamarind-powder", name: "Tamarind Pulp Powder", category: "fruit-powders",
+    slug: "tamarind-powder", name: "Tamarind Pulp", category: "fruit-powders",
     image: "/assets/img/products/tamarind-powder.webp", emoji: "🟤", hsn: "0813 40 90", botanical: "Tamarindus indica",
     tagline: "Deep, sour-sweet tang for sauces and seasonings.",
     description:
@@ -414,18 +392,6 @@ export const products: Product[] = [
     drying: DRY.functional,
   },
   {
-    slug: "tomato-powder", name: "Tomato Powder", category: "dehydrated-vegetable-powders",
-    image: "/assets/img/products/tomato-powder-v2.webp", emoji: "🍅", hsn: "0712 90 90", botanical: "Solanum lycopersicum",
-    listImage: "/assets/img/products/tomato-powder-wide.webp",
-    tagline: "Concentrated tomato flavour and colour.",
-    description:
-      "Made from ripe red tomatoes, this powder concentrates their savoury-sweet flavour and rich colour into a shelf-stable form. It rehydrates into paste or sauce and is a staple for soups, seasonings and ready meals.",
-    features: ["Rich umami tomato flavour", "Deep red natural colour", "Rehydrates to paste or sauce", "Space- and cost-efficient", F_DRY, F_CUSTOM],
-    uses: ["Soups, sauces and ketchups", "Seasonings and snack dusts", "Ready meals and instant foods", "Bakery and savoury blends"],
-    grades: ["Food grade", "60–100 mesh (custom available)", "Moisture ≤ 5%", "Private label / bulk"],
-    drying: DRY.functional,
-  },
-  {
     slug: "carrot-powder", name: "Carrot Powder", category: "dehydrated-vegetable-powders",
     image: "/assets/img/products/carrot-powder-v2.webp", emoji: "🥕", hsn: "0712 90 90", botanical: "Daucus carota",
     listImage: "/assets/img/products/carrot-powder-wide.webp",
@@ -578,19 +544,6 @@ export const products: Product[] = [
     drying: DRY.herbal,
   },
   {
-    slug: "giloy-powder", name: "Giloy Powder", category: "ayurvedic-herbal-powders",
-    image: "/assets/img/products/giloy-powder-v2.webp",
-    listImage: "/assets/img/products/giloy-powder-wide.webp",
-    emoji: "🌿", hsn: "1211 90 99", botanical: "Tinospora cordifolia",
-    tagline: "The Ayurvedic immunity vine, stem-milled for potency.",
-    description:
-      "Giloy, also known as guduchi, is a widely used Ayurvedic immunity herb. The dried stem is milled into a fine, bitter powder that holds its characteristic profile for consistent formulation batch after batch.",
-    features: ["Stem-only, no leaf fillers", "Naturally bitter, potent profile", "Fine, even particle size", "Trusted immunity-support ingredient", F_DRY, F_CUSTOM],
-    uses: ["Capsules, tablets and supplements", "Immunity-support formulations", "Functional foods and beverages", "Ayurvedic and herbal blends"],
-    grades: ["Food / nutraceutical grade", "80–120 mesh (custom available)", "Moisture ≤ 7%", "Private label / bulk"],
-    drying: DRY.herbal,
-  },
-  {
     slug: "neem-powder", name: "Neem Powder", category: "ayurvedic-herbal-powders",
     image: "/assets/img/products/neem-powder-v2.webp",
     listImage: "/assets/img/products/neem-powder-wide.webp",
@@ -631,7 +584,7 @@ export const products: Product[] = [
   },
   {
     slug: "psyllium-husk-powder", name: "Psyllium Husk Powder (Isabgol)", category: "hydrocolloids-food-additives",
-    image: "/assets/img/products/psyllium-husk-powder.webp", emoji: "🌾", hsn: "1211 90 12", botanical: "Plantago ovata",
+    image: "/assets/img/products/psyllium-husk-powder.webp", emoji: "🌾", hsn: "1211 90 32", botanical: "Plantago ovata",
     tagline: "The world's go-to soluble-fibre, grown in India.",
     description:
       "India grows almost all of the world's psyllium. The husk is an exceptional source of soluble dietary fibre that forms a gel in water, making it a staple in digestive health products, fibre supplements and gluten-free baking.",

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- Four heaps of dehydrated white onion on a ruled tray, finest powder to fried rings · use: White onion detail page, particle-size ladder -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<rect x="10" y="128" width="200" height="22" rx="6" fill="#1f4693"/>
+<g stroke="#ffffff" stroke-width="1.5" opacity=".6"><path d="M20 150v-6M40 150v-4M60 150v-6M80 150v-4M100 150v-6M120 150v-4M140 150v-6M160 150v-4M180 150v-6M200 150v-4"/></g>
+<path d="M14 128c4-16 32-16 36 0z" fill="#f7f0da"/>
+<g fill="#e2d2a9"><circle cx="24" cy="124" r=".9"/><circle cx="30" cy="120" r=".9"/><circle cx="36" cy="123" r=".9"/><circle cx="42" cy="125" r=".9"/><circle cx="32" cy="126" r=".9"/></g>
+<g fill="#efe2bd" stroke="#d9c99a" stroke-width="1"><rect x="60" y="118" width="6" height="6" rx="1"/><rect x="68" y="114" width="7" height="7" rx="1"/><rect x="77" y="118" width="6" height="6" rx="1"/><rect x="64" y="122" width="7" height="6" rx="1"/><rect x="73" y="122" width="7" height="6" rx="1"/><rect x="82" y="122" width="6" height="6" rx="1"/></g>
+<g fill="#efe2bd" stroke="#d9c99a" stroke-width="1.2"><rect x="100" y="104" width="18" height="18" rx="3" transform="rotate(-8 109 113)"/><rect x="118" y="100" width="22" height="22" rx="3" transform="rotate(10 129 111)"/><rect x="108" y="112" width="20" height="16" rx="3"/></g>
+<g fill="none" stroke-width="6"><ellipse cx="166" cy="116" rx="16" ry="8" stroke="#a0612b"/><ellipse cx="186" cy="110" rx="14" ry="7" stroke="#b8753a" transform="rotate(-18 186 110)"/><ellipse cx="180" cy="122" rx="12" ry="6" stroke="#8c5222"/></g>
+<g font-family="Sora,sans-serif" font-size="8" font-weight="800" fill="#8a5a0f" text-anchor="middle"><text x="32" y="98">FINE</text><text x="188" y="86">FRIED</text></g>
+<path d="M44 80c40-30 110-36 150-14" stroke="#c7861c" stroke-width="2.5" fill="none" stroke-dasharray="2 6" stroke-linecap="round"/>
+<path d="M188 60l8 7-10 3" stroke="#c7861c" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

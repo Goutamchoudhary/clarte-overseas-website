@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- A bundle of dried ashwagandha roots tied with twine, a tan powder heap and a ROOT ONLY tag · use: Ashwagandha anchor card and detail page -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<path d="M30 60c10-4 22-2 30 6l40 66c3 6-2 12-8 10-10-4-18-12-24-22L26 74c-4-6-2-12 4-14z" fill="#c8a97e"/>
+<path d="M48 50c8-6 20-6 28 2l26 70c2 7-4 12-10 9-8-5-14-13-17-22L44 64c-2-6-1-11 4-14z" fill="#b48d5c"/>
+<path d="M64 44c9-4 19 0 24 8l14 66c1 7-6 11-11 7-7-6-11-15-12-24L60 58c-1-6 0-11 4-14z" fill="#d6bb92"/>
+<path d="M40 76c8 2 14 8 18 16M58 70c6 4 10 10 12 18M74 62c5 5 8 12 9 20" stroke="#8a6a3a" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>
+<path d="M36 64l46-20" stroke="#8a5a0f" stroke-width="4" stroke-linecap="round"/>
+<path d="M120 136h88c0 14-20 22-44 22s-44-8-44-22z" fill="#1f4693"/>
+<path d="M126 136c8-24 22-36 38-36s30 12 38 36z" fill="#c8a97e"/>
+<path d="M140 120c10-7 20-8 30-4" stroke="#e2cba6" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="138" y="30" width="64" height="28" rx="6" fill="#ffffff" stroke="#1f4693" stroke-width="2"/>
+<circle cx="148" cy="44" r="3" fill="#c7861c"/>
+<text x="176" y="48" text-anchor="middle" font-family="Sora,sans-serif" font-size="10" font-weight="800" fill="#14213d">ROOT ONLY</text>
+<path d="M138 44h-14l-14 12" stroke="#8a5a0f" stroke-width="1.5" fill="none"/>
+</svg>

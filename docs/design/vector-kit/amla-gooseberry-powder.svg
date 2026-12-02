@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- Three Indian gooseberries (amla) with segment lines, dried slices and a light brown powder heap · use: Amla anchor card and detail page -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<circle cx="52" cy="112" r="30" fill="#b7c96a"/>
+<circle cx="88" cy="128" r="24" fill="#c9d77f"/>
+<circle cx="40" cy="70" r="20" fill="#a9bd5b"/>
+<path d="M52 82c-8 10-8 50 0 60M52 82c8 10 8 50 0 60M88 104c-6 8-6 40 0 48M88 104c6 8 6 40 0 48M40 50c-5 7-5 33 0 40M40 50c5 7 5 33 0 40" stroke="#8fa24a" stroke-width="1.6" fill="none"/>
+<circle cx="44" cy="102" r="5" fill="#e3ebb2" opacity=".8"/>
+<path d="M120 136h88c0 14-20 22-44 22s-44-8-44-22z" fill="#1f4693"/>
+<path d="M126 136c8-24 22-36 38-36s30 12 38 36z" fill="#b89a6a"/>
+<path d="M140 120c10-7 20-8 30-4" stroke="#d6bf94" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g fill="#d8c08a" stroke="#a6844c" stroke-width="1.5"><path d="M130 52c6-12 20-14 28-6-6 10-20 14-28 6z"/><path d="M162 40c8-10 22-8 28 2-8 8-22 8-28-2z"/><path d="M168 76c6-12 20-12 26-2-6 10-20 12-26 2z"/></g>
+</svg>

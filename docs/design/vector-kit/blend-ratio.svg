@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- Beetroot and amla powders pouring from two scoops into one blending bowl, ratio tag 70/30 · use: Custom Blends category hero, Amla + Beetroot blend page -->
+<ellipse cx="110" cy="163" rx="100" ry="5" fill="#14213d" opacity=".1"/>
+<path d="M14 40L58 26L66 46L24 62Z" fill="#8a95a8"/>
+<path d="M58 26L82 18" stroke="#8a95a8" stroke-width="7" stroke-linecap="round"/>
+<path d="M24 52C20 46 30 38 46 34C56 32 62 36 60 42C58 48 40 56 24 52Z" fill="#a8466a"/>
+<path d="M56 54C66 70 78 82 92 96" fill="none" stroke="#a8466a" stroke-width="9" stroke-linecap="round" opacity=".85"/>
+<path d="M206 40L162 26L154 46L196 62Z" fill="#8a95a8"/>
+<path d="M162 26L138 18" stroke="#8a95a8" stroke-width="7" stroke-linecap="round"/>
+<path d="M196 52C200 46 190 38 174 34C164 32 158 36 160 42C162 48 180 56 196 52Z" fill="#a9c27a"/>
+<path d="M164 54C154 70 142 82 128 96" fill="none" stroke="#a9c27a" stroke-width="7" stroke-linecap="round" opacity=".9"/>
+<path d="M46 104H174C174 136 146 156 110 156C74 156 46 136 46 104Z" fill="#1f4693"/>
+<path d="M46 104H174" stroke="#16346f" stroke-width="6" stroke-linecap="round"/>
+<path d="M56 104C70 90 92 86 110 92C128 86 150 90 164 104Z" fill="#c46a8a"/>
+<path d="M104 94C114 90 126 92 138 100" fill="none" stroke="#b9cf8e" stroke-width="5" stroke-linecap="round"/>
+<rect x="84" y="118" width="52" height="22" rx="11" fill="#e0a526"/>
+<text x="110" y="133.5" text-anchor="middle" font-family="Sora,sans-serif" font-size="11" font-weight="800" fill="#ffffff">70 / 30</text>
+</svg>

@@ -1,0 +1,165 @@
+---
+// /products body (v3, Dec 2026): the eight anchors in three groups (psyllium
+// first and two columns wide), the custom-blends card, the why-buy strip, the
+// on-request pantry (no pages behind it). No closing CTA: the footer's
+// "Get a Quote" column follows straight after. Copy
+// comes from en.json so the markup and the translations share one source.
+import Vector from "./Vector.astro";
+import { anchors, GROUPS, ordinal, onRequest } from "../data/heroes";
+import { getProduct } from "../data/products";
+import en from "../../public/i18n/en.json";
+import { srcsetFor, SIZES } from "../lib/responsive-img";
+import type { Anchor } from "../data/heroes";
+import type { Product } from "../data/products";
+
+const E = en as Record<string, string>;
+const t = (k: string) => { if (!(k in E)) throw new Error(`Missing i18n key ${k}`); return E[k]; };
+const pk = (slug: string) => slug.replace(/-/g, "_");
+const cards = anchors.map((h) => ({ h, p: getProduct(h.slug)!, href: `/products/${getProduct(h.slug)!.category}/${h.slug}` }));
+const lead = cards[0].h;
+// Photos from the live site where one matches the anchor; tamarind (powder
+// photo, pulp product) and kasuri methi (none) keep their drawings.
+const pic = (h: Anchor, p: Product) => (h.slug === "tamarind-powder" ? undefined : p.listImage || p.image);
+---
+<section class="hp-hero">
+  <div class="j-wrap">
+    <span class="eyebrow light"><span data-i18n="hero.p_eyebrow">{t("hero.p_eyebrow")}</span></span>
+    <h1 class="hp-h1"><span data-i18n="hero.p_h1a">{t("hero.p_h1a")}</span> <em data-i18n="hero.p_h1b">{t("hero.p_h1b")}</em></h1>
+    <p class="hp-lede" data-i18n="hero.p_sub">{t("hero.p_sub")}</p>
+    <nav class="hp-jump" aria-label="Anchor products">
+      {GROUPS.map((g) => (
+        <div class="hp-jump-grp">
+          <p data-i18n={`hero.grp_${g}`}>{t(`hero.grp_${g}`)}</p>
+          <div>{cards.filter((c) => c.h.group === g).map(({ h, p, href }) => <a href={href}><b>{ordinal(h)}</b> <span data-i18n={`hero.${pk(p.slug)}_short`}>{t(`hero.${pk(p.slug)}_short`)}</span></a>)}</div>
+        </div>
+      ))}
+    </nav>
+  </div>
+</section>
+
+<div class="hp-mesh">
+<div class="hp-dawn" aria-hidden="true"></div>
+
+{GROUPS.map((g, gi) => (
+  <section class="hp-grid-sec" id={`grp-${g}`}>
+    <div class="j-wrap">
+      <div class="hp-grp-head">
+        <h2><span class="hp-grp-n">{`0${gi + 1}`}</span> <span data-i18n={`hero.grp_${g}`}>{t(`hero.grp_${g}`)}</span></h2>
+        <p data-i18n={`hero.grp_${g}_d`}>{t(`hero.grp_${g}_d`)}</p>
+      </div>
+      <div class="hp-grid">
+        {cards.filter((c) => c.h.group === g).map(({ h, p, href }) => {
+          const big = h === lead;
+          const ships = h.ships.map(([c]) => c);
+          const shown = big ? ships : ships.slice(0, 4);
+          return (
+            <article class={`hp-card${big ? " hp-card-lead" : ""}`}>
+              <a href={href} class={`hp-card-art${pic(h, p) ? " hp-card-photo" : ""}`} style={`background:${h.tint}`} tabindex="-1" aria-hidden="true">
+                <span class="hp-rank">{ordinal(h)}</span>
+                {pic(h, p) ? <img src={pic(h, p)} srcset={srcsetFor(pic(h, p)!)} sizes={big ? "(max-width: 760px) 92vw, 560px" : SIZES.card} alt="" width="1200" height={p.listImage ? 675 : 1200} loading="lazy" decoding="async" /> : <Vector name={h.img} />}
+              </a>
+              <div class="hp-card-body">
+                {big && <span class="eyebrow"><span data-i18n="hero.lead_badge">{t("hero.lead_badge")}</span></span>}
+                <h3 class="hp-card-name"><a href={href} data-i18n={`hero.${pk(p.slug)}_name`}>{t(`hero.${pk(p.slug)}_name`)}</a></h3>
+                {big && <p class="hp-card-lead-text" data-i18n={`hero.${pk(p.slug)}_lead`}>{t(`hero.${pk(p.slug)}_lead`)}</p>}
+                <ul class="hp-chips" aria-label="Grades">
+                  {h.grades.map((gr) => <li><span data-i18n={`hero.${gr.lk}`}>{t(`hero.${gr.lk}`)}</span>{gr.suffix ? ` ${gr.suffix}` : ""}</li>)}
+                </ul>
+                <p class="hp-ships"><span data-i18n="hero.ships">{t("hero.ships")}</span> {shown.map((c) => <b data-i18n={`hero.c_${c}`}>{t(`hero.c_${c}`)}</b>)}{ships.length > shown.length && <span>+{ships.length - shown.length}</span>}</p>
+                {h.notEu && <p><span class="hp-noeu" data-i18n="hero.not_eu">{t("hero.not_eu")}</span></p>}
+                <p class="hp-card-tag">{Array.from({ length: Math.min(h.apps, 3) }, (_, i) => <Fragment>{i > 0 && " · "}<span data-i18n={`hero.${pk(p.slug)}_a${i + 1}`}>{t(`hero.${pk(p.slug)}_a${i + 1}`)}</span></Fragment>)}</p>
+                <div class="hp-card-btns">
+                  <a href={href} class="j-btn hp-btn"><span data-i18n="hero.view_specs">{t("hero.view_specs")}</span></a>
+                  <button type="button" class="hp-btn-ghost" data-open-enquire data-is-sample="true" data-product={t(`hero.${pk(p.slug)}_name`)}><span data-i18n="hero.req_sample">{t("hero.req_sample")}</span></button>
+                </div>
+              </div>
+            </article>
+          );
+        })}
+        {g === "kitchen" && (
+          <article class="hp-card hp-card-svc">
+            <div class="hp-card-body">
+              <span class="eyebrow light"><span data-i18n="hero.svc">{t("hero.svc")}</span></span>
+              <h3 class="hp-card-name"><span data-i18n="hero.svc_ha">{t("hero.svc_ha")}</span> <em data-i18n="hero.svc_hb">{t("hero.svc_hb")}</em></h3>
+              <p class="hp-card-lead-text" data-i18n="hero.svc_sub">{t("hero.svc_sub")}</p>
+              <ul class="hp-chips hp-chips-dark">{["svc_c1", "svc_c2", "svc_c3"].map((k) => <li data-i18n={`hero.${k}`}>{t(`hero.${k}`)}</li>)}</ul>
+              <div class="hp-card-btns">
+                <a href="/products/custom-blends/build-your-blend" class="j-btn hp-btn"><span data-i18n="hero.svc_build">{t("hero.svc_build")}</span></a>
+                <a href="/products/custom-blends" class="hp-btn-ghost hp-btn-ghost-light"><span data-i18n="hero.svc_how">{t("hero.svc_how")}</span></a>
+              </div>
+            </div>
+            <div class="hp-svc-art" aria-hidden="true"><Vector name="blend-ratio" /></div>
+          </article>
+        )}
+      </div>
+    </div>
+  </section>
+))}
+
+<section class="hp-sec">
+  <div class="j-wrap">
+    <ul class="hp-why">
+      {[1, 2, 3].map((n) => (
+        <li><span class={`hp-why-ico${n === 1 ? " on" : ""}`} aria-hidden="true">{n === 1 ? <svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg> : n === 2 ? <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> : <svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7"/></svg>}</span><div><b data-i18n={`hero.why${n}_t`}>{t(`hero.why${n}_t`)}</b><span data-i18n={`hero.why${n}_d`}>{t(`hero.why${n}_d`)}</span></div></li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<section class="hp-sec" id="on-request">
+  <div class="j-wrap">
+    <div class="hp-pantry">
+      <div class="hp-pantry-head">
+        <div>
+          <span class="eyebrow"><span data-i18n="hero.or_eyebrow">{t("hero.or_eyebrow")}</span></span>
+          <h2 class="j-h2"><span data-i18n="hero.or_ha">{t("hero.or_ha")}</span> <em class="hp-em" data-i18n="hero.or_hb">{t("hero.or_hb")}</em></h2>
+          <p class="hp-note" data-i18n="hero.or_sub">{t("hero.or_sub")}</p>
+        </div>
+        <p class="hp-pantry-count"><b>12+</b><span data-i18n="hero.or_count">{t("hero.or_count")}</span></p>
+      </div>
+      <div class="hp-shelves">
+        {onRequest.map((b) => (
+          <div class="hp-shelf-row">
+            <h3 data-i18n={`hero.${b.k}`}>{t(`hero.${b.k}`)}</h3>
+            <p data-i18n={`hero.${b.k}_d`}>{t(`hero.${b.k}_d`)}</p>
+            <ul>
+              {b.items.map(([id, c]) => <li><span class="hp-lid" style={`background:${c}`} aria-hidden="true"></span><span data-i18n={`hero.oi_${id}`}>{t(`hero.oi_${id}`)}</span></li>)}
+              <li><span class="hp-lid hp-lid-more" aria-hidden="true">+</span><span data-i18n="hero.or_more">{t("hero.or_more")}</span></li>
+            </ul>
+          </div>
+        ))}
+      </div>
+      <div class="hp-pantry-foot">
+        <p data-i18n="hero.or_foot">{t("hero.or_foot")}</p>
+        <button type="button" class="hp-btn-ghost" data-open-enquire data-product="On-request ingredient"><span data-i18n="hero.or_cta">{t("hero.or_cta")}</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Paperwork that ships with every order: the live site's document set,
+     drawn as a fanned stack of sheets. -->
+<section class="hp-sec hp-sec-last" id="documents">
+  <div class="j-wrap">
+    <div class="hp-docs-sec">
+      <div class="hp-docs-head">
+        <span class="eyebrow"><span data-i18n="products.docs_eyebrow">{t("products.docs_eyebrow")}</span></span>
+        <h2 class="j-h2" data-i18n="products.docs_heading">{t("products.docs_heading")}</h2>
+        <p class="hp-note" data-i18n="products.docs_sub">{t("products.docs_sub")}</p>
+      </div>
+      <ol class="hp-sheets">
+        {["doc-invoice", "doc-packing-list", "doc-origin", "doc-analysis", "doc-spec"].map((v, i) => (
+          <li style={`--i:${i}`}>
+            <span class="hp-sheet-n" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+            <span class="hp-sheet-art" aria-hidden="true"><Vector name={v} /></span>
+            <b data-i18n={`products.doc${i + 1}_title`}>{t(`products.doc${i + 1}_title`)}</b>
+            <span data-i18n={`products.doc${i + 1}_desc`}>{t(`products.doc${i + 1}_desc`)}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="hp-docs-note" data-i18n="products.docs_note">{t("products.docs_note")}</p>
+    </div>
+  </div>
+</section>
+
+</div>

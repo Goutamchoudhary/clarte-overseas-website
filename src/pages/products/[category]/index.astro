@@ -12,8 +12,9 @@ import { artFor } from "../../../lib/product-art";
 
 const v3 = isVersion("v3");
 
+// v3 has no category pages: they 301 to /products (vercel.json).
 export function getStaticPaths() {
-  return categories.map((c) => ({ params: { category: c.slug } }));
+  return isVersion("v3") ? [] : categories.map((c) => ({ params: { category: c.slug } }));
 }
 
 const { category } = Astro.params;

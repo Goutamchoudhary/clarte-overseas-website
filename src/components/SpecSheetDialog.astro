@@ -7,6 +7,7 @@
 //      there is no public URL for the file.
 // Once a visitor has unlocked once, their details are remembered
 // (localStorage) and further downloads skip the form. Reuses .enq-* styles.
+// A successful download fires `co:spec-unlocked` on document.
 import { CONTACT } from "../consts";
 ---
 <div class="enq-modal" id="ssModal" hidden>
@@ -189,7 +190,8 @@ import { CONTACT } from "../consts";
           const r = await download({ ...lead, slug: ctx.slug });
           if (span) span.textContent = orig || strDownloadBtn();
           trigger.removeAttribute("aria-busy");
-          if (!r.ok) openModal(true); // fall back to the form on any issue
+          if (r.ok) document.dispatchEvent(new CustomEvent("co:spec-unlocked"));
+          else openModal(true); // fall back to the form on any issue
           return;
         }
         openModal(true);
@@ -223,6 +225,8 @@ import { CONTACT } from "../consts";
         const { slug, ...lead } = payload;
         try { localStorage.setItem(LS_KEY, JSON.stringify(lead)); } catch {}
         main.hidden = true; done.hidden = false;
+        // Anchor pages show their full spec once the form has gone through.
+        document.dispatchEvent(new CustomEvent("co:spec-unlocked"));
       } else {
         errEl.textContent = r.error || strError();
         errEl.hidden = false;

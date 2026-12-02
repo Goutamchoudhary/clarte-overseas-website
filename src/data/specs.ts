@@ -143,27 +143,12 @@ export const productSpecs: Record<string, ProductSpec> = {
     nutrition: { energy: 340, protein: 4.5, fat: 1.5, carb: 78, sugars: 55, fibre: 10, sodium: 15 },
     nutritionNote: "Natural source of vitamin C and dietary fibre.",
   },
-  "pineapple-powder": {
-    appearance: "Free-flowing powder", colour: "Pale golden-yellow",
-    odour: "Fresh, tangy-sweet pineapple", taste: "Bright tangy-sweet tropical",
-    mesh: "80–100 mesh (custom available)",
-    nutrition: { energy: 350, protein: 3.0, fat: 0.8, carb: 85, sugars: 68, fibre: 4, sodium: 10 },
-    nutritionNote: "Contributes natural vitamin C and manganese.",
-  },
   "banana-powder": {
     appearance: "Fine powder", colour: "Creamy off-white to pale beige",
     odour: "Sweet, ripe banana", taste: "Mellow, naturally sweet",
     mesh: "80–100 mesh (custom available)",
     nutrition: { energy: 350, protein: 4.0, fat: 1.2, carb: 83, sugars: 45, fibre: 8, sodium: 3 },
     nutritionNote: "Naturally rich in potassium; adds body and smooth mouthfeel.",
-  },
-  "apple-powder": {
-    appearance: "Free-flowing powder", colour: "Cream to pale tan",
-    odour: "Sweet, orchard-fresh apple", taste: "Sweet-tart apple",
-    mesh: "80–100 mesh (custom available)",
-    params: [{ k: "Naturally occurring pectin", v: "Present" }],
-    nutrition: { energy: 340, protein: 1.5, fat: 1.0, carb: 86, sugars: 60, fibre: 10, sodium: 20 },
-    nutritionNote: "Pectin-rich fruit fibre.",
   },
   "mango-powder": {
     appearance: "Free-flowing powder", colour: "Golden-yellow to amber",
@@ -173,9 +158,9 @@ export const productSpecs: Record<string, ProductSpec> = {
     nutritionNote: "Natural source of vitamin A (beta-carotene) and vitamin C.",
   },
   "tamarind-powder": {
-    appearance: "Free-flowing powder (de-seeded pulp)", colour: "Reddish-brown",
+    appearance: "Seedless pulp: pressed blocks, paste or concentrate", colour: "Dark brown",
     odour: "Characteristic sour-sweet tamarind", taste: "Bold sour-sweet, tangy",
-    mesh: "60–80 mesh (custom available)",
+    mesh: "Not applicable (blocks and paste); powder on request",
     params: [{ k: "Acidity (as tartaric acid)", v: "8–12%" }, { k: "pH (10% solution)", v: "2.5–3.5" }],
     nutrition: { energy: 300, protein: 3.5, fat: 0.6, carb: 75, sugars: 40, fibre: 6, sodium: 30 },
     nutritionNote: "Natural plant acids (tartaric acid).",
@@ -200,7 +185,7 @@ export const productSpecs: Record<string, ProductSpec> = {
   "amla-powder": {
     appearance: "Fine powder", colour: "Light brown to beige",
     odour: "Characteristic, mildly sour", taste: "Sharply sour and astringent",
-    mesh: "80–100 mesh (custom available)",
+    mesh: "60–80 mesh (custom available)",
     params: [{ k: "Vitamin C (typical)", v: "≥ 1.5%" }, { k: "Tannins", v: "Present (native)" }],
     nutrition: { energy: 315, protein: 5.0, fat: 1.5, carb: 70, sugars: 20, fibre: 30, sodium: 20 },
     nutritionNote: "One of nature's richest plant sources of vitamin C.",
@@ -240,7 +225,7 @@ export const productSpecs: Record<string, ProductSpec> = {
   "ashwagandha-powder": {
     appearance: "Fine root powder", colour: "Light tan to greyish-brown",
     odour: "Characteristic earthy, slightly musty", taste: "Bitter, astringent",
-    mesh: "80–120 mesh (custom available)",
+    mesh: "80 mesh (finer on request)",
     params: [{ k: "Withanolides (typical)", v: "≥ 1.5%" }, { k: "Alkaloids", v: "Native" }],
     nutrition: { energy: 245, protein: 4.0, fat: 0.5, carb: 50, sugars: 3, fibre: 32, sodium: 15 },
     nutritionNote: "Classic Ayurvedic adaptogen root, valued for its withanolide content.",
@@ -268,14 +253,6 @@ export const productSpecs: Record<string, ProductSpec> = {
     params: [{ k: "Tannins", v: "Present (native)" }, { k: "Vitamin C (from amalaki)", v: "Naturally present" }],
     nutrition: { energy: 300, protein: 4.0, fat: 1.0, carb: 65, sugars: 15, fibre: 28, sodium: 20 },
     nutritionNote: "Classic three-fruit Ayurvedic digestive formula.",
-  },
-  "giloy-powder": {
-    appearance: "Fine stem powder", colour: "Tan to light brown",
-    odour: "Bitter, earthy", taste: "Strongly bitter",
-    mesh: "80–120 mesh (custom available)",
-    params: [{ k: "Bitter principles (tinosporosides)", v: "Native" }],
-    nutrition: { energy: 310, protein: 5.0, fat: 1.0, carb: 62, sugars: 4, fibre: 26, sodium: 20 },
-    nutritionNote: "Widely used Ayurvedic immunity herb, also known as guduchi.",
   },
   "neem-powder": {
     appearance: "Fine leaf powder", colour: "Green",
@@ -364,18 +341,10 @@ export const productSpecs: Record<string, ProductSpec> = {
   "beetroot-powder": {
     appearance: "Fine powder", colour: "Deep red-purple (magenta)",
     odour: "Earthy-sweet beet", taste: "Sweet and earthy",
-    mesh: "80–100 mesh (custom available)",
+    mesh: "60–80 mesh (custom available)",
     params: [{ k: "Natural colour (betalains)", v: "High tinctorial strength" }, { k: "Naturally occurring nitrates", v: "Present" }],
     nutrition: { energy: 330, protein: 9, fat: 1, carb: 75, sugars: 55, fibre: 10, sodium: 250 },
     nutritionNote: "Natural red-purple colourant (betalains) and dietary nitrates.",
-  },
-  "tomato-powder": {
-    appearance: "Free-flowing powder (spray/drum-dried)", colour: "Red to brick-red",
-    odour: "Concentrated ripe tomato", taste: "Tangy-sweet, umami tomato",
-    mesh: "80–100 mesh (custom available)",
-    params: [{ k: "Lycopene", v: "Naturally present" }, { k: "Carrier (if spray-dried)", v: "With / without maltodextrin (specify)" }],
-    nutrition: { energy: 300, protein: 12, fat: 2, carb: 62, sugars: 40, fibre: 12, sodium: 150 },
-    nutritionNote: "Rich in lycopene; delivers natural tomato colour and umami.",
   },
   "carrot-powder": {
     appearance: "Fine powder", colour: "Orange",
@@ -415,7 +384,7 @@ export const productSpecs: Record<string, ProductSpec> = {
     odour: "Odourless to near-neutral", taste: "Bland, neutral",
     mesh: "200 mesh (100 mesh available)",
     params: [
-      { k: "Viscosity (1% soln, 25 °C)", v: "3,500–8,000 cps (grade-dependent)" },
+      { k: "Viscosity (1% soln, 2 h)", v: "3,500–5,500 cps" },
       { k: "Galactomannan (gum) content", v: "≥ 80%" },
       { k: "pH (1% solution)", v: "5.5–7.0" },
       { k: "Protein", v: "≤ 5.0%" },
@@ -524,7 +493,7 @@ export const productSpecs: Record<string, ProductSpec> = {
     odour: "Warm, earthy turmeric", taste: "Earthy, slightly bitter and warm",
     mesh: "60–80 mesh (custom available)",
     params: [
-      { k: "Curcumin", v: "2–5% (by grade)" },
+      { k: "Curcumin", v: "3–5%" },
       { k: "Total ash", v: "≤ 7.0%" },
       { k: "Acid-insoluble ash", v: "≤ 1.5%" },
       { k: "Added colour / lead chromate", v: "Absent" },

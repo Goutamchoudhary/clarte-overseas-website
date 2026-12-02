@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- Raw mango slices drying on a mesh rack under the sun, next to a bowl of pale amchur powder · use: Amchur detail page, tang guide -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<circle cx="40" cy="36" r="18" fill="#e0a526"/>
+<g stroke="#e0a526" stroke-width="3" stroke-linecap="round"><path d="M40 6v6M40 60v6M10 36h6M64 36h6M19 15l4 4M57 53l4 4M61 15l-4 4M23 53l-4 4"/></g>
+<rect x="10" y="100" width="130" height="8" rx="3" fill="#a86b32"/>
+<path d="M18 108l-6 42M132 108l6 42" stroke="#14213d" stroke-width="3" stroke-linecap="round"/>
+<g stroke="#a86b32" stroke-width="1" opacity=".5"><path d="M26 100v8M42 100v8M58 100v8M74 100v8M90 100v8M106 100v8M122 100v8"/></g>
+<g fill="#f2e3a8" stroke="#c9b26a" stroke-width="1.2"><path d="M24 98c4-12 18-12 22 0z"/><path d="M52 98c4-12 18-12 22 0z"/><path d="M80 98c4-12 18-12 22 0z"/><path d="M108 98c4-12 18-12 22 0z"/></g>
+<g fill="#7fa04a"><path d="M30 97c2-4 6-5 10-4"/></g>
+<path d="M150 124c0 18 14 28 30 28s30-10 30-28z" fill="#1f4693"/>
+<path d="M154 124c4-16 48-16 52 0z" fill="#e8d7a8"/>
+<g fill="#d9b26a"><circle cx="168" cy="118" r="1.2"/><circle cx="178" cy="114" r="1.2"/><circle cx="190" cy="118" r="1.2"/><circle cx="184" cy="121" r="1.2"/></g>
+<path d="M160 70c10-12 30-12 40 0-6 16-34 16-40 0z" fill="#7fa04a"/>
+<path d="M180 58v8" stroke="#6e4a22" stroke-width="3" stroke-linecap="round"/>
+</svg>
