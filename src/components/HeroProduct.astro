@@ -47,7 +47,7 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
     <div class="hp-dhead">
       <div class="hp-dhead-text">
         <div class="hp-badges">
-          <span class="eyebrow light"><span data-i18n="hero.d_eyebrow">{t("hero.d_eyebrow")}</span> {ordinal(h)} / 08 · <span data-i18n={`hero.grp_${h.group}`}>{t(`hero.grp_${h.group}`)}</span></span>
+          <span class="eyebrow light"><span data-i18n="hero.d_eyebrow">{t("hero.d_eyebrow")}</span> <span class="hp-nowrap">{ordinal(h)} / 08 ·</span> <span data-i18n={`hero.grp_${h.group}`}>{t(`hero.grp_${h.group}`)}</span></span>
           {h.notEu && <span class="hp-noeu hp-noeu-dark" data-i18n="hero.not_eu">{t("hero.not_eu")}</span>}
         </div>
         <h1 class="hp-h1" data-i18n={`hero.${pk}_name`}>{name}</h1>

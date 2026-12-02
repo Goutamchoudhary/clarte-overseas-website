@@ -1113,7 +1113,7 @@ html.j-route-on .j-stop:nth-of-type(even):not(.on) { transform: translateX(34px)
 @media (prefers-reduced-motion: reduce) { [data-version="v3"] .j-cat-list .prod-card::before { display: none; } }
 
 /* ---- Mobile menu (The Journey) ---- */
-[data-version="v3"] #mobileMenu { background: #f9fbff; backdrop-filter: none; -webkit-backdrop-filter: none; overflow: hidden; display: flex; flex-direction: column; }
+[data-version="v3"] #mobileMenu { background: #f9fbff; backdrop-filter: none; -webkit-backdrop-filter: none; overflow: hidden; overflow: clip; display: flex; flex-direction: column; }
 [data-version="v3"] #mobileMenu::before, [data-version="v3"] #mobileMenu::after { content: ""; position: absolute; border-radius: 50%; filter: blur(60px); pointer-events: none; }
 [data-version="v3"] #mobileMenu::before { width: 300px; height: 300px; top: -90px; right: -110px; background: #d3e0fe; }
 [data-version="v3"] #mobileMenu::after { width: 260px; height: 260px; bottom: -80px; left: -100px; background: #fcf2e3; }
@@ -1565,6 +1565,7 @@ html.j-route-on .j-stop:nth-of-type(even):not(.on) { transform: translateX(34px)
 [data-version="v3"] .hp-photo-badge { position: absolute; inset-inline-end: -4%; top: -5%; width: 92px; height: 92px; padding: 12px; border-radius: 50%; background: #fff; box-shadow: 0 16px 32px -16px rgba(0,0,0,.6); animation: hp-bob 5s ease-in-out infinite; }
 [data-version="v3"] .hp-photo-badge img { width: 100%; height: 100%; object-fit: contain; }
 [data-version="v3"] .hp-dhead-art { position: relative; }
+[data-version="v3"] .hp-dhead-art .hp-photo-badge { inset-inline-end: 12px; top: 12px; }
 @keyframes hp-bob { 50% { transform: translateY(-6px) rotate(-4deg); } }
 
 /* Lists: tinted tick badges, hairline rows. */
@@ -1702,3 +1703,26 @@ html.j-route-on .j-stop:nth-of-type(even):not(.on) { transform: translateX(34px)
   [data-version="v3"] .hp-dock-art { display: none; }
   [data-version="v3"] .hp-dock-card { padding-inline: max(1.1rem, calc(var(--gut) * (1 - var(--p)) + 1.4rem * var(--p))); }
 }
+/* Phone: the two pile pills sit side by side inside the pile instead of overlapping past its edge. */
+@media (max-width: 600px) {
+  [data-version="v3"] .j-pill { font-size: .78rem; padding: .45rem .75rem; white-space: normal; max-width: 47%; text-align: center; line-height: 1.25; }
+  [data-version="v3"] .j-pill:not(.j-pill-gold) { left: 0; }
+  [data-version="v3"] .j-pill-gold { left: auto; right: 0; }
+}
+/* Long compound words (German, Dutch, Swedish…) must not push headings past a phone screen. */
+[data-version="v3"] :is(h1, h2, h3, h4) { overflow-wrap: anywhere; }
+[data-version="v3"] .hp-nowrap { white-space: nowrap; }
+[data-version="v3"] :is(.j-faq-grid, .j-about-story, .j-stats) > * { min-width: 0; }
+[data-version="v3"] :is(p, small, li, dd, dt, summary, label) { overflow-wrap: break-word; }
+/* 1024–1279px: the full nav plus its right-hand controls is too wide (Russian worst); the floating WhatsApp button covers the chip. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  [data-version="v3"] .nav-links { gap: .6rem; }
+  [data-version="v3"] .nav-links :is(a, button) { font-size: .84rem; white-space: nowrap; }
+  [data-version="v3"] .nav-links > a[href="/"] { display: none; } /* the logo already links home */
+  [data-version="v3"] :is(.wa-chip, .nav-sep) { display: none; }
+}
+/* Long localized labels in the anchor eyebrow wrap instead of widening the hero. */
+[data-version="v3"] .hp-badges { flex-wrap: wrap; min-width: 0; }
+[data-version="v3"] .hp-badges .eyebrow { white-space: normal; max-width: 100%; flex-wrap: wrap; row-gap: .15rem; }
+[data-version="v3"] summary { overflow-wrap: anywhere; }
+[data-version="v3"] summary > * { min-width: 0; }

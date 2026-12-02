@@ -23,7 +23,7 @@ URLs are unchanged. `[product].astro` uses `HeroProduct.astro` when the slug is 
 - **v3 builds only the eight anchor pages.** `[product].astro`'s `getStaticPaths` filters to `HERO_SLUGS`, and `[category]/index.astro` builds no category pages. The v1 fallback still builds everything.
 - **`vercel.json`** sends the 7 category URLs and the 33 non-anchor product URLs to `/products` with a 301. Older chains now jump straight there; the old onion-flakes URL goes to white onion.
 - **The sitemap follows the build**, so it lists only what exists.
-- **Blog posts:** in-body links to non-anchor products now point to `/products#on-request`. The link text is unchanged; some still say "product page".
+- **Blog posts:** in-body links to non-anchor products now point to `/products#on-request` and read "browse our product range". Links to anchors still say "product page".
 
 ### Navigation and footer
 
@@ -109,6 +109,15 @@ Giloy, tomato, apple and pineapple redirect (301) to `/products` in `vercel.json
 
 The live site before this work is on branch `backup/live-site-2026-12-02` and tag `live-site-2026-12-02` (both pushed). Restore any file with `git checkout live-site-2026-12-02 -- <path>`.
 
+### Layout checks (2 Dec 2026)
+
+All 17 pages that matter were swept in all 17 languages at 375px, and in English and Arabic at 768, 1024, 1280 and 1440px, checking for sideways scroll, raw i18n keys and script errors. Fixes from that sweep:
+
+- 1024–1279px: the nav was too wide (Russian worst). Links are tighter and smaller there, the Home link hides (the logo links home), and the WhatsApp chip hides (the floating button stays).
+- Long German, Dutch and Swedish words: headings use `overflow-wrap: anywhere` (words break only when they cannot fit), and grid items that held them got `min-width: 0`.
+- The phone menu could slide sideways (its glow blob); it is `overflow: clip` now.
+- Home pile pills sit side by side on phones.
+
 ## Rules kept
 
 - **No prices.** Buttons say "Request today's FOB price".
@@ -120,7 +129,7 @@ The live site before this work is on branch `backup/live-site-2026-12-02` and ta
 
 - **Category pages** are no longer built in v3 (they redirect to `/products`). Watch Search Console for lost category traffic after launch.
 - **Photos missing:** tamarind (vector used instead) and kasuri methi.
-- **`cert.cred7_authority` / `cert.cred7_desc`** are used on the certifications page but missing from the locale files (older than this branch).
+- **Certifications translations** were matched to cards by position, so in other languages the APEDA card showed FSSAI's text. Each card now has an explicit `key` (`cert.cred<key>_*`), and Spices Board is `cred7` in all 17 locales.
 - **v1 home page** (`src/pages/index.astro`, `home.card1_desc`) still names giloy and says the herbs are "dried gently and milled". It isn't live, but fix it before v1 is ever used again.
 - **"Superfood"** in the name of blend 1 is the owner's wording. EU claims rules restrict "superfood" on retail packs, so the buyer's label may need a different name.
 
