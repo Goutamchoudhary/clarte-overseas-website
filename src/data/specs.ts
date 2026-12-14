@@ -16,7 +16,7 @@ export interface Nutrition {
   protein: number;  // g
   fat: number;      // g
   carb: number;     // g
-  sugars: number;   // g
+  sugars?: number;  // g; left out where the reference data has no figure
   fibre: number;    // g
   sodium: number;   // mg
 }
@@ -32,6 +32,7 @@ export interface ProductSpec {
   params?: KV[];               // product-specific physico-chemical rows
   nutrition: Nutrition;
   nutritionNote?: string;      // key nutrients worth highlighting
+  packaging?: string;          // overrides the category's packaging (e.g. saffron, sold by the gram)
 }
 
 export interface CategoryDefaults {
@@ -158,10 +159,10 @@ export const productSpecs: Record<string, ProductSpec> = {
     nutritionNote: "Natural source of vitamin A (beta-carotene) and vitamin C.",
   },
   "tamarind-powder": {
-    appearance: "Seedless pulp: pressed blocks, paste or concentrate", colour: "Dark brown",
+    appearance: "Seedless pulp: pressed blocks, paste or concentrate; or a free-flowing powder", colour: "Dark brown (pulp); light to medium brown (powder)",
     odour: "Characteristic sour-sweet tamarind", taste: "Bold sour-sweet, tangy",
-    mesh: "Not applicable (blocks and paste); powder on request",
-    params: [{ k: "Acidity (as tartaric acid)", v: "8–12%" }, { k: "pH (10% solution)", v: "2.5–3.5" }],
+    mesh: "Powder 60–80 mesh (custom available); not applicable to blocks and paste",
+    params: [{ k: "Acidity (as tartaric acid)", v: "8–12%" }, { k: "pH (10% solution)", v: "2.5–3.5" }, { k: "Moisture (powder)", v: "≤ 7%" }, { k: "Carrier (powder)", v: "Declared on the spec; none unless agreed" }],
     nutrition: { energy: 300, protein: 3.5, fat: 0.6, carb: 75, sugars: 40, fibre: 6, sodium: 30 },
     nutritionNote: "Natural plant acids (tartaric acid).",
   },
@@ -202,9 +203,9 @@ export const productSpecs: Record<string, ProductSpec> = {
     appearance: "Fine leaf powder", colour: "Deep green",
     odour: "Green, leafy, matcha-like", taste: "Earthy with a mild green bitterness",
     mesh: "80–100 mesh (custom available)",
-    params: [{ k: "Iron (typical)", v: "25–30 mg/100 g" }, { k: "Calcium (typical)", v: "1,800–2,000 mg/100 g" }],
+    params: [{ k: "Moisture", v: "≤ 7%" }, { k: "Protein (typical)", v: "25–30 g/100 g" }, { k: "Iron (typical)", v: "25–30 mg/100 g" }, { k: "Calcium (typical)", v: "1,800–2,000 mg/100 g" }],
     nutrition: { energy: 350, protein: 27, fat: 5, carb: 45, sugars: 8, fibre: 20, sodium: 150 },
-    nutritionNote: "Nutrient-dense: plant protein, iron, calcium, vitamin A and vitamin C.",
+    nutritionNote: "Typical values for the dried leaf: plant protein, iron, calcium, vitamin A and vitamin C. Each lot's COA is the reference.",
   },
   "curry-leaf-powder": {
     appearance: "Fine leaf powder", colour: "Dark green",
@@ -513,6 +514,21 @@ export const productSpecs: Record<string, ProductSpec> = {
     ],
     nutrition: { energy: 318, protein: 12, fat: 17, carb: 57, sugars: 10, fibre: 27, sodium: 30 },
     nutritionNote: "Natural capsaicin and carotenoid colour.",
+  },
+  saffron: {
+    appearance: "Dried stigmas (threads) or fine powder", colour: "Deep red threads; red-orange powder",
+    odour: "Characteristic honey-like, hay-like saffron aroma", taste: "Slightly bitter, floral",
+    mesh: "Whole threads (filaments) or powder",
+    params: [
+      { k: "ISO 3632-1 category", v: "I or II, stated on each lot's COA" },
+      { k: "Picrocrocin, E1% 257 nm", v: "≥ 70 (category I), ≥ 55 (category II)" },
+      { k: "Safranal, E1% 330 nm", v: "20–50" },
+      { k: "Colouring strength (crocin), E1% 440 nm", v: "Measured per lot, stated on the COA" },
+      { k: "Moisture (powder)", v: "≤ 10%" },
+    ],
+    nutrition: { energy: 310, protein: 11.4, fat: 5.9, carb: 65.4, fibre: 3.9, sodium: 148 },
+    nutritionNote: "Typical values (USDA FoodData Central, saffron). Used by the gram, so its nutrition matters little; colour, aroma and bitterness are the quality measures.",
+    packaging: "Light-proof tins or sealed foil packs, 1 g to 1 kg; retail and private label on request",
   },
   "kasuri-methi": {
     appearance: "Dried leaves or powder", colour: "Green",

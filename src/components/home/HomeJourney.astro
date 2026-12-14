@@ -6,7 +6,7 @@ import Vector from "../Vector.astro";
 import { CONTACT } from "../../consts";
 import { getProduct } from "../../data/products";
 import { smallest } from "../../lib/responsive-img";
-import { anchors } from "../../data/heroes";
+import { anchors, ANCHOR_COUNT } from "../../data/heroes";
 import en from "../../../public/i18n/en.json";
 const E = en as Record<string, string>;
 
@@ -29,11 +29,11 @@ const partnerCerts = [
   { file: "kosher.avif", alt: "Kosher certified — partner facility" },
 ];
 
-// Falling circles: the eight anchors, drawn (no category photos).
+// Falling circles: the anchors, drawn (no category photos).
 // [anchor index, size %, left %, top %, final rotation]
 const balls = [
   [0, 27, 2, 55, -8], [1, 24, 28, 60, 6], [2, 23, 53, 62, -4], [3, 22, 77, 59, 10],
-  [4, 20, 9, 22, 4], [5, 20, 31, 27, -10], [6, 19, 54, 29, 8], [7, 19, 76, 25, -6],
+  [4, 17, 9, 25, 4], [5, 17, 26, 31, -10], [6, 16, 43, 24, 8], [7, 16, 59, 30, -6], [8, 16, 75, 23, 6],
 ] as const;
 const anchorBall = (i: number) => { const a = anchors[i]; const p = getProduct(a.slug)!; const k = a.slug.replace(/-/g, "_"); return { a, href: `/products/${p.category}/${p.slug}`, key: `hero.${k}_short`, name: E[`hero.${k}_short`] }; };
 
@@ -44,8 +44,8 @@ const why = [
   ["batch-match", "home.why_d_colour_title", "Stable quality", "home.why_d_colour_body", "Same flavour and colour each batch."],
 ];
 
-// Film reels: the anchors' photos in their /products order (tamarind's photo
-// is powder, not pulp, so it is left out), with each anchor's drawing mixed in
+// Film reels: the anchors' photos in their /products order (tamarind keeps its
+// drawing, like its page), with each anchor's drawing mixed in
 // between. A replaced photo shows up here on the next build.
 type Frame = { key: string; name: string; src?: string; art?: string; tint?: string };
 const short = (slug: string) => { const k = slug.replace(/-/g, "_"); return { key: `hero.${k}_short`, name: E[`hero.${k}_short`] }; };
@@ -55,7 +55,7 @@ const photos: Frame[] = anchors.filter((a) => a.slug !== "tamarind-powder").flat
 });
 const drawings: Frame[] = anchors.map((a) => ({ ...short(a.slug), art: a.art, tint: a.tint }));
 // Fixed shuffle (same on every build): drawing slots between the photos.
-const order = [1, 4, 7, 0, 5, 2, 6, 3];
+const order = [1, 4, 8, 7, 0, 5, 2, 6, 3];
 const reelItems: Frame[] = [];
 photos.forEach((ph, i) => { reelItems.push(ph); if (i % 2 === 0 || i === photos.length - 1) { const d = drawings[order.shift() ?? -1]; if (d) reelItems.push(d); } });
 order.forEach((n) => reelItems.push(drawings[n]));
@@ -131,9 +131,9 @@ const arrow = `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-wid
   <div class="j-wrap j-range-grid">
     <div class="j-range-copy reveal">
       <span class="eyebrow"><span data-i18n="home.products_eyebrow">Product Range</span></span>
-      <h2 class="j-h2"><span data-i18n="home.j_range_heading">Eight anchor ingredients, more on request</span></h2>
-      <p data-i18n="home.j_range_sub">Psyllium husk and white onion lead the range, with ashwagandha, beetroot and amla, then tamarind pulp, amchur and kasuri methi. Every lot is tested, and mixed loads are welcome.</p>
-      <a href="/products" class="j-btn"><span data-i18n="home.j_range_cta">See the eight anchors</span> <Fragment set:html={arrow} /></a>
+      <h2 class="j-h2"><span data-i18n="home.j_range_heading">Nine anchor ingredients, more on request</span></h2>
+      <p data-i18n="home.j_range_sub">Psyllium husk and white onion lead the range, with ashwagandha, beetroot, amla and moringa, then tamarind, amchur and saffron. Every lot is tested, and mixed loads are welcome.</p>
+      <a href="/products" class="j-btn"><span data-i18n="home.j_range_cta">See the nine anchors</span> <Fragment set:html={arrow} /></a>
     </div>
     <div class="j-pile" data-j-play>
       {balls.map(([c, size, left, top, r], i) => { const b = anchorBall(c); return (
@@ -142,7 +142,7 @@ const arrow = `<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-wid
           <span data-i18n={b.key}>{b.name}</span>
         </a>
       ); })}
-      <span class="j-pill j-fall" style="--l:20%;--t:3%;--r:-8deg;--d:1.05s">08 <span data-i18n="home.j_pill_anchors">{E["home.j_pill_anchors"]}</span></span>
+      <span class="j-pill j-fall" style="--l:20%;--t:3%;--r:-8deg;--d:1.05s">{ANCHOR_COUNT} <span data-i18n="home.j_pill_anchors">{E["home.j_pill_anchors"]}</span></span>
       <a href="/products#on-request" class="j-pill j-pill-gold j-fall" style="--l:58%;--t:5%;--r:7deg;--d:1.18s">12+ <span data-i18n="home.j_pill_onreq">{E["home.j_pill_onreq"]}</span></a>
       <span class="j-sack j-fall" style="--l:-5%;--t:40%;--r:-9deg;--d:.9s"><Vector name="sack" /></span>
       <span class="j-sprig vk-sprig-wrap" style="right:-1%;top:30%"><Vector name="sprig" size={72} /></span>

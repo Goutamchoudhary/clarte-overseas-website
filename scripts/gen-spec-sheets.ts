@@ -309,7 +309,7 @@ function buildProduct(slug: string) {
     { k: "Protein", v: `${n.protein} g` },
     { k: "Total fat", v: `${n.fat} g` },
     { k: "Carbohydrate", v: `${n.carb} g` },
-    { k: "— of which sugars", v: `${n.sugars} g` },
+    ...(n.sugars === undefined ? [] : [{ k: "— of which sugars", v: `${n.sugars} g` }]),
     { k: "Dietary fibre", v: `${n.fibre} g` },
     { k: "Sodium", v: `${n.sodium} mg` },
   ];
@@ -325,7 +325,7 @@ function buildProduct(slug: string) {
   sectionTitle(doc, "Allergen, packaging & compliance");
   fullCard(doc, "Handling & compliance", [
     { k: "Allergen & dietary", v: cd.allergen },
-    { k: "Packaging", v: cd.packaging },
+    { k: "Packaging", v: s.packaging ?? cd.packaging },
     { k: "Storage", v: cd.storage },
     { k: "Shelf life", v: cd.shelfLife },
     { k: "Quality & compliance", v: cd.compliance },

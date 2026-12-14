@@ -11,7 +11,7 @@ import { products, productsByCategory, getCategory, getProduct } from "../../../
 import { srcsetFor, smallest, SIZES } from "../../../lib/responsive-img";
 import { SITE, UNAVAILABLE_PRODUCTS, COMING_SOON_PRODUCTS } from "../../../consts";
 
-// v3 builds only the eight anchor pages; every other product 301s to /products (vercel.json).
+// v3 builds only the anchor pages; every other product 301s to /products (vercel.json).
 export function getStaticPaths() {
   return products.filter((p) => !isVersion("v3") || HERO_SLUGS.has(p.slug)).map((p) => ({ params: { category: p.category, product: p.slug } }));
 }
@@ -57,7 +57,7 @@ const url = `${SITE.url}/products/${cat.slug}/${p.slug}`;
 
    This English array is also the source for the FAQPage JSON-LD below, which
    stays English to match the default (English) server render. */
-const faqs = [
+const allFaqs = [
   { key: "faq1", q: "Which countries do you export to?", a: "We ship from India to buyers across the United States, United Kingdom, UAE and the wider Middle East, Australia and South East Asia, with documentation matched to each destination's import requirements." },
   { key: "faq2", q: "What is the minimum order quantity?", a: "We keep MOQs trial-friendly, so you can start with a small test quantity and scale to full container loads once the grade is proven in your formulation. Tell us the volume you are targeting and we will confirm what is workable. You can also mix several products in one container, so there's no need to order a full load of a single item." },
   { key: "faq3", q: "Can I get a sample before placing a bulk order?", a: "Yes. Representative samples are typically delivered within about 7 days, so you can check grade, colour, mesh and aroma against your own specification before committing to a shipment." },
@@ -65,6 +65,10 @@ const faqs = [
   { key: "faq5", q: "How is the product packed for export?", a: "25 kg kraft bags with a food-grade liner as standard. Custom pack sizes, retail packaging and private-label branding are available on request." },
   { key: "faq6", q: "How quickly is an order dispatched after it is confirmed?", a: "Bulk orders are dispatched in 15–21 days from a confirmed order. Ocean transit time on top of that depends on your destination port, and we share an indicative timeline with the quote." },
 ];
+// Saffron is sold by the gram, so the bulk-bag packing answer is swapped out.
+const faqs = hero?.small
+  ? allFaqs.map((f) => (f.key === "faq5" ? { key: "faq5_small", q: f.q, a: "Light-proof tins or sealed foil packs, from 1 g up to 1 kg, packed inside a carton for air freight. Retail packs and private-label branding are available on request." } : f))
+  : allFaqs;
 
 const DRYING_KEYS: Record<string, string> = {
   "Spray, freeze or drum-dried — to your grade": "prod.drying_fruit",

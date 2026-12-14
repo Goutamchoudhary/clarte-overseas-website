@@ -1421,8 +1421,6 @@ html.j-route-on .j-stop:nth-of-type(even):not(.on) { transform: translateX(34px)
 [data-version="v3"] .hp-format > div { padding: 1.1rem 1.2rem 1.2rem; display: flex; flex-direction: column; gap: .35rem; }
 [data-version="v3"] .hp-format h3 { margin: 0; font: 800 1.1rem var(--font-head); color: var(--ink); }
 [data-version="v3"] .hp-format p { margin: 0; font-size: .88rem; line-height: 1.5; color: var(--ink); }
-[data-version="v3"] .hp-leafgrade > span { height: 14px; }
-[data-version="v3"] .hp-leafgrade .hp-note { margin: .2rem 0 0; }
 [data-version="v3"] .hp-assure { display: flex; gap: 1rem; align-items: center; }
 [data-version="v3"] .hp-assure .hp-tick { width: 44px; height: 44px; }
 [data-version="v3"] .hp-assure .hp-note { margin-top: .3rem; }
@@ -1726,3 +1724,14 @@ html.j-route-on .j-stop:nth-of-type(even):not(.on) { transform: translateX(34px)
 [data-version="v3"] .hp-badges .eyebrow { white-space: normal; max-width: 100%; flex-wrap: wrap; row-gap: .15rem; }
 [data-version="v3"] summary { overflow-wrap: anywhere; }
 [data-version="v3"] summary > * { min-width: 0; }
+
+/* Saffron ISO table: plain number cells (the psyllium guide's 2nd column holds a bar) */
+[data-version="v3"] .hp-guide-plain { min-width: 520px; }
+[data-version="v3"] .hp-guide-plain td:nth-child(2) { display: table-cell; min-width: 0; }
+/* Moringa typical nutrition: label, bar, figure */
+[data-version="v3"] .hp-nutri { display: flex; flex-direction: column; gap: .7rem; margin: .8rem 0 .4rem; }
+[data-version="v3"] .hp-nutri > div { display: grid; grid-template-columns: minmax(6rem, 9rem) 1fr auto; align-items: center; gap: .8rem; }
+[data-version="v3"] .hp-nutri dt { font-weight: 600; color: var(--ink); min-width: 0; }
+[data-version="v3"] .hp-nutri dd { display: contents; }
+[data-version="v3"] .hp-nutri b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 480px) { [data-version="v3"] .hp-nutri > div { grid-template-columns: 1fr auto; } [data-version="v3"] .hp-nutri .hp-bar { grid-column: 1 / -1; grid-row: 2; } }
