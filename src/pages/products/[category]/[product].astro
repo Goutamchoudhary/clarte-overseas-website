@@ -65,9 +65,10 @@ const allFaqs = [
   { key: "faq5", q: "How is the product packed for export?", a: "25 kg kraft bags with a food-grade liner as standard. Custom pack sizes, retail packaging and private-label branding are available on request." },
   { key: "faq6", q: "How quickly is an order dispatched after it is confirmed?", a: "Bulk orders are dispatched in 15–21 days from a confirmed order. Ocean transit time on top of that depends on your destination port, and we share an indicative timeline with the quote." },
 ];
-// Saffron is sold by the gram, so the bulk-bag packing answer is swapped out.
+// Saffron is sold by the gram: the bulk-bag packing answer is swapped, and the
+// container-load (faq2) and ocean-transit (faq6) answers are left out.
 const faqs = hero?.small
-  ? allFaqs.map((f) => (f.key === "faq5" ? { key: "faq5_small", q: f.q, a: "Light-proof tins or sealed foil packs, from 1 g up to 1 kg, packed inside a carton for air freight. Retail packs and private-label branding are available on request." } : f))
+  ? allFaqs.filter((f) => f.key !== "faq2" && f.key !== "faq6").map((f) => (f.key === "faq5" ? { key: "faq5_small", q: f.q, a: "Light-proof tins or sealed foil packs, from 1 g up to 1 kg, packed inside a carton for air freight. Retail packs and private-label branding are available on request." } : f))
   : allFaqs;
 
 const DRYING_KEYS: Record<string, string> = {
