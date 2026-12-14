@@ -1,5 +1,5 @@
 ---
-// /products body (v3, Dec 2026): the eight anchors in three groups (psyllium
+// /products body (v3, Dec 2026): the anchors in three groups (psyllium
 // first and two columns wide), the custom-blends card, the why-buy strip, the
 // on-request pantry (no pages behind it). No closing CTA: the footer's
 // "Get a Quote" column follows straight after. Copy
@@ -17,8 +17,8 @@ const t = (k: string) => { if (!(k in E)) throw new Error(`Missing i18n key ${k}
 const pk = (slug: string) => slug.replace(/-/g, "_");
 const cards = anchors.map((h) => ({ h, p: getProduct(h.slug)!, href: `/products/${getProduct(h.slug)!.category}/${h.slug}` }));
 const lead = cards[0].h;
-// Photos from the live site where one matches the anchor; tamarind (powder
-// photo, pulp product) and kasuri methi (none) keep their drawings.
+// Product photos where there is one; tamarind keeps its drawing (owner's
+// choice) and saffron has no photo yet.
 const pic = (h: Anchor, p: Product) => (h.slug === "tamarind-powder" ? undefined : p.listImage || p.image);
 ---
 <section class="hp-hero">

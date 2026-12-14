@@ -100,12 +100,12 @@ that area).
 
 ## Anchor products (Dec 2026)
 
-- `/products` and the eight anchor product pages (core: psyllium, white
-  onion; botanicals: ashwagandha, beetroot, amla; kitchen: tamarind pulp,
-  amchur, kasuri methi) are driven by `anchors` in `src/data/heroes.ts`, not
+- `/products` and the nine anchor product pages (core: psyllium, white
+  onion; botanicals: ashwagandha, beetroot, amla, moringa; kitchen: tamarind
+  pulp & powder, amchur, saffron) are driven by `anchors` in `src/data/heroes.ts`, not
   by `products.ts` categories. An anchor's page uses `HeroProduct.astro`;
   every other product keeps `ProductJourney`. Copy lives in `hero.*` keys.
-- In v3 only the eight anchor pages are built; category pages and the other
+- In v3 only the anchor pages are built; category pages and the other
   product pages 301 to `/products` (`vercel.json`). A product that becomes an
   anchor needs its redirect removed. The live site before this change is
   tag `live-site-2026-12-02` (branch `backup/live-site-2026-12-02`); never

@@ -235,11 +235,11 @@ export const products: Product[] = [
     drying: DRY.herbal,
   },
   {
-    slug: "tamarind-powder", name: "Tamarind Pulp", category: "fruit-powders",
+    slug: "tamarind-powder", name: "Tamarind Pulp & Powder", category: "fruit-powders",
     image: "/assets/img/products/tamarind-powder.webp", emoji: "🟤", hsn: "0813 40 90", botanical: "Tamarindus indica",
-    tagline: "Deep, sour-sweet tang for sauces and seasonings.",
+    tagline: "Seedless pulp, paste or powder, for sauces and seasonings.",
     description:
-      "Our tamarind powder concentrates the bold, sour-sweet flavour of tamarind pulp into an easy-to-dose dry form. It removes the mess of paste and seeds while delivering consistent acidity to sauces, chutneys and spice blends.",
+      "Seedless Indian tamarind, supplied as pressed pulp blocks, paste and concentrate, or as a dry powder. The powder concentrates the bold, sour-sweet flavour of tamarind pulp into an easy-to-dose dry form. It removes the mess of paste and seeds while delivering consistent acidity to sauces, chutneys and spice blends.",
     features: ["Concentrated sour-sweet flavour", "Consistent acidity, no seeds", "Easy to weigh and disperse", "Long shelf life", F_DRY, F_CUSTOM],
     uses: ["Sauces, chutneys and ketchups", "Spice and seasoning blends", "Soups, broths and instant mixes", "Confectionery and beverages"],
     grades: ["Food grade", "60–80 mesh (custom available)", "Moisture ≤ 7%", "Private label / bulk"],
@@ -295,7 +295,10 @@ export const products: Product[] = [
   },
   {
     slug: "white-onion-powder", name: "White Onion Powder", category: "culinary-spice-powders",
-    image: "/assets/img/products/white-onion-powder.webp", emoji: "🧅", hsn: "0712 20 00", botanical: "Allium cepa",
+    image: "/assets/img/products/white-onion-powder-v2.webp",
+    listImage: "/assets/img/products/white-onion-powder-wide.webp",
+    gallery: [{ src: "/assets/img/products/white-onion-powder-rustic.webp", alt: "White onion powder in a corked jar beside whole white onions" }],
+    emoji: "🧅", hsn: "0712 20 00", botanical: "Allium cepa",
     tagline: "Clean, milder onion with a pale, neutral colour.",
     description:
       "White onion powder offers a cleaner, slightly milder profile and a pale colour that won't tint light-coloured products. It is the go-to choice for white sauces, soups, dressings and seasoning blends where appearance matters as much as taste.",
@@ -442,7 +445,7 @@ export const products: Product[] = [
 
   // -------------------------------------------------- AYURVEDIC & HERBAL
   {
-    slug: "moringa-powder", name: "Moringa Powder", category: "ayurvedic-herbal-powders",
+    slug: "moringa-powder", name: "Moringa (Drumstick) Leaf Powder", category: "ayurvedic-herbal-powders",
     image: "/assets/img/products/moringa-powder-v2.webp",
     listImage: "/assets/img/products/moringa-powder-wide.webp",
     emoji: "🌿", hsn: "1211 90 99", botanical: "Moringa oleifera",
@@ -477,6 +480,18 @@ export const products: Product[] = [
     grades: ["Food grade", "Green colour, cleaned leaf", "Moisture ≤ 10%", "10 / 20 kg cartons or bags with liner"],
     forms: ["Dried leaves", "Powder"],
     drying: DRY.culinary,
+  },
+  {
+    slug: "saffron", name: "Kashmir Mongra Saffron (Kesar)", category: "culinary-spice-powders",
+    emoji: "🌸", hsn: "0910 20 10", botanical: "Crocus sativus",
+    tagline: "GI-tagged Kashmir Mongra saffron, crocin 200+ on an NABL lab report.",
+    description:
+      "Kashmir saffron is a registered Geographical Indication (GI 635). Mongra is its top grade: only the deep red tips of the stigma, with the yellow style cut away by hand after drying. Every lot is tested by an NABL-accredited lab to ISO 3632, with colouring strength (crocin) of 200 or more, and packed in light-proof tins for sweets, rice dishes, bakery and drinks.",
+    features: ["Kashmir Saffron, GI 635", "Mongra: red stigma tips only", "Crocin ≥ 200, NABL lab report", "Light-proof packing", "Tested for added colour", F_CUSTOM],
+    uses: ["Sweets, desserts and dairy", "Biryani and rice dishes", "Bakery, teas and drinks", "Seasoning and spice blends"],
+    grades: ["Food grade", "ISO 3632 category I", "Moisture ≤ 12% (threads)", "Tins from 1 g to 1 kg"],
+    forms: ["Mongra threads", "Powder"],
+    drying: "Stigmas hand-separated and dried; yellow style cut away by hand (Mongra); powder ground from the threads",
   },
   {
     slug: "tulsi-powder", name: "Tulsi (Holy Basil) Powder", category: "ayurvedic-herbal-powders",
@@ -584,7 +599,9 @@ export const products: Product[] = [
   },
   {
     slug: "psyllium-husk-powder", name: "Psyllium Husk Powder (Isabgol)", category: "hydrocolloids-food-additives",
-    image: "/assets/img/products/psyllium-husk-powder.webp", emoji: "🌾", hsn: "1211 90 32", botanical: "Plantago ovata",
+    image: "/assets/img/products/psyllium-husk-powder-v2.webp",
+    gallery: [{ src: "/assets/img/products/psyllium-husk-powder-rustic.webp", alt: "Psyllium husk in a jar and bowl with a scoop of powder" }],
+    emoji: "🌾", hsn: "1211 90 32", botanical: "Plantago ovata",
     tagline: "The world's go-to soluble-fibre, grown in India.",
     description:
       "India grows almost all of the world's psyllium. The husk is an exceptional source of soluble dietary fibre that forms a gel in water, making it a staple in digestive health products, fibre supplements and gluten-free baking.",

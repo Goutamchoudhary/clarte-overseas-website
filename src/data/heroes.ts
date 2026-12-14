@@ -1,5 +1,6 @@
 // =============================================================================
-// The eight anchor products (owner's brief, 2 Dec 2026), the on-request pantry
+// The nine anchor products (owner's brief, 2 Dec 2026; kasuri methi swapped for
+// moringa and saffron, 14 Dec 2026), the on-request pantry
 // and the destination tabs. Products keep their records and URLs in
 // products.ts; this file only adds what /products and the anchor template need.
 //
@@ -10,7 +11,14 @@
 // UNVERIFIED (from the brief; confirm before merge): the market notes (duty
 // lines, NZ FTA date, US Section 301), every "ships to" country and reason,
 // and "Not shipped to EU" for amla and ashwagandha. HS codes for amla,
-// tamarind, amchur and kasuri methi stay as products.ts has them.
+// tamarind and amchur stay as products.ts has them.
+// Also unverified (added 14 Dec 2026): HS code 0910 20 10 (stigma; powder may
+// fall under 0910 20 90, confirm with the CHA) and the ships-to lists for
+// moringa and saffron. Saffron is Kashmir Mongra (owner, 14 Dec 2026): Kashmir
+// Saffron is GI application 635 (registered, IP India), Mongra = stigma tips
+// with the style cut off, and each lot needs an NABL lab report showing crocin
+// >= 200 (ISO 3632-1 category I, 2011 and 2025; 2025 adds "extra class" >= 230).
+// Category II/III crocin (170/120) is from secondary sources.
 // =============================================================================
 
 /** A spec row: label key (hero.k_*) plus a literal value or a value key (hero.v_*). */
@@ -40,6 +48,7 @@ export interface Anchor {
   part: string; process: string; steril: string; forms: string; // value keys
   shelf: string; // value key, "" = not stated (row left out)
   unique: string; // which unique section the template renders
+  small?: boolean; // sold by the gram (saffron): gram-sized sample, air freight
 }
 
 export const GROUPS: GroupId[] = ["core", "botanicals", "kitchen"];
@@ -97,15 +106,24 @@ export const anchors: Anchor[] = [
     part: "part_amla", process: "proc_amla", steril: "steam_req", forms: "forms_powder", shelf: "shelf1824", unique: "amla",
   },
   {
+    slug: "moringa-powder", group: "botanicals", img: "moringa", art: "moringa-leaf-nutrients", tint: "#e6f0da",
+    big: "25–30 g", bigK: "b_protein", defaultGrade: 0,
+    grades: [{ id: "powder", lk: "g_leafpow", key: [r("mesh", "80–100 mesh"), r("moisture", "≤ 7%"), r("protein", "25–30 g/100 g"), r("colour", "@deep_green"), ETO], more: [r("taste", "@moringa_taste")] }],
+    ships: [["us", "supp"], ["uk", "supp"], ["au", "supp"], ["de", "consistent"]],
+    apps: 3, packing: ["p_bags25"],
+    part: "part_leaf", process: "proc_moringa", steril: "steam_req", forms: "forms_powder", shelf: "shelf1824", unique: "moringa",
+  },
+  {
     slug: "tamarind-powder", group: "kitchen", img: "tamarind-pulp-block", art: "tamarind-format-trio", tint: "#f1e4da",
     big: "8–12%", bigK: "b_acid_tart", defaultGrade: 0,
     grades: [
       { id: "blocks", lk: "g_blocks", key: [r("format", "@pressed_blocks"), r("acid_tart", "8–12%"), r("colour", "@dark_brown"), r("taste", "@sour_sweet")] },
       { id: "paste", lk: "g_paste", key: [r("format", "@smooth_paste"), r("ph10", "2.5–3.5"), r("colour", "@dark_brown"), r("taste", "@sour_sweet")] },
       { id: "conc", lk: "g_conc", key: [r("format", "@conc_paste"), r("colour", "@vdark_brown"), r("taste", "@intense_sour"), r("steril", "@steril_tam")] },
+      { id: "powder", lk: "g_powder", key: [r("mesh", "60–80 mesh"), r("moisture", "≤ 7%"), r("colour", "@tam_pow_col"), r("taste", "@sour_sweet"), r("carrier", "@tam_carrier")] },
     ],
     ships: [["uae", "diaspora"], ["om", "diaspora"], ["uk", "diaspora"], ["au", "sourtam"], ["ca", "sourtam"]],
-    apps: 3, packing: ["p_tam_blocks", "p_tam_paste"],
+    apps: 3, packing: ["p_tam_blocks", "p_tam_paste", "p_tam_powder"],
     part: "part_tam", process: "proc_tam", steril: "steril_tam", forms: "forms_tam", shelf: "", unique: "tamarind",
   },
   {
@@ -120,23 +138,24 @@ export const anchors: Anchor[] = [
     part: "part_mango", process: "proc_amchur", steril: "steam_req", forms: "forms_amchur", shelf: "shelf1824", unique: "amchur",
   },
   {
-    slug: "kasuri-methi", group: "kitchen", img: "kasuri-methi-leaf", art: "methi-leaf-grades", tint: "#eaf0dc",
-    origin: "Nagaur, Rajasthan", big: "≤ 2%", bigK: "b_stems", defaultGrade: 0,
+    slug: "saffron", group: "kitchen", img: "saffron-crocus-threads", art: "saffron-iso-grades", tint: "#f8e6d2",
+    origin: "Kashmir · GI 635", big: "≥ 200", bigK: "b_crocin", defaultGrade: 0, small: true,
     grades: [
-      { id: "premium", lk: "g_premium", key: [r("colour", "@bright_green"), r("stems", "≤ 2%"), r("ash", "≤ 12%"), r("taste", "@methi_strong")] },
-      { id: "standard", lk: "g_standard", key: [r("colour", "@green"), r("ash", "≤ 12%"), r("taste", "@methi"), r("steril", "@steam_req")] },
-      { id: "powder", lk: "g_powder", key: [r("colour", "@olive_green"), r("ash", "≤ 12%"), r("taste", "@methi"), r("steril", "@steam_req")] },
+      { id: "mongra", lk: "g_mongra", key: [r("crocin", "≥ 200"), r("lab", "@nabl"), r("picro", "≥ 70"), r("safranal", "20–50"), r("moisture", "≤ 12%")], more: [r("iso", "I"), r("adul", "@adul_tested"), ETO, r("colour", "@saffron_col"), r("taste", "@saffron_taste")] },
+      { id: "powder", lk: "g_powder", key: [r("crocin", "≥ 200"), r("lab", "@nabl"), r("moisture", "≤ 10%"), r("adul", "@adul_tested"), ETO], more: [r("iso", "I"), r("colour", "@saffron_pow_col"), r("taste", "@saffron_taste")] },
     ],
-    ships: [["uk", "indfs"], ["uae", "indfs"], ["ca", "indfs"], ["au", "indonly"], ["nz", "indonly"], ["us", "indonly"]],
-    apps: 3, packing: ["p_cartons_liner", "p_retail_req"],
-    part: "part_leaf", process: "proc_methi", steril: "steam_req", forms: "forms_methi", shelf: "", unique: "methi",
+    ships: [["uae", "diaspora"], ["sa", "diaspora"], ["uk", "indfs"], ["us", "indfs"], ["ca", "indfs"]],
+    apps: 3, packing: ["p_saffron", "p_retail_req"],
+    part: "part_stigma", process: "proc_saffron", steril: "steril_saffron", forms: "forms_saffron", shelf: "shelf24", unique: "saffron",
   },
 ];
 
 export const HERO_SLUGS = new Set(anchors.map((a) => a.slug));
 export const heroFor = (slug: string) => anchors.find((a) => a.slug === slug);
-/** Two-digit position among the eight, e.g. "03". */
+/** Two-digit position among the anchors, e.g. "03". */
 export const ordinal = (a: Anchor) => String(anchors.indexOf(a) + 1).padStart(2, "0");
+/** The anchor count in the same two-digit form, e.g. "09". */
+export const ANCHOR_COUNT = String(anchors.length).padStart(2, "0");
 
 // Destination tabs for "What importers test this product for": framework names
 // only; the numeric limits go on each lot's COA. Keys hero.dest_<id>,
@@ -148,9 +167,9 @@ export const NOTED = new Set(["uk", "uae", "om", "au", "nz", "us", "pl", "cz"]);
 
 // On request: summaries only, no pages. Lid colours follow each ingredient.
 export const onRequest = [
-  { k: "orq_fruit", items: [["mango", "#e9a93b"], ["pomegranate", "#a8303f"], ["banana", "#e8d27a"], ["carrot", "#e0782b"]] },
-  { k: "orq_herbal", items: [["moringa", "#6f9a5b"], ["shatavari", "#d9c59a"], ["triphala", "#8a6a3a"], ["tulsi", "#4f7a46"]] },
-  { k: "orq_spice", items: [["guar", "#e6ecd8"], ["turmeric", "#e0a526"], ["cumin", "#8a6a3a"], ["sesame", "#f1e6c8"]] },
+  { k: "orq_fruit", items: [["jackfruit", "#c9b24a"], ["mango", "#e9a93b"], ["guava", "#b7d96a"], ["papaya", "#f58a3c"], ["pomegranate", "#a8303f"], ["banana", "#e8d27a"], ["lemon", "#f7d62f"], ["carrot", "#e0782b"]] },
+  { k: "orq_herbal", items: [["shatavari", "#d9c59a"], ["triphala", "#8a6a3a"], ["tulsi", "#4f7a46"]] },
+  { k: "orq_spice", items: [["methi", "#6f9a4a"], ["guar", "#e6ecd8"], ["turmeric", "#e0a526"], ["cumin", "#8a6a3a"], ["sesame", "#f1e6c8"]] },
 ] as const;
 
 // Taken out of every listing (Dec 2026); their old URLs redirect to /products

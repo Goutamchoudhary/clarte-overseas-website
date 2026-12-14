@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170">
+<!-- A moringa (drumstick) leaf spray with small oval leaflets, a bowl of green leaf powder and four short nutrient bars · use: Moringa detail page, typical nutrition -->
+<ellipse cx="110" cy="162" rx="100" ry="6" fill="#14213d" opacity=".1"/>
+<path d="M20 150C40 110 60 70 98 22" stroke="#6f8a3a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g fill="#4f9636">
+<ellipse cx="34" cy="120" rx="7" ry="4.2" transform="rotate(-20 34 120)"/><ellipse cx="44" cy="128" rx="7" ry="4.2" transform="rotate(30 44 128)"/>
+<ellipse cx="44" cy="102" rx="7" ry="4.2" transform="rotate(-20 44 102)"/><ellipse cx="56" cy="110" rx="7" ry="4.2" transform="rotate(30 56 110)"/>
+<ellipse cx="56" cy="84" rx="7" ry="4.2" transform="rotate(-20 56 84)"/><ellipse cx="68" cy="92" rx="7" ry="4.2" transform="rotate(30 68 92)"/>
+<ellipse cx="68" cy="66" rx="6.5" ry="4" transform="rotate(-20 68 66)"/><ellipse cx="80" cy="74" rx="6.5" ry="4" transform="rotate(30 80 74)"/>
+<ellipse cx="80" cy="48" rx="6" ry="3.6" transform="rotate(-20 80 48)"/><ellipse cx="92" cy="56" rx="6" ry="3.6" transform="rotate(30 92 56)"/>
+<ellipse cx="96" cy="26" rx="6" ry="3.6" transform="rotate(-50 96 26)"/>
+</g>
+<g fill="#6fb04e"><ellipse cx="28" cy="112" rx="5" ry="3" transform="rotate(-60 28 112)"/><ellipse cx="62" cy="76" rx="5" ry="3" transform="rotate(-60 62 76)"/><ellipse cx="86" cy="40" rx="5" ry="3" transform="rotate(-60 86 40)"/></g>
+<path d="M96 132h66c0 14-15 22-33 22s-33-8-33-22z" fill="#1f4693"/>
+<path d="M102 132c4-12 16-18 27-18s23 6 27 18z" fill="#5c9a3a"/>
+<g fill="#7cb85a"><circle cx="118" cy="124" r="1.4"/><circle cx="130" cy="120" r="1.4"/><circle cx="142" cy="125" r="1.4"/></g>
+<g><rect x="168" y="38" width="40" height="7" rx="3.5" fill="#eef2fa"/><rect x="168" y="38" width="32" height="7" rx="3.5" fill="#4f9636"/>
+<rect x="168" y="56" width="40" height="7" rx="3.5" fill="#eef2fa"/><rect x="168" y="56" width="26" height="7" rx="3.5" fill="#c7861c"/>
+<rect x="168" y="74" width="40" height="7" rx="3.5" fill="#eef2fa"/><rect x="168" y="74" width="36" height="7" rx="3.5" fill="#1f4693"/>
+<rect x="168" y="92" width="40" height="7" rx="3.5" fill="#eef2fa"/><rect x="168" y="92" width="22" height="7" rx="3.5" fill="#6f8a3a"/></g>
+</svg>

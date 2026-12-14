@@ -259,8 +259,8 @@ function buildProduct(slug: string) {
   header(doc, p.name, `${cat.name}${p.botanical ? "  ·  " + p.botanical : ""}`);
   chipRow(doc, [
     `HSN ${p.hsn}`,
-    cd.gradeLabel,
-    "Origin: India",
+    s.grade ?? cd.gradeLabel,
+    `Origin: ${s.origin ?? "India"}`,
     s.mesh.split("(")[0].trim(),
   ]);
 
@@ -273,8 +273,8 @@ function buildProduct(slug: string) {
     { k: "Botanical name", v: p.botanical || "—" },
     { k: "Category", v: cat.name },
     { k: "HSN code", v: p.hsn },
-    { k: "Country of origin", v: "India" },
-    { k: "Grade", v: cd.gradeLabel },
+    { k: "Country of origin", v: s.origin ?? "India" },
+    { k: "Grade", v: s.grade ?? cd.gradeLabel },
     { k: "Processing", v: p.drying || "Dehydrated" },
     { k: "Available forms", v: p.forms ? p.forms.join(", ") : "Powder" },
   ];
@@ -309,7 +309,7 @@ function buildProduct(slug: string) {
     { k: "Protein", v: `${n.protein} g` },
     { k: "Total fat", v: `${n.fat} g` },
     { k: "Carbohydrate", v: `${n.carb} g` },
-    { k: "— of which sugars", v: `${n.sugars} g` },
+    ...(n.sugars === undefined ? [] : [{ k: "— of which sugars", v: `${n.sugars} g` }]),
     { k: "Dietary fibre", v: `${n.fibre} g` },
     { k: "Sodium", v: `${n.sodium} mg` },
   ];
@@ -325,7 +325,7 @@ function buildProduct(slug: string) {
   sectionTitle(doc, "Allergen, packaging & compliance");
   fullCard(doc, "Handling & compliance", [
     { k: "Allergen & dietary", v: cd.allergen },
-    { k: "Packaging", v: cd.packaging },
+    { k: "Packaging", v: s.packaging ?? cd.packaging },
     { k: "Storage", v: cd.storage },
     { k: "Shelf life", v: cd.shelfLife },
     { k: "Quality & compliance", v: cd.compliance },
