@@ -12,11 +12,13 @@
 // lines, NZ FTA date, US Section 301), every "ships to" country and reason,
 // and "Not shipped to EU" for amla and ashwagandha. HS codes for amla,
 // tamarind and amchur stay as products.ts has them.
-// Also unverified (added 14 Dec 2026): saffron's origin (Kashmir), HS code
-// 0910 20 10 (stigma; powder may fall under 0910 20 90, confirm with the CHA),
-// the ships-to lists for moringa and saffron, and the ISO 3632 limits shown
-// (picrocrocin and safranal from ISO 3632-1; the crocin limit is left to the COA
-// because editions differ).
+// Also unverified (added 14 Dec 2026): HS code 0910 20 10 (stigma; powder may
+// fall under 0910 20 90, confirm with the CHA) and the ships-to lists for
+// moringa and saffron. Saffron is Kashmir Mongra (owner, 14 Dec 2026): Kashmir
+// Saffron is GI application 635 (registered, IP India), Mongra = stigma tips
+// with the style cut off, and each lot needs an NABL lab report showing crocin
+// >= 200 (ISO 3632-1 category I, 2011 and 2025; 2025 adds "extra class" >= 230).
+// Category II/III crocin (170/120) is from secondary sources.
 // =============================================================================
 
 /** A spec row: label key (hero.k_*) plus a literal value or a value key (hero.v_*). */
@@ -137,11 +139,10 @@ export const anchors: Anchor[] = [
   },
   {
     slug: "saffron", group: "kitchen", img: "saffron-crocus-threads", art: "saffron-iso-grades", tint: "#f8e6d2",
-    origin: "Kashmir", big: "ISO 3632", bigK: "b_iso", defaultGrade: 0, small: true,
+    origin: "Kashmir · GI 635", big: "≥ 200", bigK: "b_crocin", defaultGrade: 0, small: true,
     grades: [
-      { id: "cat1", lk: "g_threads", suffix: "· I", key: [r("iso", "I"), r("picro", "≥ 70"), r("safranal", "20–50"), r("moisture", "≤ 12%"), ETO], more: [r("colour", "@saffron_col"), r("taste", "@saffron_taste")] },
-      { id: "cat2", lk: "g_threads", suffix: "· II", key: [r("iso", "II"), r("picro", "≥ 55"), r("safranal", "20–50"), r("moisture", "≤ 12%"), ETO], more: [r("colour", "@saffron_col"), r("taste", "@saffron_taste")] },
-      { id: "powder", lk: "g_powder", key: [r("iso", "@iso_lot"), r("safranal", "20–50"), r("moisture", "≤ 10%"), r("adul", "@adul_tested"), ETO], more: [r("colour", "@saffron_pow_col"), r("taste", "@saffron_taste")] },
+      { id: "mongra", lk: "g_mongra", key: [r("crocin", "≥ 200"), r("lab", "@nabl"), r("picro", "≥ 70"), r("safranal", "20–50"), r("moisture", "≤ 12%")], more: [r("iso", "I"), r("adul", "@adul_tested"), ETO, r("colour", "@saffron_col"), r("taste", "@saffron_taste")] },
+      { id: "powder", lk: "g_powder", key: [r("crocin", "≥ 200"), r("lab", "@nabl"), r("moisture", "≤ 10%"), r("adul", "@adul_tested"), ETO], more: [r("iso", "I"), r("colour", "@saffron_pow_col"), r("taste", "@saffron_taste")] },
     ],
     ships: [["uae", "diaspora"], ["sa", "diaspora"], ["uk", "indfs"], ["us", "indfs"], ["ca", "indfs"]],
     apps: 3, packing: ["p_saffron", "p_retail_req"],

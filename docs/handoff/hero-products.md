@@ -64,7 +64,7 @@ Anchor cards show the product photo (`listImage` or `image`). Tamarind has no ph
   - moringa: typical nutrition per 100 g (protein, iron, calcium, fibre, all "typical, COA is the reference") and moringa vs drumstick;
   - tamarind: form picker, now four formats (blocks, paste, concentrate, powder);
   - amchur: green mango to powder;
-  - saffron: ISO 3632 table (picrocrocin and safranal limits; crocin "on the COA"), threads vs powder, what each lot is checked for.
+  - saffron (Kashmir Mongra, GI 635, owner's choice 14 Dec 2026): ISO 3632 table with crocin (category I ≥ 200 offered; II/III 170/120 from secondary sources), Lachha vs Mongra, and what the NABL lab report sent with every lot covers. Header figure "≥ 200" crocin; origin "Kashmir · GI 635". The spec PDF takes `origin` and `grade` from `specs.ts` when set.
 
   Each section has its own vector (`art`).
 - **Also on the page:** where we ship and why, packing, FAQ, the other anchors, and the sticky enquiry bar.
@@ -150,4 +150,4 @@ All 17 pages that matter were swept in all 17 languages at 375px, and in English
 2. **"Not for EU"** on ashwagandha and amla: the owner's call, but confirm the wording.
 3. **HSN codes** for amla and tamarind (both `0813 40 90`), amchur, and saffron (`0910 20 10`, stigma; powder may be `0910 20 90`): confirm with the CHA.
 4. **Redirects** only work on Vercel. Open one retired URL on the preview deploy.
-5. **Saffron and moringa facts** (added 14 Dec 2026): saffron origin "Kashmir", the ships-to lists for both, and the saffron ISO 3632 limits (picrocrocin ≥ 70 / 55, safranal 20–50, moisture ≤ 12% threads / ≤ 10% powder; the crocin limit differs between editions, so the site says "on the COA"). Confirm with the owner and a current copy of ISO 3632-1.
+5. **Saffron and moringa facts**: the ships-to lists for both and moringa's protein/iron/calcium ranges. Saffron (checked 14 Dec 2026): Kashmir Saffron is GI application 635, registered (IP India); Mongra = stigma tips with the style cut off; ISO 3632-1 category I needs crocin ≥ 200 (2011, and still in 2025, which adds an "extra class" ≥ 230). Before launch, confirm the supplier ships GI-tagged lots (authorised user / IIKSTC Pampore tagging) and that an NABL lab report with crocin ≥ 200 comes with every lot, as the page now promises.

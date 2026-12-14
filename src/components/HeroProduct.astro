@@ -342,7 +342,7 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
       <Fragment>
         <div class="hp-scroll"><table class="hp-guide hp-guide-plain">
           <thead><tr><th scope="col" data-i18n="hero.k_iso">{t("hero.k_iso")}</th><th scope="col" data-i18n="hero.k_picro">{t("hero.k_picro")}</th><th scope="col" data-i18n="hero.k_safranal">{t("hero.k_safranal")}</th><th scope="col" data-i18n="hero.u_saffron_crocin">{t("hero.u_saffron_crocin")}</th></tr></thead>
-          <tbody>{[["I", "≥ 70", 1], ["II", "≥ 55", 1], ["III", "≥ 40", 0]].map(([c, pc, ours]) => <tr><th scope="row">{c}{ours ? <Fragment> <span class="hp-tick" aria-hidden="true">✓</span><span class="sr-only" data-i18n="hero.u_offered">{t("hero.u_offered")}</span></Fragment> : null}</th><td>{pc}</td><td>20–50</td><td data-i18n="hero.u_saffron_oncoa">{t("hero.u_saffron_oncoa")}</td></tr>)}</tbody>
+          <tbody>{[["I", "≥ 70", "≥ 200", 1], ["II", "≥ 55", "≥ 170", 0], ["III", "≥ 40", "≥ 120", 0]].map(([c, pc, cr, ours]) => <tr><th scope="row">{c}{ours ? <Fragment> <span class="hp-tick" aria-hidden="true">✓</span><span class="sr-only" data-i18n="hero.u_offered">{t("hero.u_offered")}</span></Fragment> : null}</th><td>{pc}</td><td>20–50</td><td>{cr}</td></tr>)}</tbody>
         </table></div>
         <p class="hp-note" data-i18n="hero.u_saffron_note">{t("hero.u_saffron_note")}</p>
         <div class="hp-cols">

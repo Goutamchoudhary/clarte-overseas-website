@@ -482,16 +482,16 @@ export const products: Product[] = [
     drying: DRY.culinary,
   },
   {
-    slug: "saffron", name: "Saffron (Kesar)", category: "culinary-spice-powders",
+    slug: "saffron", name: "Kashmir Mongra Saffron (Kesar)", category: "culinary-spice-powders",
     emoji: "🌸", hsn: "0910 20 10", botanical: "Crocus sativus",
-    tagline: "Dried saffron threads and powder, graded under ISO 3632.",
+    tagline: "GI-tagged Kashmir Mongra saffron, crocin 200+ on an NABL lab report.",
     description:
-      "Saffron is the dried red stigma of the saffron crocus, picked by hand from each flower. It is supplied as whole threads or as powder, graded under ISO 3632 for colouring strength, bitterness and aroma, and packed in light-proof tins for sweets, rice dishes, bakery and drinks.",
-    features: ["Graded under ISO 3632", "Deep red threads", "Threads or powder", "Light-proof packing", "Tested for added colour", F_CUSTOM],
+      "Kashmir saffron is a registered Geographical Indication (GI 635). Mongra is its top grade: only the deep red tips of the stigma, with the yellow style cut away by hand after drying. Every lot is tested by an NABL-accredited lab to ISO 3632, with colouring strength (crocin) of 200 or more, and packed in light-proof tins for sweets, rice dishes, bakery and drinks.",
+    features: ["Kashmir Saffron, GI 635", "Mongra: red stigma tips only", "Crocin ≥ 200, NABL lab report", "Light-proof packing", "Tested for added colour", F_CUSTOM],
     uses: ["Sweets, desserts and dairy", "Biryani and rice dishes", "Bakery, teas and drinks", "Seasoning and spice blends"],
-    grades: ["Food grade", "ISO 3632 category I / II", "Moisture ≤ 12% (threads)", "Tins from 1 g to 1 kg"],
-    forms: ["Threads (filaments)", "Powder"],
-    drying: "Stigmas hand-separated and dried; powder ground from the threads",
+    grades: ["Food grade", "ISO 3632 category I", "Moisture ≤ 12% (threads)", "Tins from 1 g to 1 kg"],
+    forms: ["Mongra threads", "Powder"],
+    drying: "Stigmas hand-separated and dried; yellow style cut away by hand (Mongra); powder ground from the threads",
   },
   {
     slug: "tulsi-powder", name: "Tulsi (Holy Basil) Powder", category: "ayurvedic-herbal-powders",

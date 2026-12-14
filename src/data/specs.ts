@@ -33,6 +33,8 @@ export interface ProductSpec {
   nutrition: Nutrition;
   nutritionNote?: string;      // key nutrients worth highlighting
   packaging?: string;          // overrides the category's packaging (e.g. saffron, sold by the gram)
+  origin?: string;             // overrides "India" (e.g. saffron: Kashmir GI)
+  grade?: string;              // overrides the category's grade label
 }
 
 export interface CategoryDefaults {
@@ -516,19 +518,22 @@ export const productSpecs: Record<string, ProductSpec> = {
     nutritionNote: "Natural capsaicin and carotenoid colour.",
   },
   saffron: {
-    appearance: "Dried stigmas (threads) or fine powder", colour: "Deep red threads; red-orange powder",
+    appearance: "Mongra: red stigma tips only, yellow style removed; or fine powder", colour: "Deep crimson threads; red-orange powder",
     odour: "Characteristic honey-like, hay-like saffron aroma", taste: "Slightly bitter, floral",
     mesh: "Whole threads (filaments) or powder",
     params: [
-      { k: "ISO 3632-1 category", v: "I or II, stated on each lot's COA" },
-      { k: "Picrocrocin, E1% 257 nm", v: "≥ 70 (category I), ≥ 55 (category II)" },
+      { k: "Grade", v: "Mongra (Kashmir Saffron, GI 635)" },
+      { k: "ISO 3632-1 category", v: "I" },
+      { k: "Colouring strength (crocin), E1% 440 nm", v: "≥ 200, on an NABL-accredited lab report for each lot" },
+      { k: "Picrocrocin, E1% 257 nm", v: "≥ 70" },
       { k: "Safranal, E1% 330 nm", v: "20–50" },
-      { k: "Colouring strength (crocin), E1% 440 nm", v: "Measured per lot, stated on the COA" },
       { k: "Moisture (powder)", v: "≤ 10%" },
     ],
     nutrition: { energy: 310, protein: 11.4, fat: 5.9, carb: 65.4, fibre: 3.9, sodium: 148 },
     nutritionNote: "Typical values (USDA FoodData Central, saffron). Used by the gram, so its nutrition matters little; colour, aroma and bitterness are the quality measures.",
     packaging: "Light-proof tins or sealed foil packs, 1 g to 1 kg; retail and private label on request",
+    origin: "India (Kashmir, GI 635)",
+    grade: "Mongra, ISO 3632 category I",
   },
   "kasuri-methi": {
     appearance: "Dried leaves or powder", colour: "Green",

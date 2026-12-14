@@ -259,8 +259,8 @@ function buildProduct(slug: string) {
   header(doc, p.name, `${cat.name}${p.botanical ? "  ·  " + p.botanical : ""}`);
   chipRow(doc, [
     `HSN ${p.hsn}`,
-    cd.gradeLabel,
-    "Origin: India",
+    s.grade ?? cd.gradeLabel,
+    `Origin: ${s.origin ?? "India"}`,
     s.mesh.split("(")[0].trim(),
   ]);
 
@@ -273,8 +273,8 @@ function buildProduct(slug: string) {
     { k: "Botanical name", v: p.botanical || "—" },
     { k: "Category", v: cat.name },
     { k: "HSN code", v: p.hsn },
-    { k: "Country of origin", v: "India" },
-    { k: "Grade", v: cd.gradeLabel },
+    { k: "Country of origin", v: s.origin ?? "India" },
+    { k: "Grade", v: s.grade ?? cd.gradeLabel },
     { k: "Processing", v: p.drying || "Dehydrated" },
     { k: "Available forms", v: p.forms ? p.forms.join(", ") : "Powder" },
   ];
