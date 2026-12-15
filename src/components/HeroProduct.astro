@@ -340,6 +340,7 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
 
     {h.unique === "saffron" && (
       <Fragment>
+        <dl class="hp-facts">{[["f1", "≈ 160,000"], ["f2", "3"], ["f3", null], ["f4", "Pampore"]].map(([n, v]) => <div><dt data-i18n={`hero.u_saffron_${n}`}>{t(`hero.u_saffron_${n}`)}</dt>{v ? <dd>{v}</dd> : <dd data-i18n={`hero.u_saffron_${n}_v`}>{t(`hero.u_saffron_${n}_v`)}</dd>}</div>)}</dl>
         <div class="hp-scroll"><table class="hp-guide hp-guide-plain">
           <thead><tr><th scope="col" data-i18n="hero.k_iso">{t("hero.k_iso")}</th><th scope="col" data-i18n="hero.k_picro">{t("hero.k_picro")}</th><th scope="col" data-i18n="hero.k_safranal">{t("hero.k_safranal")}</th><th scope="col" data-i18n="hero.u_saffron_crocin">{t("hero.u_saffron_crocin")}</th></tr></thead>
           <tbody>{[["I", "≥ 70", "≥ 200", 1], ["II", "≥ 55", "≥ 170", 0], ["III", "≥ 40", "≥ 120", 0]].map(([c, pc, cr, ours]) => <tr><th scope="row">{c}{ours ? <Fragment> <span class="hp-tick" aria-hidden="true">✓</span><span class="sr-only" data-i18n="hero.u_offered">{t("hero.u_offered")}</span></Fragment> : null}</th><td>{pc}</td><td>20–50</td><td>{cr}</td></tr>)}</tbody>
@@ -348,6 +349,10 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
         <div class="hp-cols">
           <div class="hp-panel"><h3 data-i18n="hero.u_saffron_tp">{t("hero.u_saffron_tp")}</h3><p class="hp-note" data-i18n="hero.u_saffron_tp_b">{t("hero.u_saffron_tp_b")}</p></div>
           <div class="hp-panel"><h3 data-i18n="hero.u_saffron_adul">{t("hero.u_saffron_adul")}</h3><ul class="hp-list">{[1, 2, 3].map((n) => <li data-i18n={`hero.u_saffron_a${n}`}>{t(`hero.u_saffron_a${n}`)}</li>)}</ul></div>
+        </div>
+        <div class="hp-cols hp-mt">
+          <div class="hp-panel"><h3 data-i18n="hero.u_saffron_real">{t("hero.u_saffron_real")}</h3><ol class="hp-mini-route hp-checks">{[1, 2, 3, 4].map((n) => <li data-i18n={`hero.u_saffron_r${n}`}>{t(`hero.u_saffron_r${n}`)}</li>)}</ol></div>
+          <div class="hp-panel"><h3 data-i18n="hero.u_saffron_docs">{t("hero.u_saffron_docs")}</h3><ul class="hp-list">{[1, 2, 3, 4].map((n) => <li data-i18n={`hero.u_saffron_d${n}`}>{t(`hero.u_saffron_d${n}`)}</li>)}</ul><p class="hp-note hp-mt" data-i18n="hero.u_saffron_store">{t("hero.u_saffron_store")}</p></div>
         </div>
       </Fragment>
     )}

@@ -65,10 +65,15 @@ const allFaqs = [
   { key: "faq5", q: "How is the product packed for export?", a: "25 kg kraft bags with a food-grade liner as standard. Custom pack sizes, retail packaging and private-label branding are available on request." },
   { key: "faq6", q: "How quickly is an order dispatched after it is confirmed?", a: "Bulk orders are dispatched in 15–21 days from a confirmed order. Ocean transit time on top of that depends on your destination port, and we share an indicative timeline with the quote." },
 ];
-// Saffron is sold by the gram: the bulk-bag packing answer is swapped, and the
-// container-load (faq2) and ocean-transit (faq6) answers are left out.
+// Saffron is sold by the gram: the bulk-bag packing answer is swapped, the
+// container-load (faq2) and ocean-transit (faq6) answers are left out, and two
+// saffron questions (authenticity, storage) are added.
 const faqs = hero?.small
-  ? allFaqs.filter((f) => f.key !== "faq2" && f.key !== "faq6").map((f) => (f.key === "faq5" ? { key: "faq5_small", q: f.q, a: "Light-proof tins or sealed foil packs, from 1 g up to 1 kg, packed inside a carton for air freight. Retail packs and private-label branding are available on request." } : f))
+  ? [
+      ...allFaqs.filter((f) => f.key !== "faq2" && f.key !== "faq6").map((f) => (f.key === "faq5" ? { key: "faq5_small", q: f.q, a: "Light-proof tins or sealed foil packs, from 1 g up to 1 kg, packed inside a carton for air freight. Retail packs and private-label branding are available on request." } : f)),
+      { key: "faq_saf1", q: "How do I know it is genuine Kashmir saffron?", a: "Each pack carries the Kashmir Saffron GI tag (GI 635), and each lot comes with a report from an NABL-accredited lab showing crocin of 200 or more, measured to ISO 3632. The batch number on the pack matches the report." },
+      { key: "faq_saf2", q: "How should saffron be stored?", a: "In its sealed, light-proof tin, somewhere cool and dry. Light and heat fade the colour and aroma, so keep it away from sunlight and stoves. Stored this way it keeps for 24 months." },
+    ]
   : allFaqs;
 
 const DRYING_KEYS: Record<string, string> = {

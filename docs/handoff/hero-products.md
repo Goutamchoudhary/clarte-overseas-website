@@ -64,7 +64,7 @@ Anchor cards show the product photo (`listImage` or `image`). Tamarind has no ph
   - moringa: typical nutrition per 100 g (protein, iron, calcium, fibre, all "typical, COA is the reference") and moringa vs drumstick;
   - tamarind: form picker, now four formats (blocks, paste, concentrate, powder);
   - amchur: green mango to powder;
-  - saffron (Kashmir Mongra, GI 635, owner's choice 14 Dec 2026): ISO 3632 table with crocin (category I ≥ 200 offered; II/III 170/120 from secondary sources), Lachha vs Mongra, and what the NABL lab report sent with every lot covers. Header figure "≥ 200" crocin; origin "Kashmir · GI 635". The spec PDF takes `origin` and `grade` from `specs.ts` when set.
+  - saffron (Kashmir Mongra, GI 635, owner's choice 14 Dec 2026): ISO 3632 table with crocin (category I ≥ 200 offered; II/III 170/120 from secondary sources), Lachha vs Mongra, and what the NABL lab report sent with every lot covers. Threads only (powder dropped 15 Dec 2026). Also: a facts strip (≈ 160,000 flowers per kg, 3 stigmas per flower, Oct–Nov harvest, Pampore), four real-or-fake checks, what is sent with every lot (NABL report, GI tag, batch number, certificate of origin and phytosanitary certificate), storage, and two saffron FAQs (`prod.faq_saf1/2_*`, added in `[product].astro`). Header figure "≥ 200" crocin; origin "Kashmir · GI 635". The spec PDF takes `origin` and `grade` from `specs.ts` when set.
 
   Each section has its own vector (`art`).
 - **Also on the page:** where we ship and why, packing, FAQ, the other anchors, and the sticky enquiry bar.
