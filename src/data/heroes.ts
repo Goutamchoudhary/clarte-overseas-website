@@ -37,6 +37,7 @@ export interface Anchor {
   img: string; // hero vector (vector kit)
   art: string; // purpose-made drawing for the unique section
   tint: string;
+  dark: string; // product colour for the header, "Your spec" card and sticky bar (white text on it)
   origin?: string;
   big: string; bigK: string; // headline figure and its label key
   notEu?: boolean;
@@ -58,7 +59,7 @@ const ETO: Row = { k: "eto", vk: "loq" };
 
 export const anchors: Anchor[] = [
   {
-    slug: "psyllium-husk-powder", group: "core", img: "psyllium-husk-and-powder", art: "psyllium-swell-glass", tint: "#f3ecda",
+    slug: "psyllium-husk-powder", group: "core", img: "psyllium-husk-and-powder", art: "psyllium-swell-glass", tint: "#f3ecda", dark: "#2f2618",
     origin: "Unjha / Sidhpur, Gujarat", big: "99%", bigK: "b_purity", defaultGrade: 2,
     grades: [95, 98, 99].map((n) => ({ id: `husk${n}`, lk: "g_husk", suffix: `${n}%`, key: [r("purity", `${n}%`), r("swelling", "≥ 40 ml/g"), r("lem", "≤ 1.0%"), r("treatment", "@steam"), ETO], more: [r("colour", "@psy_husk_col"), r("taste", "@bland")] }))
       .concat([98, 99].map((n) => ({ id: `powder${n}`, lk: "g_powder", suffix: `${n}%`, key: [r("purity", `${n}%`), r("mesh", "40–100 mesh"), r("swelling", "≥ 40 ml/g"), r("treatment", "@steam"), ETO], more: [r("colour", "@psy_pow_col"), r("taste", "@bland")] }))),
@@ -67,7 +68,7 @@ export const anchors: Anchor[] = [
     part: "part_husk", process: "proc_psy", steril: "steam_never_eto", forms: "forms_psy", shelf: "shelf24", unique: "psyllium",
   },
   {
-    slug: "white-onion-powder", group: "core", img: "white-onion-forms", art: "onion-cut-ladder", tint: "#f7f0da",
+    slug: "white-onion-powder", group: "core", img: "white-onion-forms", art: "onion-cut-ladder", tint: "#f7f0da", dark: "#2c2a24",
     origin: "Mahuva, Gujarat", big: "80–100", bigK: "b_meshpow", defaultGrade: 0,
     grades: [
       { id: "powder", lk: "g_powder", key: [r("mesh", "80–100 mesh"), r("moisture", "≤ 6%"), r("ash", "≤ 5.0%"), r("ain", "≤ 0.5%"), r("so2", "@none_added")], more: [r("colour", "@creamy"), r("taste", "@onion_taste")] },
@@ -79,7 +80,7 @@ export const anchors: Anchor[] = [
     part: "part_bulb", process: "proc_onion", steril: "steam_req", forms: "forms_onion", shelf: "shelf24", unique: "onion",
   },
   {
-    slug: "ashwagandha-powder", group: "botanicals", img: "ashwagandha-root-only", art: "ashwagandha-root-leaf", tint: "#f1e6d3",
+    slug: "ashwagandha-powder", group: "botanicals", img: "ashwagandha-root-only", art: "ashwagandha-root-leaf", tint: "#f1e6d3", dark: "#2e2115",
     origin: "Madhya Pradesh", big: "1.5–2.5%", bigK: "b_withan", notEu: true, defaultGrade: 0,
     grades: ["1.5%", "2.0%", "2.5%"].map((w) => ({ id: `w${w.replace(".", "")}`, lk: "g_withan", suffix: w, key: [r("withan", w), r("leaf", "@root_only"), r("mesh", "80 mesh"), r("treatment", "@steam_req_short"), ETO], more: [r("colour", "@ash_col"), r("taste", "@earthy_bitter")] })),
     ships: [["us", "supp"], ["uk", "supp"], ["au", "native"], ["ca", "native"]],
@@ -87,7 +88,7 @@ export const anchors: Anchor[] = [
     part: "part_root", process: "proc_ash", steril: "steam_req", forms: "forms_ash", shelf: "shelf24", unique: "ashwagandha",
   },
   {
-    slug: "beetroot-powder", group: "botanicals", img: "beetroot-powder-colour", art: "beet-colour-drops", tint: "#f6e3ea",
+    slug: "beetroot-powder", group: "botanicals", img: "beetroot-powder-colour", art: "beet-colour-drops", tint: "#f6e3ea", dark: "#3a1424",
     big: "≤ 6%", bigK: "b_moisture", defaultGrade: 0,
     grades: [{ id: "powder", lk: "g_powder", key: [r("mesh", "60–80 mesh"), r("moisture", "≤ 6%"), r("colour", "@deepred"), r("carrier", "@no_carrier"), ETO], more: [r("taste", "@sweet_earthy")] }],
     ships: [["uae", "colour"], ["uk", "colour"], ["de", "consistent"], ["at", "consistent"]],
@@ -95,7 +96,7 @@ export const anchors: Anchor[] = [
     part: "part_root", process: "proc_beet", steril: "steam_req", forms: "forms_powder", shelf: "shelf1824", unique: "beetroot",
   },
   {
-    slug: "amla-powder", group: "botanicals", img: "amla-gooseberry-powder", art: "amla-drying-trays", tint: "#eef1dc",
+    slug: "amla-powder", group: "botanicals", img: "amla-gooseberry-powder", art: "amla-drying-trays", tint: "#eef1dc", dark: "#2a3013",
     big: "60–80", bigK: "b_mesh", notEu: true, defaultGrade: 0,
     grades: [
       { id: "shade", lk: "g_shade", key: [r("mesh", "60–80 mesh"), r("drying", "@shade_dried"), r("colour", "@amla_light"), r("taste", "@sour_astr"), ETO] },
@@ -106,7 +107,7 @@ export const anchors: Anchor[] = [
     part: "part_amla", process: "proc_amla", steril: "steam_req", forms: "forms_powder", shelf: "shelf1824", unique: "amla",
   },
   {
-    slug: "moringa-powder", group: "botanicals", img: "moringa", art: "moringa-leaf-nutrients", tint: "#e6f0da",
+    slug: "moringa-powder", group: "botanicals", img: "moringa", art: "moringa-leaf-nutrients", tint: "#e6f0da", dark: "#1f3014",
     big: "25–30 g", bigK: "b_protein", defaultGrade: 0,
     grades: [{ id: "powder", lk: "g_leafpow", key: [r("mesh", "80–100 mesh"), r("moisture", "≤ 7%"), r("protein", "25–30 g/100 g"), r("colour", "@deep_green"), ETO], more: [r("taste", "@moringa_taste")] }],
     ships: [["us", "supp"], ["uk", "supp"], ["au", "supp"], ["de", "consistent"]],
@@ -114,7 +115,7 @@ export const anchors: Anchor[] = [
     part: "part_leaf", process: "proc_moringa", steril: "steam_req", forms: "forms_powder", shelf: "shelf1824", unique: "moringa",
   },
   {
-    slug: "tamarind-powder", group: "kitchen", img: "tamarind-pulp-block", art: "tamarind-format-trio", tint: "#f1e4da",
+    slug: "tamarind-powder", group: "kitchen", img: "tamarind-pulp-block", art: "tamarind-format-trio", tint: "#f1e4da", dark: "#3f2216",
     big: "8–12%", bigK: "b_acid_tart", defaultGrade: 0,
     grades: [
       { id: "blocks", lk: "g_blocks", key: [r("format", "@pressed_blocks"), r("acid_tart", "8–12%"), r("colour", "@dark_brown"), r("taste", "@sour_sweet")] },
@@ -127,7 +128,7 @@ export const anchors: Anchor[] = [
     part: "part_tam", process: "proc_tam", steril: "steril_tam", forms: "forms_tam", shelf: "", unique: "tamarind",
   },
   {
-    slug: "amchur-powder", group: "kitchen", img: "amchur-dry-mango", art: "amchur-sun-slices", tint: "#f6eed6",
+    slug: "amchur-powder", group: "kitchen", img: "amchur-dry-mango", art: "amchur-sun-slices", tint: "#f6eed6", dark: "#3a2c08",
     big: "80–100", bigK: "b_meshpow", defaultGrade: 0,
     grades: [
       { id: "powder", lk: "g_fine", key: [r("mesh", "80–100 mesh"), r("acidity", "@acid_high"), r("colour", "@amchur_col"), r("taste", "@green_mango"), ETO] },
@@ -138,7 +139,7 @@ export const anchors: Anchor[] = [
     part: "part_mango", process: "proc_amchur", steril: "steam_req", forms: "forms_amchur", shelf: "shelf1824", unique: "amchur",
   },
   {
-    slug: "saffron", group: "kitchen", img: "saffron-crocus-threads", art: "saffron-iso-grades", tint: "#f8e6d2",
+    slug: "saffron", group: "kitchen", img: "saffron-crocus-threads", art: "saffron-iso-grades", tint: "#f8e6d2", dark: "#2a0b10",
     origin: "Kashmir · GI 635", big: "≥ 200", bigK: "b_crocin", defaultGrade: 0, small: true,
     grades: [
       { id: "mongra", lk: "g_mongra", key: [r("crocin", "≥ 200"), r("lab", "@nabl"), r("picro", "≥ 70"), r("safranal", "20–50"), r("moisture", "≤ 12%")], more: [r("iso", "I"), r("adul", "@adul_tested"), ETO, r("colour", "@saffron_col"), r("taste", "@saffron_taste")] },

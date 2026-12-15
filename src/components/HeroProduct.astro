@@ -43,7 +43,7 @@ const sampleBtn = h.small ? "hero.sample_small" : "hero.sample500";
 const sampleVal = h.small ? "hero.v_sample_small" : "hero.v_sample";
 const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${name} · ${gradeText(g0)}`, "data-hero-product": name, ...(sample ? { "data-is-sample": "true" } : {}) });
 ---
-<div class="hp-detail" data-hero>
+<div class="hp-detail" data-hero style={`--hp-dark:${h.dark}`}>
 <section class="hp-hero hp-hero-detail">
   <div class="j-wrap">
     <nav class="hp-crumb" aria-label="Breadcrumb"><a href="/products" data-i18n="nav.products">Products</a> / <span data-i18n={`hero.grp_${h.group}`}>{t(`hero.grp_${h.group}`)}</span> / <span data-i18n={`hero.${pk}_name`}>{name}</span></nav>
@@ -473,7 +473,7 @@ const enq = (sample = false) => ({ "data-open-enquire": "", "data-product": `${n
 </div>
 </div>
 
-<div class="hp-sticky">
+<div class="hp-sticky" style={`--hp-dark:${h.dark}`}>
   <div class="j-wrap hp-sticky-in">
     <p><span data-i18n={`hero.${pk}_short`}>{short}</span> · {h.grades.map((g, i) => <span data-grade-label={g.id} hidden={i !== h.defaultGrade}><span data-i18n={`hero.${g.lk}`}>{t(`hero.${g.lk}`)}</span>{g.suffix ? ` ${g.suffix}` : ""}</span>)}</p>
     <div class="hp-card-btns">
