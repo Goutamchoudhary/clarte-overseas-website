@@ -1745,3 +1745,9 @@ html.j-route-on .j-stop:nth-of-type(even):not(.on) { transform: translateX(34px)
 /* Moringa colour check (anchor page) */
 [data-version="v3"] .hp-swatches-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 [data-version="v3"] .hp-swatches small { display: block; margin-top: .2rem; text-align: center; font-size: .76rem; line-height: 1.35; color: var(--sub); }
+/* Anchor pages: each product's own dark colour replaces navy in the header,
+   the fade below it, the "Your spec" card and the sticky bar (Dec 2026). */
+[data-version="v3"] .hp-detail .hp-hero, [data-version="v3"] .hp-detail .hp-yours { background: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px) 0 0 / 32px 32px, linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px) 0 0 / 32px 32px, radial-gradient(700px 480px at 82% 20%, rgba(255,255,255,.09), transparent 70%), radial-gradient(520px 340px at 6% 100%, rgba(199,134,28,.2), transparent 70%), var(--hp-dark); }
+[data-version="v3"] .hp-detail .hp-yours { background: radial-gradient(520px 340px at 6% 100%, rgba(199,134,28,.2), transparent 70%), var(--hp-dark); }
+[data-version="v3"] .hp-detail .hp-dawn { background: linear-gradient(180deg, var(--hp-dark) 0%, color-mix(in srgb, var(--hp-dark) 55%, transparent) 35%, rgba(251,249,244,0) 100%); }
+[data-version="v3"] .hp-sticky[style*="--hp-dark"] { background: var(--hp-dark); }
