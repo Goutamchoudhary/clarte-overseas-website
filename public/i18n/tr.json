@@ -2539,5 +2539,23 @@
   "prod.faq_saf1_q": "Gerçek Keşmir safranı olduğunu nasıl anlarım?",
   "prod.faq_saf1_a": "Her pakette Kashmir Saffron GI etiketi (GI 635) bulunur ve her parti, ISO 3632'ye göre ölçülmüş 200 veya üzeri krosin gösteren NABL akrediteli bir laboratuvarın raporuyla gelir. Paketteki parti numarası raporla eşleşir.",
   "prod.faq_saf2_q": "Safran nasıl saklanmalı?",
-  "prod.faq_saf2_a": "Kapalı, ışık geçirmez tenekesinde, serin ve kuru bir yerde. Işık ve ısı rengi ve aromayı soldurur; güneşten ve ocaktan uzak tutun. Böyle saklandığında 24 ay dayanır."
+  "prod.faq_saf2_a": "Kapalı, ışık geçirmez tenekesinde, serin ve kuru bir yerde. Işık ve ısı rengi ve aromayı soldurur; güneşten ve ocaktan uzak tutun. Böyle saklandığında 24 ay dayanır.",
+
+  "hero.u_moringa_f1": "kapsül ve içecek karışımları için yeterince ince, tanesiz",
+  "hero.u_moringa_f2": "nem; toz torbada dağınık ve yeşil kalır",
+  "hero.u_moringa_f3": "raf ömrü; astarlı, kapalı torbada, serin ve kuru yerde",
+  "hero.u_moringa_col": "Önce renge bakın",
+  "hero.u_moringa_c1": "Parlak yeşil",
+  "hero.u_moringa_c1_d": "Taze yaprak, gölgede kurutulmuş",
+  "hero.u_moringa_c2": "Zeytin yeşili",
+  "hero.u_moringa_c2_d": "Güneşte kurutulmuş ya da fazla ısınmış",
+  "hero.u_moringa_c3": "Sarımsı kahverengi",
+  "hero.u_moringa_c3_d": "Eski stok ya da sapları da öğütülmüş",
+  "hero.u_moringa_col_note": "Spesifikasyon parlak ile koyu yeşil arasını ister. Numuneyi mevcut tedarikinizle yan yana karşılaştırın.",
+  "hero.u_moringa_route": "Yapraktan toza",
+  "hero.u_moringa_s1": "Yapraklar saplardan ayrılır",
+  "hero.u_moringa_s2": "Temiz suyla yıkanır",
+  "hero.u_moringa_s3": "Gölgede kurutulur",
+  "hero.u_moringa_s4": "Öğütülür ve 80–100 mesh elenir",
+  "hero.u_moringa_s5": "Test edilir ve paketlenir; buharla sterilizasyon talebe göre"
 }

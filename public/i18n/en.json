@@ -2542,5 +2542,23 @@
   "prod.faq_saf1_q": "How do I know it is genuine Kashmir saffron?",
   "prod.faq_saf1_a": "Each pack carries the Kashmir Saffron GI tag (GI 635), and each lot comes with a report from an NABL-accredited lab showing crocin of 200 or more, measured to ISO 3632. The batch number on the pack matches the report.",
   "prod.faq_saf2_q": "How should saffron be stored?",
-  "prod.faq_saf2_a": "In its sealed, light-proof tin, somewhere cool and dry. Light and heat fade the colour and aroma, so keep it away from sunlight and stoves. Stored this way it keeps for 24 months."
+  "prod.faq_saf2_a": "In its sealed, light-proof tin, somewhere cool and dry. Light and heat fade the colour and aroma, so keep it away from sunlight and stoves. Stored this way it keeps for 24 months.",
+
+  "hero.u_moringa_f1": "fine enough for capsules and drink mixes, with no grit",
+  "hero.u_moringa_f2": "moisture, so the powder stays loose and green in the bag",
+  "hero.u_moringa_f3": "shelf life in a sealed, lined bag kept cool and dry",
+  "hero.u_moringa_col": "Read the colour first",
+  "hero.u_moringa_c1": "Bright green",
+  "hero.u_moringa_c1_d": "Fresh leaf, dried in the shade",
+  "hero.u_moringa_c2": "Olive",
+  "hero.u_moringa_c2_d": "Sun-dried or overheated",
+  "hero.u_moringa_c3": "Yellow-brown",
+  "hero.u_moringa_c3_d": "Old stock, or stems milled in",
+  "hero.u_moringa_col_note": "The spec calls for bright to deep green. Compare a sample side by side with your current supply.",
+  "hero.u_moringa_route": "From leaf to powder",
+  "hero.u_moringa_s1": "Leaves stripped from the stems",
+  "hero.u_moringa_s2": "Washed in clean water",
+  "hero.u_moringa_s3": "Dried in the shade",
+  "hero.u_moringa_s4": "Milled and sieved to 80–100 mesh",
+  "hero.u_moringa_s5": "Tested and packed; steam sterilisation on request"
 }

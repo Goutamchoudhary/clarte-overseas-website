@@ -2539,5 +2539,23 @@
   "prod.faq_saf1_q": "Come so che è autentico zafferano del Kashmir?",
   "prod.faq_saf1_a": "Ogni confezione porta il marchio GI Kashmir Saffron (GI 635) e ogni lotto è accompagnato dal rapporto di un laboratorio accreditato NABL con crocina pari o superiore a 200, misurata secondo ISO 3632. Il numero di lotto sulla confezione corrisponde al rapporto.",
   "prod.faq_saf2_q": "Come va conservato lo zafferano?",
-  "prod.faq_saf2_a": "Nella sua latta chiusa e schermata, in un luogo fresco e asciutto. Luce e calore sbiadiscono colore e aroma, quindi tenetelo lontano dal sole e dai fornelli. Così si conserva 24 mesi."
+  "prod.faq_saf2_a": "Nella sua latta chiusa e schermata, in un luogo fresco e asciutto. Luce e calore sbiadiscono colore e aroma, quindi tenetelo lontano dal sole e dai fornelli. Così si conserva 24 mesi.",
+
+  "hero.u_moringa_f1": "abbastanza fine per capsule e miscele per bevande, senza granuli",
+  "hero.u_moringa_f2": "di umidità, così la polvere resta sciolta e verde nel sacco",
+  "hero.u_moringa_f3": "di conservazione in sacco foderato e chiuso, in luogo fresco e asciutto",
+  "hero.u_moringa_col": "Prima di tutto, il colore",
+  "hero.u_moringa_c1": "Verde brillante",
+  "hero.u_moringa_c1_d": "Foglia fresca, essiccata all'ombra",
+  "hero.u_moringa_c2": "Oliva",
+  "hero.u_moringa_c2_d": "Essiccata al sole o surriscaldata",
+  "hero.u_moringa_c3": "Giallo-bruno",
+  "hero.u_moringa_c3_d": "Merce vecchia, o steli macinati insieme",
+  "hero.u_moringa_col_note": "La specifica richiede un verde da brillante a intenso. Confronta un campione con la tua fornitura attuale.",
+  "hero.u_moringa_route": "Dalla foglia alla polvere",
+  "hero.u_moringa_s1": "Foglie staccate dagli steli",
+  "hero.u_moringa_s2": "Lavate in acqua pulita",
+  "hero.u_moringa_s3": "Essiccate all'ombra",
+  "hero.u_moringa_s4": "Macinate e setacciate a 80–100 mesh",
+  "hero.u_moringa_s5": "Analizzato e confezionato; sterilizzazione a vapore su richiesta"
 }

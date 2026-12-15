@@ -2539,5 +2539,23 @@
   "prod.faq_saf1_q": "Comment savoir qu'il s'agit d'un vrai safran du Cachemire ?",
   "prod.faq_saf1_a": "Chaque emballage porte le label GI Kashmir Saffron (GI 635), et chaque lot est accompagné du rapport d'un laboratoire accrédité NABL indiquant une crocine de 200 ou plus, mesurée selon l'ISO 3632. Le numéro de lot sur l'emballage correspond au rapport.",
   "prod.faq_saf2_q": "Comment conserver le safran ?",
-  "prod.faq_saf2_a": "Dans sa boîte fermée et opaque, au frais et au sec. La lumière et la chaleur ternissent la couleur et l'arôme : tenez-le loin du soleil et des fourneaux. Ainsi, il se garde 24 mois."
+  "prod.faq_saf2_a": "Dans sa boîte fermée et opaque, au frais et au sec. La lumière et la chaleur ternissent la couleur et l'arôme : tenez-le loin du soleil et des fourneaux. Ainsi, il se garde 24 mois.",
+
+  "hero.u_moringa_f1": "assez fin pour les gélules et les mélanges à boire, sans grains",
+  "hero.u_moringa_f2": "d'humidité, pour que la poudre reste fluide et verte dans le sac",
+  "hero.u_moringa_f3": "de conservation en sac doublé et fermé, au frais et au sec",
+  "hero.u_moringa_col": "D'abord, la couleur",
+  "hero.u_moringa_c1": "Vert vif",
+  "hero.u_moringa_c1_d": "Feuille fraîche, séchée à l'ombre",
+  "hero.u_moringa_c2": "Olive",
+  "hero.u_moringa_c2_d": "Séchée au soleil ou surchauffée",
+  "hero.u_moringa_c3": "Brun jaunâtre",
+  "hero.u_moringa_c3_d": "Vieux stock, ou tiges broyées avec",
+  "hero.u_moringa_col_note": "La spécification demande un vert vif à profond. Comparez un échantillon avec votre approvisionnement actuel.",
+  "hero.u_moringa_route": "De la feuille à la poudre",
+  "hero.u_moringa_s1": "Feuilles détachées des tiges",
+  "hero.u_moringa_s2": "Lavées à l'eau propre",
+  "hero.u_moringa_s3": "Séchées à l'ombre",
+  "hero.u_moringa_s4": "Broyées et tamisées à 80–100 mesh",
+  "hero.u_moringa_s5": "Analysé et emballé ; stérilisation à la vapeur sur demande"
 }

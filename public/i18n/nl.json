@@ -2539,5 +2539,23 @@
   "prod.faq_saf1_q": "Hoe weet ik dat het echte Kasjmir-saffraan is?",
   "prod.faq_saf1_a": "Elke verpakking draagt het GI-label Kashmir Saffron (GI 635), en bij elke partij hoort een rapport van een NABL-geaccrediteerd lab met crocine van 200 of meer, gemeten volgens ISO 3632. Het batchnummer op de verpakking komt overeen met het rapport.",
   "prod.faq_saf2_q": "Hoe bewaar je saffraan?",
-  "prod.faq_saf2_a": "In het gesloten, lichtdichte blik, op een koele, droge plek. Licht en warmte laten kleur en aroma verbleken, dus houd het uit de zon en weg van het fornuis. Zo bewaard blijft het 24 maanden goed."
+  "prod.faq_saf2_a": "In het gesloten, lichtdichte blik, op een koele, droge plek. Licht en warmte laten kleur en aroma verbleken, dus houd het uit de zon en weg van het fornuis. Zo bewaard blijft het 24 maanden goed.",
+
+  "hero.u_moringa_f1": "fijn genoeg voor capsules en drankmixen, zonder korrels",
+  "hero.u_moringa_f2": "vocht, zodat het poeder los en groen blijft in de zak",
+  "hero.u_moringa_f3": "houdbaarheid in een gesloten zak met binnenzak, koel en droog bewaard",
+  "hero.u_moringa_col": "Kijk eerst naar de kleur",
+  "hero.u_moringa_c1": "Heldergroen",
+  "hero.u_moringa_c1_d": "Vers blad, in de schaduw gedroogd",
+  "hero.u_moringa_c2": "Olijfgroen",
+  "hero.u_moringa_c2_d": "In de zon gedroogd of te heet geworden",
+  "hero.u_moringa_c3": "Geelbruin",
+  "hero.u_moringa_c3_d": "Oude voorraad, of stelen meegemalen",
+  "hero.u_moringa_col_note": "De specificatie vraagt helder- tot diepgroen. Vergelijk een monster naast uw huidige levering.",
+  "hero.u_moringa_route": "Van blad tot poeder",
+  "hero.u_moringa_s1": "Bladeren van de stelen gestript",
+  "hero.u_moringa_s2": "Gewassen in schoon water",
+  "hero.u_moringa_s3": "In de schaduw gedroogd",
+  "hero.u_moringa_s4": "Gemalen en gezeefd tot 80–100 mesh",
+  "hero.u_moringa_s5": "Getest en verpakt; stoomsterilisatie op aanvraag"
 }

@@ -2539,5 +2539,23 @@
   "prod.faq_saf1_q": "진짜 카슈미르 사프란인지 어떻게 알 수 있나요?",
   "prod.faq_saf1_a": "모든 포장에 Kashmir Saffron GI 태그(GI 635)가 붙어 있고, 모든 로트에는 ISO 3632로 측정한 크로신 200 이상을 보여주는 NABL 인증 시험소 보고서가 함께 옵니다. 포장의 배치 번호는 보고서와 일치합니다.",
   "prod.faq_saf2_q": "사프란은 어떻게 보관해야 하나요?",
-  "prod.faq_saf2_a": "밀봉된 차광 캔 그대로 서늘하고 건조한 곳에 두세요. 빛과 열에 색과 향이 바래므로 햇빛과 가스레인지에서 멀리 두세요. 이렇게 보관하면 24개월 유지됩니다."
+  "prod.faq_saf2_a": "밀봉된 차광 캔 그대로 서늘하고 건조한 곳에 두세요. 빛과 열에 색과 향이 바래므로 햇빛과 가스레인지에서 멀리 두세요. 이렇게 보관하면 24개월 유지됩니다.",
+
+  "hero.u_moringa_f1": "캡슐과 음료 믹스에 쓸 만큼 고와 거친 입자가 없음",
+  "hero.u_moringa_f2": "수분으로, 포대 안에서도 뭉치지 않고 녹색을 유지",
+  "hero.u_moringa_f3": "유통기한(내포장 밀봉 포대, 서늘하고 건조한 곳 보관)",
+  "hero.u_moringa_col": "먼저 색을 보세요",
+  "hero.u_moringa_c1": "선명한 녹색",
+  "hero.u_moringa_c1_d": "신선한 잎을 그늘에서 건조",
+  "hero.u_moringa_c2": "올리브색",
+  "hero.u_moringa_c2_d": "햇볕 건조 또는 과열",
+  "hero.u_moringa_c3": "황갈색",
+  "hero.u_moringa_c3_d": "오래된 재고이거나 줄기가 섞여 분쇄됨",
+  "hero.u_moringa_col_note": "규격은 선명한 녹색에서 짙은 녹색입니다. 샘플을 지금 쓰는 제품과 나란히 비교해 보세요.",
+  "hero.u_moringa_route": "잎에서 분말까지",
+  "hero.u_moringa_s1": "줄기에서 잎을 훑어냄",
+  "hero.u_moringa_s2": "깨끗한 물로 세척",
+  "hero.u_moringa_s3": "그늘에서 건조",
+  "hero.u_moringa_s4": "분쇄 후 80–100메시로 체질",
+  "hero.u_moringa_s5": "검사 후 포장, 증기 살균은 요청 시"
 }

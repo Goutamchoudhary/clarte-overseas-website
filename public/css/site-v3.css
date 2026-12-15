@@ -1742,3 +1742,6 @@ html.j-route-on .j-stop:nth-of-type(even):not(.on) { transform: translateX(34px)
 [data-version="v3"] .hp-facts dd { margin: 0; font: 800 1.5rem/1.15 var(--font-head); color: #8a5a0f; font-variant-numeric: tabular-nums; }
 [data-version="v3"] .hp-facts dt { font-size: .88rem; line-height: 1.45; color: var(--sub); }
 [data-version="v3"] .hp-checks li { align-items: flex-start; font-weight: 500; line-height: 1.5; }
+/* Moringa colour check (anchor page) */
+[data-version="v3"] .hp-swatches-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+[data-version="v3"] .hp-swatches small { display: block; margin-top: .2rem; text-align: center; font-size: .76rem; line-height: 1.35; color: var(--sub); }
