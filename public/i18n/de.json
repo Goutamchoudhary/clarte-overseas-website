@@ -2539,5 +2539,23 @@
   "prod.faq_saf1_q": "Woran erkenne ich echten Kaschmir-Safran?",
   "prod.faq_saf1_a": "Jede Packung trägt das GI-Siegel „Kashmir Saffron“ (GI 635), und jeder Charge liegt der Bericht eines NABL-akkreditierten Labors bei, der Crocin von 200 oder mehr nach ISO 3632 ausweist. Die Chargennummer auf der Packung entspricht dem Bericht.",
   "prod.faq_saf2_q": "Wie sollte Safran gelagert werden?",
-  "prod.faq_saf2_a": "In der verschlossenen, lichtdichten Dose an einem kühlen, trockenen Ort. Licht und Wärme lassen Farbe und Aroma verblassen, also fern von Sonne und Herd halten. So gelagert hält er 24 Monate."
+  "prod.faq_saf2_a": "In der verschlossenen, lichtdichten Dose an einem kühlen, trockenen Ort. Licht und Wärme lassen Farbe und Aroma verblassen, also fern von Sonne und Herd halten. So gelagert hält er 24 Monate.",
+
+  "hero.u_moringa_f1": "fein genug für Kapseln und Getränkemischungen, ohne Körnung",
+  "hero.u_moringa_f2": "Feuchte, damit das Pulver im Sack locker und grün bleibt",
+  "hero.u_moringa_f3": "Haltbarkeit im verschlossenen Sack mit Innenbeutel, kühl und trocken gelagert",
+  "hero.u_moringa_col": "Zuerst auf die Farbe achten",
+  "hero.u_moringa_c1": "Hellgrün",
+  "hero.u_moringa_c1_d": "Frisches Blatt, im Schatten getrocknet",
+  "hero.u_moringa_c2": "Oliv",
+  "hero.u_moringa_c2_d": "In der Sonne getrocknet oder überhitzt",
+  "hero.u_moringa_c3": "Gelbbraun",
+  "hero.u_moringa_c3_d": "Alte Ware, oder Stängel mitgemahlen",
+  "hero.u_moringa_col_note": "Die Spezifikation verlangt hell- bis dunkelgrün. Vergleichen Sie ein Muster direkt mit Ihrer jetzigen Ware.",
+  "hero.u_moringa_route": "Vom Blatt zum Pulver",
+  "hero.u_moringa_s1": "Blätter von den Stängeln gestreift",
+  "hero.u_moringa_s2": "In sauberem Wasser gewaschen",
+  "hero.u_moringa_s3": "Im Schatten getrocknet",
+  "hero.u_moringa_s4": "Gemahlen und auf 80–100 mesh gesiebt",
+  "hero.u_moringa_s5": "Geprüft und verpackt; Dampfsterilisation auf Anfrage"
 }

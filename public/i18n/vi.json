@@ -2539,5 +2539,23 @@
   "prod.faq_saf1_q": "Làm sao biết đây là nghệ tây Kashmir thật?",
   "prod.faq_saf1_a": "Mỗi gói có tem GI Kashmir Saffron (GI 635), và mỗi lô kèm báo cáo của phòng thí nghiệm đạt chuẩn NABL cho thấy crocin từ 200 trở lên, đo theo ISO 3632. Số lô trên gói khớp với báo cáo.",
   "prod.faq_saf2_q": "Nên bảo quản nghệ tây thế nào?",
-  "prod.faq_saf2_a": "Trong hộp kín sáng, đậy chặt, ở nơi mát và khô. Ánh sáng và nhiệt làm phai màu và hương, nên tránh nắng và bếp. Bảo quản như vậy dùng được 24 tháng."
+  "prod.faq_saf2_a": "Trong hộp kín sáng, đậy chặt, ở nơi mát và khô. Ánh sáng và nhiệt làm phai màu và hương, nên tránh nắng và bếp. Bảo quản như vậy dùng được 24 tháng.",
+
+  "hero.u_moringa_f1": "đủ mịn cho viên nang và hỗn hợp đồ uống, không lợn cợn",
+  "hero.u_moringa_f2": "độ ẩm, nên bột luôn tơi và giữ màu xanh trong bao",
+  "hero.u_moringa_f3": "hạn dùng trong bao có lớp lót, kín, để nơi khô mát",
+  "hero.u_moringa_col": "Xem màu trước tiên",
+  "hero.u_moringa_c1": "Xanh tươi",
+  "hero.u_moringa_c1_d": "Lá tươi, phơi trong bóng râm",
+  "hero.u_moringa_c2": "Xanh ô liu",
+  "hero.u_moringa_c2_d": "Phơi nắng hoặc bị quá nhiệt",
+  "hero.u_moringa_c3": "Vàng nâu",
+  "hero.u_moringa_c3_d": "Hàng cũ, hoặc xay lẫn cả cuống",
+  "hero.u_moringa_col_note": "Quy cách yêu cầu màu xanh tươi đến xanh đậm. Hãy đặt mẫu cạnh hàng bạn đang dùng để so sánh.",
+  "hero.u_moringa_route": "Từ lá thành bột",
+  "hero.u_moringa_s1": "Tuốt lá khỏi cuống",
+  "hero.u_moringa_s2": "Rửa bằng nước sạch",
+  "hero.u_moringa_s3": "Phơi trong bóng râm",
+  "hero.u_moringa_s4": "Xay và rây đạt 80–100 mesh",
+  "hero.u_moringa_s5": "Kiểm nghiệm và đóng gói; tiệt trùng bằng hơi nước theo yêu cầu"
 }

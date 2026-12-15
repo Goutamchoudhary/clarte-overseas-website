@@ -2539,5 +2539,23 @@
   "prod.faq_saf1_q": "¿Cómo sé que es auténtico azafrán de Cachemira?",
   "prod.faq_saf1_a": "Cada envase lleva el sello GI de Kashmir Saffron (GI 635) y cada lote incluye un informe de un laboratorio acreditado por NABL con crocina de 200 o más, medida según ISO 3632. El número de lote del envase coincide con el informe.",
   "prod.faq_saf2_q": "¿Cómo se debe conservar el azafrán?",
-  "prod.faq_saf2_a": "En su lata cerrada y opaca, en un lugar fresco y seco. La luz y el calor apagan el color y el aroma, así que manténgalo lejos del sol y de los fogones. Así se conserva 24 meses."
+  "prod.faq_saf2_a": "En su lata cerrada y opaca, en un lugar fresco y seco. La luz y el calor apagan el color y el aroma, así que manténgalo lejos del sol y de los fogones. Así se conserva 24 meses.",
+
+  "hero.u_moringa_f1": "lo bastante fino para cápsulas y mezclas de bebidas, sin arenilla",
+  "hero.u_moringa_f2": "de humedad, para que el polvo siga suelto y verde en el saco",
+  "hero.u_moringa_f3": "de vida útil en saco forrado y cerrado, en lugar fresco y seco",
+  "hero.u_moringa_col": "Primero, el color",
+  "hero.u_moringa_c1": "Verde vivo",
+  "hero.u_moringa_c1_d": "Hoja fresca, secada a la sombra",
+  "hero.u_moringa_c2": "Oliva",
+  "hero.u_moringa_c2_d": "Secada al sol o sobrecalentada",
+  "hero.u_moringa_c3": "Pardo amarillento",
+  "hero.u_moringa_c3_d": "Stock viejo, o tallos molidos con la hoja",
+  "hero.u_moringa_col_note": "La especificación pide verde vivo a intenso. Compare una muestra junto a su suministro actual.",
+  "hero.u_moringa_route": "De la hoja al polvo",
+  "hero.u_moringa_s1": "Las hojas se separan de los tallos",
+  "hero.u_moringa_s2": "Lavadas con agua limpia",
+  "hero.u_moringa_s3": "Secadas a la sombra",
+  "hero.u_moringa_s4": "Molidas y tamizadas a 80–100 mesh",
+  "hero.u_moringa_s5": "Analizado y envasado; esterilización por vapor bajo pedido"
 }

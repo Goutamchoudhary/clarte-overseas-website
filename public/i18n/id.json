@@ -2539,5 +2539,23 @@
   "prod.faq_saf1_q": "Bagaimana saya tahu ini saffron Kashmir asli?",
   "prod.faq_saf1_a": "Setiap kemasan berlabel GI Kashmir Saffron (GI 635), dan setiap lot disertai laporan dari lab terakreditasi NABL yang menunjukkan crocin 200 atau lebih, diukur menurut ISO 3632. Nomor batch pada kemasan sesuai dengan laporannya.",
   "prod.faq_saf2_q": "Bagaimana cara menyimpan saffron?",
-  "prod.faq_saf2_a": "Dalam kalengnya yang tertutup dan kedap cahaya, di tempat sejuk dan kering. Cahaya dan panas memudarkan warna dan aroma, jadi jauhkan dari sinar matahari dan kompor. Disimpan begini, tahan 24 bulan."
+  "prod.faq_saf2_a": "Dalam kalengnya yang tertutup dan kedap cahaya, di tempat sejuk dan kering. Cahaya dan panas memudarkan warna dan aroma, jadi jauhkan dari sinar matahari dan kompor. Disimpan begini, tahan 24 bulan.",
+
+  "hero.u_moringa_f1": "cukup halus untuk kapsul dan campuran minuman, tanpa butiran kasar",
+  "hero.u_moringa_f2": "kadar air, agar bubuk tetap gembur dan hijau di dalam karung",
+  "hero.u_moringa_f3": "masa simpan dalam karung berlapis yang tertutup, di tempat sejuk dan kering",
+  "hero.u_moringa_col": "Lihat warnanya dulu",
+  "hero.u_moringa_c1": "Hijau cerah",
+  "hero.u_moringa_c1_d": "Daun segar, dikeringkan di tempat teduh",
+  "hero.u_moringa_c2": "Hijau zaitun",
+  "hero.u_moringa_c2_d": "Dijemur di bawah matahari atau terlalu panas",
+  "hero.u_moringa_c3": "Kuning kecokelatan",
+  "hero.u_moringa_c3_d": "Stok lama, atau batang ikut digiling",
+  "hero.u_moringa_col_note": "Spesifikasinya hijau cerah hingga tua. Bandingkan sampel berdampingan dengan pasokan Anda saat ini.",
+  "hero.u_moringa_route": "Dari daun menjadi bubuk",
+  "hero.u_moringa_s1": "Daun dipisahkan dari batangnya",
+  "hero.u_moringa_s2": "Dicuci dengan air bersih",
+  "hero.u_moringa_s3": "Dikeringkan di tempat teduh",
+  "hero.u_moringa_s4": "Digiling dan diayak hingga 80–100 mesh",
+  "hero.u_moringa_s5": "Diuji dan dikemas; sterilisasi uap atas permintaan"
 }

@@ -3416,5 +3416,23 @@
   "prod.faq_saf1_q": "如何确认是正宗的克什米尔藏红花？",
   "prod.faq_saf1_a": "每包均贴有Kashmir Saffron地理标志标签（GI 635），每批附NABL认可实验室按ISO 3632测定的报告，藏红花素不低于200。包装上的批号与报告一致。",
   "prod.faq_saf2_q": "藏红花应如何保存？",
-  "prod.faq_saf2_a": "保存在密封避光罐中，置于阴凉干燥处。光照和高温会使颜色和香气减退，请远离阳光和炉灶。如此保存可存放24个月。"
+  "prod.faq_saf2_a": "保存在密封避光罐中，置于阴凉干燥处。光照和高温会使颜色和香气减退，请远离阳光和炉灶。如此保存可存放24个月。",
+
+  "hero.u_moringa_f1": "细度适合胶囊和饮品冲剂，无颗粒感",
+  "hero.u_moringa_f2": "水分，粉末在袋中保持松散、颜色翠绿",
+  "hero.u_moringa_f3": "保质期（内衬密封袋，阴凉干燥处存放）",
+  "hero.u_moringa_col": "先看颜色",
+  "hero.u_moringa_c1": "翠绿",
+  "hero.u_moringa_c1_d": "鲜叶，阴干",
+  "hero.u_moringa_c2": "橄榄色",
+  "hero.u_moringa_c2_d": "日晒或过热",
+  "hero.u_moringa_c3": "黄褐色",
+  "hero.u_moringa_c3_d": "陈货，或混入茎梗研磨",
+  "hero.u_moringa_col_note": "规格要求翠绿至深绿。请把样品与您现在的货并排比较。",
+  "hero.u_moringa_route": "从叶到粉",
+  "hero.u_moringa_s1": "从茎上摘下叶片",
+  "hero.u_moringa_s2": "清水洗净",
+  "hero.u_moringa_s3": "阴干",
+  "hero.u_moringa_s4": "研磨并过筛至80–100目",
+  "hero.u_moringa_s5": "检测后包装，可按需蒸汽灭菌"
 }

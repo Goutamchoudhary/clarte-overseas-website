@@ -2539,5 +2539,23 @@
   "prod.faq_saf1_q": "Hur vet jag att det är äkta kashmirsaffran?",
   "prod.faq_saf1_a": "Varje förpackning bär GI-märkningen Kashmir Saffron (GI 635), och varje parti har en rapport från ett NABL-ackrediterat labb som visar crocin på 200 eller mer, mätt enligt ISO 3632. Batchnumret på förpackningen stämmer med rapporten.",
   "prod.faq_saf2_q": "Hur ska saffran förvaras?",
-  "prod.faq_saf2_a": "I den förseglade, ljustäta burken, svalt och torrt. Ljus och värme bleker färg och arom, så håll den borta från solljus och spis. Förvarad så håller den i 24 månader."
+  "prod.faq_saf2_a": "I den förseglade, ljustäta burken, svalt och torrt. Ljus och värme bleker färg och arom, så håll den borta från solljus och spis. Förvarad så håller den i 24 månader.",
+
+  "hero.u_moringa_f1": "fint nog för kapslar och drinkmixer, utan gryn",
+  "hero.u_moringa_f2": "fukt, så att pulvret håller sig löst och grönt i säcken",
+  "hero.u_moringa_f3": "hållbarhet i förseglad säck med innerpåse, svalt och torrt",
+  "hero.u_moringa_col": "Titta först på färgen",
+  "hero.u_moringa_c1": "Klargrön",
+  "hero.u_moringa_c1_d": "Färska blad, torkade i skugga",
+  "hero.u_moringa_c2": "Olivgrön",
+  "hero.u_moringa_c2_d": "Soltorkad eller överhettad",
+  "hero.u_moringa_c3": "Gulbrun",
+  "hero.u_moringa_c3_d": "Gammalt lager, eller stjälkar malda med",
+  "hero.u_moringa_col_note": "Specifikationen anger klar- till djupgrön. Jämför ett prov sida vid sida med er nuvarande vara.",
+  "hero.u_moringa_route": "Från blad till pulver",
+  "hero.u_moringa_s1": "Bladen repas av stjälkarna",
+  "hero.u_moringa_s2": "Tvättade i rent vatten",
+  "hero.u_moringa_s3": "Torkade i skugga",
+  "hero.u_moringa_s4": "Malda och siktade till 80–100 mesh",
+  "hero.u_moringa_s5": "Testat och packat; ångsterilisering på begäran"
 }
