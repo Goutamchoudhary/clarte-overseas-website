@@ -142,7 +142,6 @@ export const anchors: Anchor[] = [
     origin: "Kashmir · GI 635", big: "≥ 200", bigK: "b_crocin", defaultGrade: 0, small: true,
     grades: [
       { id: "mongra", lk: "g_mongra", key: [r("crocin", "≥ 200"), r("lab", "@nabl"), r("picro", "≥ 70"), r("safranal", "20–50"), r("moisture", "≤ 12%")], more: [r("iso", "I"), r("adul", "@adul_tested"), ETO, r("colour", "@saffron_col"), r("taste", "@saffron_taste")] },
-      { id: "powder", lk: "g_powder", key: [r("crocin", "≥ 200"), r("lab", "@nabl"), r("moisture", "≤ 10%"), r("adul", "@adul_tested"), ETO], more: [r("iso", "I"), r("colour", "@saffron_pow_col"), r("taste", "@saffron_taste")] },
     ],
     ships: [["uae", "diaspora"], ["sa", "diaspora"], ["uk", "indfs"], ["us", "indfs"], ["ca", "indfs"]],
     apps: 3, packing: ["p_saffron", "p_retail_req"],

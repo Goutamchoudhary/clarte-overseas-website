@@ -518,16 +518,15 @@ export const productSpecs: Record<string, ProductSpec> = {
     nutritionNote: "Natural capsaicin and carotenoid colour.",
   },
   saffron: {
-    appearance: "Mongra: red stigma tips only, yellow style removed; or fine powder", colour: "Deep crimson threads; red-orange powder",
+    appearance: "Mongra: red stigma tips only, yellow style removed", colour: "Deep crimson threads",
     odour: "Characteristic honey-like, hay-like saffron aroma", taste: "Slightly bitter, floral",
-    mesh: "Whole threads (filaments) or powder",
+    mesh: "Whole threads (filaments)",
     params: [
       { k: "Grade", v: "Mongra (Kashmir Saffron, GI 635)" },
       { k: "ISO 3632-1 category", v: "I" },
       { k: "Colouring strength (crocin), E1% 440 nm", v: "≥ 200, on an NABL-accredited lab report for each lot" },
       { k: "Picrocrocin, E1% 257 nm", v: "≥ 70" },
       { k: "Safranal, E1% 330 nm", v: "20–50" },
-      { k: "Moisture (powder)", v: "≤ 10%" },
     ],
     nutrition: { energy: 310, protein: 11.4, fat: 5.9, carb: 65.4, fibre: 3.9, sodium: 148 },
     nutritionNote: "Typical values (USDA FoodData Central, saffron). Used by the gram, so its nutrition matters little; colour, aroma and bitterness are the quality measures.",

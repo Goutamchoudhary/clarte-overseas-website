@@ -490,8 +490,8 @@ export const products: Product[] = [
     features: ["Kashmir Saffron, GI 635", "Mongra: red stigma tips only", "Crocin ≥ 200, NABL lab report", "Light-proof packing", "Tested for added colour", F_CUSTOM],
     uses: ["Sweets, desserts and dairy", "Biryani and rice dishes", "Bakery, teas and drinks", "Seasoning and spice blends"],
     grades: ["Food grade", "ISO 3632 category I", "Moisture ≤ 12% (threads)", "Tins from 1 g to 1 kg"],
-    forms: ["Mongra threads", "Powder"],
-    drying: "Stigmas hand-separated and dried; yellow style cut away by hand (Mongra); powder ground from the threads",
+    forms: ["Mongra threads"],
+    drying: "Stigmas hand-separated and dried; yellow style cut away by hand (Mongra)",
   },
   {
     slug: "tulsi-powder", name: "Tulsi (Holy Basil) Powder", category: "ayurvedic-herbal-powders",
