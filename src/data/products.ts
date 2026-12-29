@@ -236,7 +236,8 @@ export const products: Product[] = [
   },
   {
     slug: "tamarind-powder", name: "Tamarind Pulp & Powder", category: "fruit-powders",
-    image: "/assets/img/products/tamarind-powder.webp", emoji: "🟤", hsn: "0813 40 90", botanical: "Tamarindus indica",
+    image: "/assets/img/products/tamarind-powder-v2.webp", emoji: "🟤", hsn: "0813 40 90", botanical: "Tamarindus indica",
+    listImage: "/assets/img/products/tamarind-powder-wide.webp",
     tagline: "Seedless pulp, paste or powder, for sauces and seasonings.",
     description:
       "Seedless Indian tamarind, supplied as pressed pulp blocks, paste and concentrate, or as a dry powder. The powder concentrates the bold, sour-sweet flavour of tamarind pulp into an easy-to-dose dry form. It removes the mess of paste and seeds while delivering consistent acidity to sauces, chutneys and spice blends.",
@@ -483,7 +484,8 @@ export const products: Product[] = [
   },
   {
     slug: "saffron", name: "Kashmir Mongra Saffron (Kesar)", category: "culinary-spice-powders",
-    emoji: "🌸", hsn: "0910 20 10", botanical: "Crocus sativus",
+    image: "/assets/img/products/saffron-v2.webp", emoji: "🌸", hsn: "0910 20 10", botanical: "Crocus sativus",
+    listImage: "/assets/img/products/saffron-wide.webp",
     tagline: "GI-tagged Kashmir Mongra saffron, crocin 200+ on an NABL lab report.",
     description:
       "Kashmir saffron is a registered Geographical Indication (GI 635). Mongra is its top grade: only the deep red tips of the stigma, with the yellow style cut away by hand after drying. Every lot is tested by an NABL-accredited lab to ISO 3632, with colouring strength (crocin) of 200 or more, and packed in light-proof tins for sweets, rice dishes, bakery and drinks.",
