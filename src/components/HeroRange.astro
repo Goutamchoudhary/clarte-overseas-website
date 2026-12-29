@@ -9,7 +9,6 @@ import { anchors, GROUPS, ordinal, onRequest } from "../data/heroes";
 import { getProduct } from "../data/products";
 import en from "../../public/i18n/en.json";
 import { srcsetFor, SIZES } from "../lib/responsive-img";
-import type { Anchor } from "../data/heroes";
 import type { Product } from "../data/products";
 
 const E = en as Record<string, string>;
@@ -17,9 +16,8 @@ const t = (k: string) => { if (!(k in E)) throw new Error(`Missing i18n key ${k}
 const pk = (slug: string) => slug.replace(/-/g, "_");
 const cards = anchors.map((h) => ({ h, p: getProduct(h.slug)!, href: `/products/${getProduct(h.slug)!.category}/${h.slug}` }));
 const lead = cards[0].h;
-// Product photos where there is one; tamarind keeps its drawing (owner's
-// choice) and saffron has no photo yet.
-const pic = (h: Anchor, p: Product) => (h.slug === "tamarind-powder" ? undefined : p.listImage || p.image);
+// Product photo where there is one, else the anchor's drawing.
+const pic = (p: Product) => p.listImage || p.image;
 ---
 <section class="hp-hero">
   <div class="j-wrap">
@@ -54,9 +52,9 @@ const pic = (h: Anchor, p: Product) => (h.slug === "tamarind-powder" ? undefined
           const shown = big ? ships : ships.slice(0, 4);
           return (
             <article class={`hp-card${big ? " hp-card-lead" : ""}`}>
-              <a href={href} class={`hp-card-art${pic(h, p) ? " hp-card-photo" : ""}`} style={`background:${h.tint}`} tabindex="-1" aria-hidden="true">
+              <a href={href} class={`hp-card-art${pic(p) ? " hp-card-photo" : ""}`} style={`background:${h.tint}`} tabindex="-1" aria-hidden="true">
                 <span class="hp-rank">{ordinal(h)}</span>
-                {pic(h, p) ? <img src={pic(h, p)} srcset={srcsetFor(pic(h, p)!)} sizes={big ? "(max-width: 760px) 92vw, 560px" : SIZES.card} alt="" width="1200" height={p.listImage ? 675 : 1200} loading="lazy" decoding="async" /> : <Vector name={h.img} />}
+                {pic(p) ? <img src={pic(p)} srcset={srcsetFor(pic(p)!)} sizes={big ? "(max-width: 760px) 92vw, 560px" : SIZES.card} alt="" width="1200" height={p.listImage ? 675 : 1200} loading="lazy" decoding="async" /> : <Vector name={h.img} />}
               </a>
               <div class="hp-card-body">
                 {big && <span class="eyebrow"><span data-i18n="hero.lead_badge">{t("hero.lead_badge")}</span></span>}

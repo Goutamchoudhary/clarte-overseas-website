@@ -16,6 +16,7 @@ ashwagandha, shatavari, brahmi, triphala, giloy, neem, trikatu).
 dehydrated-vegetable-powders: tomato, carrot, jackfruit (20 Nov 2026).
 psyllium-husk-powder (-v2 + -rustic gallery; no landscape shot, so cards use
 the square photo) and white-onion-powder (-v2, -wide, -rustic) (14 Dec 2026).
+saffron and tamarind-powder (-v2, -wide) (29 Dec 2026).
 
 How to add a set:
   1. Drop the originals (any format) in the git-ignored folder
@@ -39,7 +40,6 @@ scripts/gen-product-art.mjs stands in on cards, tiles and the product page):
   seed-spices-sesame: cumin-seeds, coriander-seeds, fenugreek-seeds,
   ajwain-seeds, sesame-seeds
   culinary-spice-powders: turmeric-powder, red-chilli-powder, kasuri-methi
-  saffron (new anchor, Dec 2026: the hero uses a vector-kit drawing instead)
 The seed-spices-sesame category image (categories/collage/seed-spices-sesame-*.webp
 and categories/seed-spices-sesame*.webp) is an illustrated stand-in; replace it
 with a real photo under a new filename.

@@ -31,10 +31,9 @@ const MK: Record<string, string> = { "Total Plate Count": "mk_tpc", "Yeast & Mou
 const MV: Record<string, string> = { "Absent in 1 g": "v_absent1", "Absent in 25 g": "v_absent25" };
 const firstDest = h.notEu ? 1 : 0;
 const lockAttrs = { "data-open-specsheet": "", "data-slug": p.slug, "data-product": p.name, "data-category": cat.name };
-// Hero shows the product photo where there is one; tamarind keeps its drawing
-// (owner's choice: the photo shows only the powder, not the pulp formats) and
-// saffron has no photo yet. The drawing then moves down to the applications section.
-const photo = h.slug !== "tamarind-powder" && p.image ? p.image : undefined;
+// Hero shows the product photo where there is one; the drawing then moves down
+// to the applications section.
+const photo = p.image;
 const inset = photo && p.gallery?.[0];
 const mascot = `/assets/img/products/art/${p.slug}.svg`;
 const appsArt = photo ? h.img : "mortar";

@@ -42,7 +42,7 @@ The page runs top to bottom:
 4. One "on request" panel (`onRequest`, `hero.or*`). It lists ingredient names only and has no pages behind it.
 5. "Everything that comes with an order": the five export documents, each with its own vector (`products.docs_*` keys).
 
-Anchor cards show the product photo (`listImage` or `image`). Tamarind has no photo yet, so it keeps its vector.
+Anchor cards show the product photo (`listImage` or `image`). All nine have one since 29 Dec 2026; without a photo a card falls back to the vector.
 
 ### Anchor product page (`src/components/HeroProduct.astro`)
 
@@ -68,7 +68,7 @@ Anchor cards show the product photo (`listImage` or `image`). Tamarind has no ph
 
   Each section has its own vector (`art`).
 - **Also on the page:** where we ship and why, packing, FAQ, the other anchors, and the sticky enquiry bar.
-- **Hero:** property tickets (headline figure, HSN, origin, part used, forms, shelf life) sit above the fold. The art is the product photo with an optional inset (`gallery[0]`) and a bobbing mascot badge. Tamarind falls back to its vector.
+- **Hero:** property tickets (headline figure, HSN, origin, part used, forms, shelf life) sit above the fold. The art is the product photo with an optional inset (`gallery[0]`) and a bobbing mascot badge. Without a photo it falls back to the vector.
 - **More vectors:** tests panel (`doc-analysis`), ship-to heading (`cargo`), applications (the anchor's art, or `mortar` when that art is already in the hero) and the FAQ (`buyer-questions`, as on the live site).
 - **Lists:** ticked badges for bullet lists, numbered rows for applications, and a country-code stub on each ship-to card.
 - **Dock:** the sticky bar is `position: fixed`. When the `[data-dock]` card above the footer scrolls into view, the bar hides and the card grows from strip to box (CSS `--p`, set by a scroll handler in `site-v3.js`). Scrolling back up reverses it.
@@ -106,7 +106,7 @@ Giloy, tomato, apple and pineapple redirect (301) to `/products` in `vercel.json
 ### Home and How We Export
 
 - **Home range pile:** the nine anchors as vector balls with labels (no category photos), four big below and five smaller above. The pills read "09 anchor ingredients" and "12+ more on request" (a link to `/products#on-request`).
-- **Our process reel:** the anchors' photos (not tamarind's, saffron has none) in priority order, mixed with the anchors' vectors in a fixed shuffled order.
+- **Our process reel:** the anchors' photos in priority order, mixed with the anchors' vectors in a fixed shuffled order.
 - **How We Export hero:** dark navy (`#0a1428`) with a grid and glows, so it runs into the dark second section instead of clashing with it.
 
 ### Backup
@@ -132,7 +132,7 @@ All 17 pages that matter were swept in all 17 languages at 375px, and in English
 ## Known gaps
 
 - **Category pages** are no longer built in v3 (they redirect to `/products`). Watch Search Console for lost category traffic after launch.
-- **Photos missing:** saffron (vector used). Tamarind keeps its vector by choice; its existing photo shows the powder only.
+- **Photos:** all nine anchors have one. Saffron and tamarind (powder, paste and pods together) were added 29 Dec 2026.
 - **Psyllium and onion photos** (14 Dec 2026): new `-v2` square, `-rustic` inset, and onion `-wide` card photo. Psyllium has no landscape shot, so its lead card uses the square one.
 - **Certifications translations** were matched to cards by position, so in other languages the APEDA card showed FSSAI's text. Each card now has an explicit `key` (`cert.cred<key>_*`), and Spices Board is `cred7` in all 17 locales.
 - **v1 home page** (`src/pages/index.astro`, `home.card1_desc`) still names giloy and says the herbs are "dried gently and milled". It isn't live, but fix it before v1 is ever used again.

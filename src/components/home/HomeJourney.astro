@@ -44,12 +44,11 @@ const why = [
   ["batch-match", "home.why_d_colour_title", "Stable quality", "home.why_d_colour_body", "Same flavour and colour each batch."],
 ];
 
-// Film reels: the anchors' photos in their /products order (tamarind keeps its
-// drawing, like its page), with each anchor's drawing mixed in
-// between. A replaced photo shows up here on the next build.
+// Film reels: the anchors' photos in their /products order, with each anchor's
+// drawing mixed in between. A replaced photo shows up here on the next build.
 type Frame = { key: string; name: string; src?: string; art?: string; tint?: string };
 const short = (slug: string) => { const k = slug.replace(/-/g, "_"); return { key: `hero.${k}_short`, name: E[`hero.${k}_short`] }; };
-const photos: Frame[] = anchors.filter((a) => a.slug !== "tamarind-powder").flatMap((a) => {
+const photos: Frame[] = anchors.flatMap((a) => {
   const p = getProduct(a.slug)!;
   return [p.image, p.gallery?.[0]?.src].filter(Boolean).map((src) => ({ ...short(a.slug), src: smallest(src!) }));
 });
